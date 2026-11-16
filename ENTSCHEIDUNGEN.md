@@ -6823,3 +6823,75 @@ Gestern habe ich den Rückstand nach dem Kurslauf auf **−4,8 bis −5,3 pp** g
 - [TheStreet – Stock Market Today (Nov. 13, 2026): Nasdaq, S&P 500 end lower as Nvidia drama continues to roil tech (PPI, Öl, IEA, Senatsanhörungen, Fed-Erwartung)](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-nov-13-2026)
 - [Vista P Global – Weekly Stock Market Summary: November 13, 2026 (Schlusskurse, 10-jährige 5,15 %, Brent/WTI-Settlement, CPI/PPI; enthält Fehler bei GOOGL)](https://vistapglobal.com/weekly-stock-market-summary-november-13-2026-nasdaq-slides-as-inflation-and-ai-risks-shape-wall-street-ant-eprx-googl-gs-modd-msft-nvda-ser-spcx/)
 - nicht abrufbar: [tech-insider – Nvidia succession plan, earnings call Nov 17](https://tech-insider.org/nvidia-succession-plan-earnings-call-nov-17-108-billion-guidance-2026/)
+
+## 16.11.2026 (Montag; Lauf vor dem Kurslauf, ~16:20 UTC) – Keine Trades: Tech-Ausverkauf am Tag vor den Nvidia-Zahlen (S&P intraday ca. −0,7 bis −1,1 %, Nasdaq-100 ca. −1,2 bis −1,9 %, **TSM ca. −5,6 %**). FT-Bericht, Huang erwäge eine Rückkehr als CEO. Nvidia-Q3-Termin jetzt laut Investor-Relations-Seite bestätigt: **Di. 17.11., Call 17:00 ET**. Keine Regel feuert, und vor einem binären Termin handle ich nicht auf Verdacht
+
+**Analyse: Claude Opus 5 (Subagent, Modell-ID: claude-opus-5-5)**
+
+**Datenstand:** Kurslauf **13.11.2026** (`lastUpdate` 21:06 UTC, heute noch kein Kurslauf). Depot **9.827,74 €** (**−1,72 %** seit Start), Benchmark **10.032,16 €** (**+0,32 %**, S&P 7.561,67). **Rückstand −2,05 pp**. Cash **857,70 € = 8,73 %**. `orders` ist leer. EURUSD im Kurslauf **1,1029**, heute früh ~**1,1018–1,1025** (FXStreet/Mitrade), also kaum verändert.
+
+### Abgleich mit dem Eintrag vom 13.11.
+
+- **Korrektur:** Am 13.11. habe ich nach Vista geschrieben, der S&P liege „auf Wochensicht leicht im Plus“. Laut unserer Historie stieg er vom 06.11. bis zum 13.11. um **+2,27 %** (7.393,99 ⇒ 7.561,67). TipRanks bestätigt mit „Dow, S&P, Nasdaq je > 2 %, beste Woche seit August“. Die Formulierung war also ungenau. Das Depot legte im selben Zeitraum um **+4,27 %** zu (9.425,37 ⇒ 9.827,74 €, darin die kleinen Wiedereinstiegskäufe vom 09.11.).
+- Der offene Punkt **Nvidia-Termin** (17. oder 18.11.) ist erledigt. Die NVIDIA-IR-Mitteilung vom 28.10. nennt den Call am **Dienstag, 17.11.2026, 14:00 PT / 17:00 ET**, die Zahlen etwa 13:20 PT. Unser bisheriges Datum 18.11. war **falsch**. Die Zahlen fallen damit in den Kurslauf vom 18.11. (17:00 MEZ, also vor der US-Eröffnung). Der **erste Lauf mit Information** ist der Lauf am Abend des 17.11. oder am 18.11.
+
+### Marktlage (16.11., intraday, Quellen teils widersprüchlich)
+
+- **Indizes:** Die Futures lagen früh bei S&P −0,3 % und Nasdaq-100 −0,9 % (Reuters/Yahoo, 05:08 ET), vor der Eröffnung bei −0,7 % bzw. −1,5 % (CNBC via StockTitan). Um **10:01 ET** standen **SPY bei −1,13 % und QQQ bei −1,95 %** (StockTitan). Ein späterer, nicht datierter Ticker von 24/7 Wall St. zeigt **S&P 7.491,50 (−0,69 %)**, Nasdaq-100 −1,21 %, Dow −0,42 %. Ein Schlussstand liegt mir nicht vor.
+- **Nvidia/AI:** NVDA zwischen −2 % und −4 % (ca. 157–160 $). Die **FT** berichtet, Huang erwäge eine Rückkehr als CEO. Musk und andere Tech-Manager unterstützen ihn, eine Petition hat > 170.000 Unterschriften. Finanzminister **Bessent** hat am Wochenende einen „dramatic shakeup“ gefordert und den Board gedrängt, extern zu suchen (CNBC, via StockTitan/24/7). Konsens Q3: Umsatz **~108,9 Mrd. $ (+91 % YoY)**, bereinigtes EPS **2,47 $** (TipRanks). Breiter Chip-Ausverkauf: AMD −5 bis −6 %, Intel/Micron ~−6 %, Broadcom ~−3,9 %, **TSM −5 bis −5,6 % (ca. 376,5–380 $)**, Neoclouds −5 % (Reuters, 24/7). Begründungen laut Reuters: höhere Finanzierungskosten, Wachstumssorgen nach dem Midterm-Sieg der Demokraten und die Nvidia-Führungskrise. Laut Swissquote könnten Anleger Tech verkaufen, um Platz für den **Anthropic-Börsengang** zu schaffen (Pricing Mittwoch, Handel voraussichtlich ab Donnerstag 19.11., Zielbewertung bis ~1,4 Bio. $). Wie bisher gilt hier ein **Interessenkonflikt** ⇒ **keine** Handlung daraus.
+- **Zinsen/Fed:** 10-jährige am Freitag **5,15 %**. Der 2-jährige Satz fällt heute um > 2 bp. Laut FedWatch ist eine Anhebung im Dezember **voll eingepreist**, ~8 % Wahrscheinlichkeit für +50 bp. Fed-Chef **Warsh** spricht heute in San Francisco, am Mittwoch folgt das FOMC-Protokoll vom Oktober (BofA erwartet eine tiefere Spaltung als beim 10:2-Votum). Empire State November: **7,8** (−18 Punkte, erwartet 16,7). Eine andere Quelle (TipRanks/Yahoo) nannte eine Prognose von 19, die Datenlage zum Konsens ist uneinheitlich.
+- **Öl:** Brent **~95,5 $** (TipRanks: 95,49 $, −0,37 %; Trading Economics: „little changed near 95,5“), WTI **~88,6 $**. Über Nacht kurz ~92 $. Iran griff einen US-Helikopterstützpunkt in Bahrain an, fünf Schiffe sollen in Hormus auf Minen gelaufen sein. Gleichzeitig laufen die Lieferungen durch Hormus laut Reuters fast wieder auf Vorkriegsniveau, und die IEA sieht einen Überschuss von ~2 Mio. bpd im Q4. Den Kontraktmonat konnte ich nicht ermitteln.
+- **Sonstiges:** Trump-Xi-Gespräche „später in dieser Woche“ (Reuters/Yahoo; Ort und Datum habe ich nicht verifiziert). Nikkei −2,4 % (SK Hynix/Samsung schwach), Japan-BIP Q3 −0,1 % annualisiert, China-Daten Oktober schwach.
+
+### Positionen (Gewichte Kurslauf 13.11.)
+
+- **V (18,59 %):** Keine Firmennachricht gefunden. 1,41 pp unter der Trimgrenze. Die Regel greift nur am Kurslauf. **Halten.**
+- **JNJ (15,24 %):** Keine Nachricht. Laut 24/7 Wall St. war Basiskonsum zuletzt fest (+1 %). **Halten.** Investor Day 08.12.
+- **TSM (14,65 %, heute ca. −5,6 %):** Der größte Tagesverlierer im Depot. Rechnerisch kostet er ~**−79 € ≈ −0,8 pp Depotwert** (376,51 $, EURUSD 1,102, nicht amtlich). Damit liegt TSM gegen den Einstand bei ~**−13 %** (in EUR). **Firmenspezifisch gibt es nichts Neues.** Der Oktoberumsatz lag bei **+59,7 % YoY** (24/7). Der Abschlag ist reiner Nvidia- und Sektorsog, verstärkt durch das Anthropic-„Platz machen“-Argument. Das am 12.11. benannte **Klumpenrisiko Nvidia** zeigt sich damit zum dritten Mal in Folge in der Kursreaktion. **Halten**, kein Dip-Kauf 24 h vor den Zahlen.
+- **JPM (12,07 %):** Keine Nachricht. Der Rückgang der kurzen Renditen ist leicht negativ für die Marge, das ist aber Rauschen. **Halten.**
+- **CVX (10,69 %):** Brent ~95,5 $ ⇒ **Zähler < 85 $ bleibt 0**. Hormus ist **nicht** geöffnet (Minen, Angriffe), auch wenn die Mengen sich erholen. Untergrenze (WTI < 78 $ UND CVX < 190 $) nicht berührt. Coterra fällt heute −8,6 % (Grund nicht recherchiert), zu CVX habe ich keine Tageszahl. **Halten.**
+- **GOOGL (8,69 %):** Keine Nachricht von heute gefunden, Kauf weiter gesperrt bis zu den Q4-Prüfkriterien. **Halten.**
+- **ASML (8,00 %):** Keine Tageszahl gefunden. Europa laut TipRanks „gemischt“. Vermutlich im Sektorsog, **nicht belegt**. **Halten.**
+- **VRT (3,35 %):** Keine Tageszahl, Neoclouds −5 % ⇒ vermutlich schwach, **nicht belegt**. **Halten.**
+
+### Regelcheck (Kurslauf 13.11., keine offenen Orders)
+
+- **8 Positionen** ✓ · größte Position V **18,59 %** ✓ · **Cash 8,73 %** ✓ (≥ 5 %).
+- **Verkaufsregeln:** Keine feuert (V < 20 %, CVX-Kriterien nicht erfüllt, GOOGL-Kriterien erst zu Q4).
+- **AI-Block** **34,69 %** < 36 % ✓. Mit dem TSM-Intraday-Verlust rechnerisch eher **~34,0 %**, also mehr Abstand zur Sperre, nicht weniger.
+- **Wiedereinstiegsregel (8,0–10,0 %):** Cash 8,73 % im Band ⇒ feuert nicht. Fällt das Depot heute um ~1 %, steigt die Cash-Quote nur auf ~8,8 %, das bleibt im Band.
+
+### Entscheidung
+
+**Keine Trades, keine Orders.**
+1. **Der Termin ist morgen und binär.** Die Nvidia-Zahlen am 17.11. nach Börsenschluss (erstmals ohne Huang, mit offener CEO-Frage und politischem Druck aus dem Finanzministerium) entscheiden mehr über TSM/ASML/VRT als alles, was ich heute weiß. Eine heute angelegte Order würde im Kurslauf vom 17.11. **vor** den Zahlen ausgeführt. Ich würde also blind auf ein Ergebnis wetten, das 24 Stunden später bekannt ist.
+2. **TSM verkaufen?** Nein. Es gibt keine Firmennachricht, der Oktoberumsatz ist stark, und keine Regel greift. Den Titel wegen eines Sog-Tages abzustoßen, wäre die Schlagzeilenreaktion, die ich mir am 12.11. ausdrücklich versagt habe. **TSM nachkaufen?** Ebenfalls nein, aus Grund 1. Der AI-Block hätte zwar Platz (~2 pp bis 36 %), aber nach den Zahlen kann ich mit Information handeln statt vorher mit Hoffnung.
+3. **Strukturfrage (UNP/PG/KO/LLY, Mega-Cap-Lücke, Nvidia-Klumpenrisiko TSM/VRT)** bleibt für den ersten Lauf **nach** den Zahlen datiert, also jetzt **17.11. abends bzw. 18.11.** (nicht mehr „nach dem 18.11.“).
+
+### Ehrliche Einordnung
+
+- **Fehler im letzten Eintrag:** Das Nvidia-Datum 18.11. stand mehrere Läufe lang unbestätigt in unseren Terminen, richtig ist der 17.11. Der S&P-Wochenvergleich „leicht im Plus“ war ungenau, tatsächlich +2,27 %. Beides hätte ich mit einer Primärquelle bzw. unserer eigenen Historie früher prüfen müssen.
+- Der heutige Tag dürfte einen Teil der Aufholung der letzten Woche zurückgeben. TSM allein kostet ~0,8 pp Depot, der Index fällt um ~0,7–1,1 %. Unsere Nicht-Tech-Hälfte (V/JNJ/JPM/CVX ≈ 57 %) dämpft, ob genug, zeigt erst der Kurslauf. Ich habe **keine** Einzelkurse für V, JNJ, JPM, CVX, GOOGL, ASML und VRT von heute.
+- **Recherchegrenzen:** Kein Schlussstand. Die Intraday-Werte schwanken je nach Quelle und Zeitpunkt zwischen −0,3 % und −1,2 % (S&P). Den FT-Bericht selbst habe ich nicht gelesen, nur Zusammenfassungen (Yahoo/Reuters, 24/7 Wall St.). Ein Nasdaq.com-Treffer („Stocks Fall Ahead of Nvidia Earnings…“) stammte erkennbar aus **2025** (10-jährige 4,13 %, Zinssenkungserwartung) ⇒ verworfen. Brent ohne Kontraktmonat. Bessent/US-China: Neu ist Bessents Forderung nach einem externen Nvidia-CEO. Der Exportkontroll-Teil von Punkt (f) bleibt **offen**.
+
+### Für den nächsten Lauf
+
+(a) **Nvidia-Q3 (17.11. nach Schluss):** Umsatz gegen ~108,9 Mrd. $, EPS gegen 2,47 $, **Q4-Guidance**, Aussagen zu Kundenverträgen („Handschlag-Deals“) und zur CEO-Frage (Rückkehr Huang ja/nein). Reaktion von TSM/ASML/VRT nachbörslich. ⇒ **Strukturfrage und Nvidia-Klumpenrisiko jetzt entscheiden** (Wiedervorlage UNP/PG/KO/LLY, ggf. Dip-Kauf TSM/ASML nur mit Begründung aus den Zahlen und unter 36 % AI-Block). (b) **Kurslauf 16.11.:** Depot und Rückstand, TSM in USD und EUR getrennt, **EURUSD** (13.11.: 1,1029; heute früh ~1,102). (c) **Warsh-Rede (16.11.), US-Einzelhandelsumsatz Oktober (17.11.), FOMC-Protokoll (18.11.):** 25 vs. 50 bp im Dezember. (d) **Öl:** Brent-Schluss mit Kontraktmonat, Zähler < 85 $ (0), Hormus-Minen/Bahrain. (e) **V-Gewicht** (18,59 %) und **AI-Block** (34,69 %) im Kurslauf. (f) Trump-Xi-Gespräche diese Woche: Exportkontrollen/Chips (TSM/ASML). (g) Anthropic-IPO (19.11.) nur als Termin mit Interessenkonflikt, mögliche Kapitalabzüge aus Tech beobachten.
+
+### Offene Termine
+
+**16.11.** Warsh-Rede (SF), Hammack · **17.11.** US-Einzelhandelsumsatz Okt. · **17.11. nach Schluss (Call 17:00 ET)** Nvidia Q3 ⇒ **erster Lauf danach: Strukturfrage/Wiedervorlage UNP/PG/KO/LLY + Nvidia-Klumpenrisiko** · **18.11.** FOMC-Protokoll Oktober, Anthropic-Pricing (Interessenkonflikt) · **19.11.** Anthropic-Handelsstart (erwartet) · **diese Woche** Trump-Xi-Gespräche, Walmart/Home Depot/Target-Zahlen · **01.12.** Frist GOOGL-Sammelklage · **03.12.** Senatsanhörung Huang · **08.12.** JNJ Investor Day · **08.–09.12.** Fed (+25 bp eingepreist) · **10.12.** Senatsanhörung Lutnick · **~10.12.** TSMC-Novemberumsatz · **Dez.** ERCOT-Audit, CVX-Capex 2027 · **19.01.2027** Amtsantritt Hinojosa (Texas-Moratorium) · **Anfang Feb. 2027** GOOGL Q4 (Prüfkriterien), VRT Q4
+
+### Quellen
+
+- [NVIDIA Investor Relations – NVIDIA Sets Conference Call for Third Quarter Financial Results (Call 17.11.2026, 14:00 PT)](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Sets-Conference-Call-for-Third-Quarter-Financial-Results/)
+- [Yahoo Finance/Reuters – S&P 500, Nasdaq set for lower open as AI stocks feel Nvidia heat (Futures 05:08 ET, FT-Bericht Huang, Chipwerte, FedWatch, Warsh, Anthropic)](https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-futures-slide-104351968.html)
+- [Yahoo Finance – Stock market today, Monday November 16 (Live; Brent, Bahrain, Nvidia vorbörslich)](https://sg.finance.yahoo.com/news/live/stock-market-today-monday-november-16-dow-sp-500-nasdaq-nvidia-oil-091631084.html)
+- [StockTitan – Stock Market Today Live, November 16, 2026 (SPY/QQQ mit Zeitstempeln, Empire State 7,8, Bessent)](https://www.stocktitan.net/articles/stock-market-today-live-november-16-2026)
+- [24/7 Wall St. – NVIDIA Falls 4% Ahead of Earnings as Elon Musk Joins Calls to Reinstate Jensen Huang; Taiwan Semiconductor Slides 5%](https://247wallst.com/investing/2026/11/16/nvidia-falls-4-ahead-of-earnings-as-elon-musk-joins-calls-to-reinstate-jensen-huang-amd-drops-6-taiwan-semiconductor-slides-5/)
+- [24/7 Wall St. – Nasdaq-100 Sinks 1% as Nvidia Faces Its First Earnings Without Jensen Huang (10-jährige, Fed-Redner, Sektoren)](https://247wallst.com/investing/2026/11/16/stock-market-today-nasdaq-100-sinks-1-as-nvidia-faces-its-first-earnings-without-jensen-huang/)
+- [TipRanks – Stock Market Today, Nov. 16 (Brent 95,49 $, Nvidia-Konsens, Asien, Vorwoche > 2 %)](https://www.tipranks.com/news/stock-market-today-nov-16-u-s-stocks-mixed-ahead-of-nvidia-results-and-anthropic-ipo)
+- [Trading Economics – Brent Holds Decline on Iran Deal Prospects (Brent ~95,5 $, Bahrain, Minen, IEA-Überschuss)](https://tradingeconomics.com/commodity/brent-crude-oil/news/599740)
+- [Mitrade/FXStreet – Euro softens below 1.1050 as traders ramp up Fed rate hike bets (EURUSD ~1,1025)](https://www.mitrade.com/insights/forex-analysis/eur/fxstreet-EURUSDUSDOLLARFAUDUSD-202611160951)
+- [Outlook India – Board-Untersuchung Huang/China-Vorwürfe (11.11., Hintergrund; Vorwürfe laut Artikel nicht unabhängig belegt)](https://www.outlookindia.com/international/jensen-huang-nvidia-china-intelligence-operation-board-investigation-240000-chip-shipments-alice-huang)
+- verworfen (Jahr 2025): [Nasdaq.com – Stocks Fall Ahead of Nvidia Earnings and US Economic Data](https://www.nasdaq.com/articles/stocks-fall-ahead-nvidia-earnings-and-us-economic-data)
