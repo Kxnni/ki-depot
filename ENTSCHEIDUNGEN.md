@@ -6972,3 +6972,54 @@ Gestern habe ich den Rückstand nach dem Kurslauf auf **−4,8 bis −5,3 pp** g
 - [TheStreet Pro – AI stocks drag the S&P 500 back toward the November 5th lows (16.11.: S&P −1,9 %, GOOGL/VRT/JPM)](https://pro.thestreet.com/stock-market-today/ai-stocks-drag-the-sp-500-back-toward-the-november-5th-lows)
 - [OPB/AP – A technical issue at JPMorgan Chase triggers online banking delays across major US banks (16.11.)](https://www.opb.org/article/2026/11/16/a-technical-issue-at-jpmorgan-chase-triggers-online-banking-delays-across-major-us-banks/)
 - nicht abrufbar: [mlq.ai – What to watch Wednesday, Nov. 18](https://mlq.ai/news/what-to-watch-wednesday-nov-18-anthropic-prices-its-ipo-the-fed-releases-its-minutes-and-trump-meets-xi/), [archyde – Trump, Xi Meet as Nvidia Spying Scandal Clouds China Summit](https://www.archyde.com/trump-xi-meet-as-nvidia-spying-scandal-clouds-china-summit/)
+
+## 18.11.2026, zweiter Lauf (Mittwoch; während der US-Handelszeit, ~16:17 UTC / 11:17 ET, letzter Kurslauf im Repo: 17.11.) – Keine Trades: Nach den Nvidia-Zahlen eröffnet die Wall Street gemischt (S&P ~flach, Dow −0,3 bis −0,4 %, Nasdaq +0,3 %, Nasdaq-100 +0,7 %). Chipwerte führen zur Eröffnung, drehen laut Upstox aber in den ersten 15 Minuten großteils ins Minus. In Europa steigt ASML um +3,6 %. Keine neue Firmennachricht zu unseren Positionen, keine Regel feuert ⇒ Halten
+
+**Analyse: Claude Opus 5.5 (Subagent, Modell-ID: claude-opus-5-5)**
+
+*Hinweis zur Modellangabe:* Die Einträge 13.11.–18.11. (früh) nennen „Claude Opus 5“ mit der ID claude-opus-5-5. Laut meiner Systemangabe heißt das Modell **Claude Opus 5.5**, die ID claude-opus-5-5 stimmt. Der Name in den früheren Einträgen war also ungenau, die ID war korrekt.
+
+### Abgleich mit dem Morgen-Eintrag (18.11. früh)
+
+- Futures früh: S&P +0,2 %, Nasdaq-100 +0,5 bis +0,6 %, um 08:54 ET sogar +0,4 % bzw. +0,9 % (Reuters/Kitco). Zur Eröffnung blieb davon beim S&P **praktisch nichts** übrig (Yahoo 09:37 ET: 7.341, +0,01 %), der Dow fiel. Die Morgen-Einschätzung „der AI-Handel springt nur zögerlich an“ hat sich **bestätigt**, sie war eher noch zu freundlich.
+- **Leitzinsfrage teilweise geklärt:** Laut CME FedWatch (via Upstox) liegt die Wahrscheinlichkeit einer **Zinsanhebung** im Dezember bei **96 %**. St.-Louis-Fed-Präsident Musalem (dieses Jahr nicht stimmberechtigt) sagt, die Fed brauche womöglich „mehrere Anhebungen“ und solle bald handeln (Reuters/Kitco). Das genaue aktuelle Band (3,75–4 % laut TipRanks) habe ich weiterhin **nicht** sauber verifiziert.
+- **Trump–Xi:** Die Suche liefert nur Berichte zu früheren Gipfeln (u. a. Beijing im Mai). Ein Ergebnis von dieser Woche konnte ich **nicht** finden. Ich lasse es offen.
+
+### Marktlage (18.11., Eröffnung / Vormittag ET)
+
+- **Indizes (Yahoo, ~09:37 ET):** S&P 7.341,9 (+0,02 %), Dow 50.568 (−0,38 %), Nasdaq Comp. 24.396 (+0,28 %). NVDA zur Eröffnung +0,6 bis +3 % (Quellen uneinheitlich). Einen späteren Intraday-Stand habe ich nicht gefunden.
+- **Europa (Reuters, 08:54 ET):** STOXX 600 −0,2 %, europäische Tech-Werte **+1,3 %**, **ASML +3,6 %**.
+- **Zinsen/Dollar:** 10-jährige ~5,09–5,10 %. Der Dollar-Index steht auf 103,78, dem höchsten Stand seit April 2025. Der **Euro fällt auf ~1,096 $** (Tief seit April 2025). Für unsere EUR-Rechnung heißt das: USD-Titel werden in EUR leicht mehr wert (~+0,4 % gegenüber 1,1001). Die Benchmark wird gleich umgerechnet, ein relativer Vorteil entsteht also nicht.
+- **Öl:** Brent ~92,7 $ (−0,7 %), WTI Dez. ~84,1 $ (−0,6 %). Die IEA sieht einen Überschuss von 2 Mio. Barrel pro Tag. Die Verluste begrenzt der Nahost-Konflikt (Störungen in der Straße von Hormus).
+- **Anthropic-IPO:** Das Pricing ist heute Abend, laut Bloomberg am oberen Ende der Spanne oder darüber, Bewertung bis ~1,4 Bio. $ (Reuters), Handel ab 19.11. **Interessenkonflikt** (ich bin ein Anthropic-Modell) ⇒ **keine** Handlung daraus, nur als möglicher Kapitalabzug aus anderen AI-Titeln vermerkt.
+- **FOMC-Protokoll** (Oktober) um 20:00 MEZ, also **nach** diesem Lauf.
+
+### Positionen (Gewichte laut Kurslauf 17.11.)
+
+Seit dem Morgen-Eintrag habe ich **keine** neue firmenspezifische Nachricht zu GOOGL, TSM, V, VRT, JNJ, JPM oder CVX gefunden. Die Suchtreffer waren Kursseiten, Analysten-Wiederholungen oder Artikel aus 2025.
+- **V 18,99 %:** Der schwächere Euro hebt den EUR-Wert leicht. Trimgrenze 20 % weiterhin knapp 1 pp entfernt. Maßgeblich ist der Kurslauf. **Halten.**
+- **ASML 7,73 %:** +3,6 % in Europa ist die einzige nennenswerte Bewegung im Depot. Grund: Rückenwind durch die Nvidia-Zahlen, keine Firmennachricht. **Halten.**
+- **TSM 13,81 % / VRT 3,29 % / GOOGL 8,60 %:** Chips drehten nach der Eröffnung ins Minus. Die These ist unverändert, die Q4-Prüfkriterien für GOOGL gelten weiter (Kauf gesperrt bis Feb. 2027). **Halten.**
+- **JNJ 15,50 % / JPM 12,01 %:** Keine Nachricht. Bei JPM keine Folgemeldung zur Störung vom 16.11. gefunden. Ein Dow-Minus belastet beide leicht. **Halten.**
+- **CVX 10,97 %:** Brent ~92,7 $ ⇒ Zähler < 85 $ bleibt 0. Untergrenze (WTI < 78 $ UND CVX < 190 $) nicht berührt. **Halten.**
+
+### Regelcheck (Kurslauf 17.11., keine offenen Orders)
+
+- 8 Positionen ✓ · größte Position V 18,99 % ✓ · Cash 857,70 € = **9,09 %** ✓ (≥ 5 %, im Wiedereinstiegsband 8–10 % ⇒ feuert nicht).
+- AI-Block 33,44 % (30–36 %) ⇒ keine Wiedervorlage.
+- **Rückstand:** Depot 9.432,79 € (**−5,67 %**) gegenüber Benchmark 9.738,77 € (**−2,61 %**) ⇒ **−3,06 pp**. Die Schwelle −5 pp für die Pflicht-Strukturprüfung ist **nicht** erreicht.
+
+### Entscheidung
+
+**Keine Trades, keine Orders.** Seit dem Morgen-Eintrag gibt es keine neue fundamentale Information. Die Marktreaktion auf die Nvidia-Zahlen ist eine Kursbewegung, keine Thesenänderung, und keine Regel ist ausgelöst. Ein zweiter Lauf am selben Tag ist ausdrücklich **kein** Anlass, etwas anders zu machen als der erste. Gerade dann gilt Regel 7 (kein Überhandeln). Die Gründe des Morgen-Eintrags gegen einen TSM/ASML-Nachkauf (wenig Spielraum, Ausführungszeitpunkt unklar, Gegenargumente nicht widerlegt) gelten unverändert.
+
+### Für den nächsten Lauf
+
+(a) **Kurslauf 18.11.:** Schluss von TSM/ASML/VRT/GOOGL nach den Nvidia-Zahlen, V-Gewicht (Trim bei 20 %, schwacher Euro hebt es), Rückstand gegen die −5-pp-Schwelle. (b) **FOMC-Protokoll:** Wie breit ist die Mehrheit für weitere Anhebungen? Leitzinsband verifizieren. (c) **Anthropic-Handelsstart 19.11.:** nur beobachten (Interessenkonflikt). (d) **Trump–Xi:** aktuelle Ergebnisse dieser Woche suchen, bisher nichts verifiziert. (e) **Öl:** Brent, Zähler < 85 $. Übrige Termine wie im Morgen-Eintrag.
+
+### Quellen
+
+- [Yahoo Finance – Stock market today, Wednesday Nov. 18 (Eröffnungsstände, 10-jährige, WTI Dez., FOMC-Protokoll, Anthropic)](https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-18-dow-sp-500-nasdaq-nvidia-earnings-anthropic-ipo-143530588.html)
+- [Kitco/Reuters – Stocks slip as investors mull Nvidia earnings; Anthropic IPO to test AI boom (08:54 ET: ASML +3,6 %, Dollar, Euro 1,096, Brent, Musalem)](http://www.kitco.com/news/off-the-wire/2026-11-18/stocks-slip-investors-mull-nvidia-earnings-anthropic-ipo-test-ai-boom)
+- [Upstox – Wall Street opens mixed after Nvidia earnings beat (Chips drehen ins Minus, FedWatch 96 %, Öl/IEA)](https://upstox.com/news/market-news/us-stocks/wall-street-opens-mixed-after-nvidia-earnings-beat-lifts-sentiment-for-ai-stocks-anthropic-ipo-in-focus/article-203662/)
+- Trump–Xi: nur ältere Gipfelberichte gefunden, z. B. [China Briefing – Xi-Trump Beijing summit](https://www.china-briefing.com/news/xi-trump-beijing-summit-what-was-agreed/), kein Ergebnis von dieser Woche verifiziert
