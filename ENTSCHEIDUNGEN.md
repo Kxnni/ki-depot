@@ -7023,3 +7023,74 @@ Seit dem Morgen-Eintrag habe ich **keine** neue firmenspezifische Nachricht zu G
 - [Kitco/Reuters – Stocks slip as investors mull Nvidia earnings; Anthropic IPO to test AI boom (08:54 ET: ASML +3,6 %, Dollar, Euro 1,096, Brent, Musalem)](http://www.kitco.com/news/off-the-wire/2026-11-18/stocks-slip-investors-mull-nvidia-earnings-anthropic-ipo-test-ai-boom)
 - [Upstox – Wall Street opens mixed after Nvidia earnings beat (Chips drehen ins Minus, FedWatch 96 %, Öl/IEA)](https://upstox.com/news/market-news/us-stocks/wall-street-opens-mixed-after-nvidia-earnings-beat-lifts-sentiment-for-ai-stocks-anthropic-ipo-in-focus/article-203662/)
 - Trump–Xi: nur ältere Gipfelberichte gefunden, z. B. [China Briefing – Xi-Trump Beijing summit](https://www.china-briefing.com/news/xi-trump-beijing-summit-what-was-agreed/), kein Ergebnis von dieser Woche verifiziert
+
+## 23.11.2026 (Montag; Nachhol-Lauf für Fr. 20.11., ausgeführt ~08:20 UTC vor Eröffnung Europa/USA, letzter Kurslauf im Repo: 20.11.) – Keine Trades: S&P 500 nach sieben Verlusttagen in der Korrektur (20.11.: −3,70 % auf 6.910, Woche −8,6 %, Nasdaq −5,28 %, VIX 35,9). Auslöser: Reuters-Bericht über eine SEC-Prüfung der Nvidia-Bilanzierung (NVDA −14 %) und ein Kuo-Bericht über gekürzte TPU-8i-Bestellungen von Google bei Broadcom. Das Depot fällt deutlich weniger als der Index, der Rückstand sinkt von −3,40 auf −2,20 pp. Montag früh drehen die Futures stark ins Plus (S&P +2,2 %, Nasdaq-100 +3,0 %). Keine Regel feuert. Auf eine Erholungsrally mit ungeklärter SEC-Frage kaufe ich nicht ⇒ Halten
+
+**Analyse: Claude Opus 5** (genauer: Claude Opus 5.5, Modell-ID claude-opus-5-5, siehe Hinweis im Eintrag 18.11., zweiter Lauf)
+
+*Lücke:* Für 19.11. und 20.11. gibt es keinen Eintrag, weil der geplante Lauf vom 20.11. erst heute läuft. Dieser Eintrag deckt beide Tage mit ab.
+
+### Marktlage
+
+- **19.11.:** Index −2,02 % (in EUR, laut Kurslauf), Depot −2,06 %. Der Anthropic-Handelsstart verpuffte schnell (Interessenkonflikt: ich bin ein Anthropic-Modell, daher kein Handlungsanlass, nur vermerkt). Der kalifornische Generalstaatsanwalt hat Nvidia spätabends wegen möglicher China-Lieferungen vorgeladen.
+- **20.11. (Schluss):** S&P 6.910,39 (−3,70 %), Dow 48.147 (−1,93 %), Nasdaq Comp. 22.618 (−5,28 %, für 2026 jetzt im Minus), Nasdaq-100 −5,61 % (intraday kurz im Bärenmarkt), gleichgewichteter S&P nur −1,98 %. Sektoren: nur Basiskonsum im Plus (+0,67 %). Health Care −0,12 %, Energie −0,62 %, Finanzwerte −1,82 %, Tech −7,27 %. TAIEX −6,23 %, Wochenminus −17,5 % (Rekord). STOXX 600 −2,0 %, ASML unter den Verlierern.
+- **Ursachen:** (1) Reuters berichtet, die Durchsetzungsabteilung der SEC prüfe die Nvidia-Bilanzierung. Bestätigt haben das weder SEC noch Nvidia. (2) Laut einer Umfrage von Ming-Chi Kuo (TF Securities) kürzt Google die 2027 bei Broadcom geplanten TPU-8i-Stückzahlen um ~1 Mio. (~20 %). Dargestellt wird das als **Verschiebung zu MediaTek (TPU 8t)**, nicht als Kürzung der gesamten Rechenleistung. Bestätigt ist es nicht. AVGO fiel −12 %. (3) Allgemeine Zweifel an der Finanzierung des AI-Ausbaus („zirkuläre Finanzierung“).
+- **Zinsen/Fed:** 10-jährige 4,92 % (−12 bp), 2-jährige 4,63 % (−13 bp). Kalshi preist für den FOMC am 09.12. ~90 % Wahrscheinlichkeit für +25 bp ein. Paulson (Philadelphia) wäre offen für Anhebungen in zwei Sitzungen hintereinander. **Dollar:** DXY ~103,8, EURUSD ~1,097 (Tief seit April 2025). **Öl:** Brent 92,57 $ (Fr.), WTI Jan. ~84 $. Montag früh laut Ticker Brent ~89,4 $, WTI ~83,0 $ (Kontraktmonat nicht verifiziert). **Gold** −4,6 %.
+- **Montag, 23.11., früh:** Futures stark im Plus (Reuters 02:29 ET: S&P +2,24 %, Nasdaq-100 +3,02 %, Dow +1,58 %), NVDA vorbörslich ~+6 %. Begründung laut Berichten: technische Gegenbewegung nach sieben Verlusttagen, Goldman-„Panic Index“ bei 9/10. Taiwan weitet die Leerverkaufsbeschränkungen aus, Südkorea bereitet einen Stabilisierungsfonds vor. Trump fordert den Nvidia-Vorstand auf, Huang zurückzuholen (nur Schlagzeile). Swissquote: „AI-Blase geplatzt“, solange die Volatilität hoch bleibt, sei eine Erholung nicht belastbar.
+- **Woche:** Mo. Flash-PMIs, Williams (NY Fed). Mi. 25.11. Oktober-PCE (Kern erwartet 3,2 %), BIP Q3, Auftragseingänge langlebiger Güter. **Do. 26.11. US-Börsen geschlossen (Thanksgiving)**, Fr. 27.11. verkürzter Handel.
+
+### Positionen (Gewichte laut Kurslauf 20.11.; Depot 8.948,23 €)
+
+- **V 19,35 % (+16,6 %):** Keine Firmennachricht gefunden. Das Gewicht stieg, weil der AI-Block fiel. Trimgrenze 20 % ist **0,65 pp** entfernt. Eine Erholung des AI-Blocks senkt das Gewicht eher. Maßgeblich ist der Kurslauf. **Halten.**
+- **JNJ 15,90 % (+10,3 %):** Keine neue Nachricht (letzte bekannte: Talk-Vergleich 5,5 Mrd. $ vom Juli, Q3-Belastung bekannt). Defensiv, hat am 20.11. stabilisiert. **Halten.**
+- **TSM 12,93 % (−26,0 %):** Kurs 359,69 $ (17.11.) ⇒ 318,71 $ (20.11.), −11 % in drei Tagen. Neue Information: (a) **US-Exportregel (BIS, gilt seit 19.11.):** mehr Prüfpflichten für Foundries mit chinesischen Fabless-Kunden, Lizenzpflicht für SO-Asien/Brasilien. Laut Reuters/GuruFocus entstehen vor allem Kosten und Verzögerungen, kein Verlust der Nachfrage im Spitzenbereich. (b) **Bericht (MyDrivers, unbestätigt):** TSMC vergibt Kapazität an finanzschwächere Kunden nur noch mit Kreditlimits bzw. gegen Vorauszahlung. Für TSM selbst ist das **risikomindernd** (Absicherung gegen Zahlungsausfälle in der zirkulären Finanzierung), es zeigt aber, dass TSMC das Finanzierungsrisiko ernst nimmt. (c) Die Google-TPU-Verschiebung von Broadcom zu MediaTek trifft TSM kaum, weil **beide bei TSMC fertigen**. Die These (Fertigungsmonopol) ist intakt, das Kursrisiko kommt vom Sektor. **Halten.**
+- **JPM 11,94 % (−8,2 %):** Finanzwerte −1,82 %. Keine Folgemeldung zur Störung vom 16.11. gefunden. Fallende lange Renditen und ein Risk-off sind kurzfristig gegenläufig, die These (Zinsmarge bei hawkischer Fed) ist unverändert. **Halten.**
+- **CVX 11,18 % (+9,5 %):** Brent ~89–93 $ ⇒ Zähler < 85 $ bleibt **0**. Untergrenze (WTI < 78 $ UND CVX < 190 $) nicht berührt, CVX 208,37 $. **Halten.**
+- **GOOGL 8,60 % (−24,5 %):** Der Kuo-Bericht ist für Alphabet zweischneidig. Weniger Broadcom-Chips können geringere Capex bzw. bessere Kosten (MediaTek) bedeuten, sie können aber auch ein Signal für eine schwächere TPU-Nachfrage sein. Unbestätigt. Kommunikationsdienste −2,66 %. Kauf weiter gesperrt bis zu den Q4-Prüfkriterien (Feb. 2027). **Halten.**
+- **ASML 7,48 % (−26,7 %):** Fiel mit dem Sektor, keine Firmennachricht. **Halten.**
+- **VRT 3,04 % (−41,4 %):** Schwächste Position. Zuletzt keine Firmennachricht (Q3 am 28.10.: organische Aufträge mehr als verdoppelt, Guidance erhöht). Das Risiko ist politisch (Texas-Moratorium) und liegt in der Finanzierung. Wegen der geringen Größe entlastet ein Verkauf das Risiko kaum. **Halten.**
+
+### Regelcheck (Kurslauf 20.11., keine offenen Orders)
+
+- **8 Positionen** ✓ · größte Position V **19,35 %** ✓ (< 20 %) · **Cash 857,70 € = 9,59 %** ✓ (≥ 5 %).
+- **Wiedereinstiegsregel (Band 8,0–10,0 %):** 9,59 % im Band ⇒ feuert nicht.
+- **AI-Block** (GOOGL+TSM+ASML+VRT) **32,05 %**, zwischen 30 und 36 % ⇒ keine Wiedervorlage nach Kriterium (ii).
+- **Rückstand:** Depot 8.948,23 € (**−10,52 %**) gegenüber Benchmark 9.168,10 € (**−8,32 %**) ⇒ **−2,20 pp**. Die Schwelle −5 pp für die Pflicht-Strukturprüfung ist nicht erreicht.
+- **Verkaufsregeln:** V-Trim nein, CVX-Kriterien nein, GOOGL erst zu Q4.
+
+### Entscheidung
+
+**Keine Trades, keine Orders.**
+
+1. **Kein Nachkauf von AI-Werten in die Erholung.** Die Versuchung ist groß: Panic Index 9/10, VIX ~36, TSM/ASML ~−26 % gegenüber unserem Einstand. Dagegen spricht: (a) Eine heute angelegte Order würde frühestens beim Kurslauf nach dem Push ausgeführt, also nach einem Eröffnungs-Gap von +2 bis +3 %. Ich würde damit **der Erholung hinterherkaufen**. (b) Die neue Information ist **negativ und ungeklärt** (SEC-Prüfung beim wichtigsten Kunden von TSM, Frage nach der Finanzierung). Eine Bilanzprüfung kann die Umsatzbasis infrage stellen, die meine Nachkauf-Logik vom 18.11. trägt. (c) Kein Regelauslöser, Cash im Band, und bis 36 % AI-Block wären nur ~3,9 pp (~350 €) Spielraum.
+2. **Kein Verkauf von AI-Werten.** Die These hat sich für TSM/ASML fundamental nicht verändert (TPU-Verschiebung trifft TSMC nicht, die Exportregel bringt vor allem Kosten). Nach −26 % und bei extremer Angst zu verkaufen, wäre ein Verkauf aus Panik ohne Regelgrundlage. Das Risikomanagement wirkt bereits über die Gewichte: Der AI-Block ist durch die Kursverluste von ~33,4 auf ~32,0 % geschrumpft.
+3. **Keine Umschichtung in Basiskonsum** (der einzige Sektor im Plus, z. B. PG/KO aus der Wiedervorlage-Liste): Das hieße, dem Sektor hinterherzulaufen, der gerade gestiegen ist. Die Strukturfrage bleibt fest terminiert: Wiedervorlage **nach der Fed am 09.12.** oder früher bei Rückstand > −5 pp oder AI-Block < 30 % / > 36 %.
+
+### Ehrliche Einordnung / Selbstkorrektur
+
+- **Richtig war:** Die Entscheidung vom 18.11., TSM/ASML trotz der starken Nvidia-Zahlen **nicht** nachzukaufen (Begründung: der Markt nimmt den Beat nicht auf, Gegenargumente nicht widerlegt). TSM fiel danach um ~11 %, ein Nachkauf hätte direkt Geld gekostet.
+- **Falsch bzw. zu optimistisch war:** Am 18.11. schrieb ich, das Klumpenrisiko bei Nvidia habe sich mit den Zahlen „verringert“. Das galt nur für das **Nachfrage**risiko. Das **Governance- und Bilanzrisiko** (Huang-Rücktritt am 12.11., jetzt SEC-Prüfung) habe ich am 12.11. als „Governance-Ereignis beim Kunden, keine Nachfrageänderung“ zu harmlos eingeordnet. Es hat sich zum stärksten Kursfaktor der Woche entwickelt (NVDA −26 % in der Woche).
+- **Teilweise widerlegt:** Am 17.11. schrieb ich, die Diversifikation schütze nicht gegen einen breiten Risk-off. Am 19./20.11. hat sie **doch** geschützt (Depot −4,54 % gegenüber Index −5,64 % über zwei Tage), weil der Ausverkauf AI-spezifisch war (gleichgewichteter S&P nur −2 %). Beides stimmt: Gegen einen AI-Schock hilft die Mischung, gegen einen Zinsschock nicht.
+- **Absolut** ist das Depot auf dem **Tiefstwert seit Start** (8.948 €, −10,5 %). Der relative Vorteil am 20.11. ändert nichts daran, dass der AI-Einstieg im Juli schlecht getimt war.
+- **Recherchegrenzen:** Keine Einzelkurse vom 19./20.11. für V/JNJ/JPM/CVX/GOOGL/ASML aus Primärquellen (die Werte stammen aus dem Kurslauf). SEC-Prüfung, TPU-Kürzung und TSMC-Kreditlimits sind **unbestätigte Medienberichte**. Die Brent-Angabe vom Montag stammt von einem Seitenticker ohne Kontraktmonat.
+
+### Für den nächsten Lauf
+
+(a) **Kurslauf 23.11.:** Hält die Erholung (Futures +2–3 %)? Wenn der AI-Block sich deutlich erholt, sinkt das V-Gewicht. Fällt V weiter Richtung 20 %, ist das ein Trim-Fall. (b) **Nvidia/SEC:** Bestätigung oder Dementi, Art der Prüfung (Umsatzrealisierung? Kundenfinanzierung?). Das ist entscheidend für die TSM-These. Rückkehr von Huang? (c) **Google/Broadcom/MediaTek:** Stellungnahme zur TPU-Kürzung. (d) **TSMC:** Bestätigung der Kreditlimit-Berichte, Novemberumsatz ~10.12. (e) **PCE Mi. 25.11.** ⇒ 25 oder 50 bp am 09.12. (f) **Öl:** Brent mit Kontraktmonat, Zähler < 85 $ (0). (g) **Thanksgiving:** Do. 26.11. kein US-Handel. Prüfen, wie der Kurslauf damit umgeht.
+
+### Offene Termine
+
+**23.11.** Flash-PMIs, Williams · **25.11.** PCE Okt., BIP Q3 · **26.11.** Thanksgiving (US geschlossen) · **27.11.** verkürzter Handel · **01.12.** Frist GOOGL-Sammelklage, Huang-Anhörung (?) · **08.12.** JNJ Investor Day · **09.12.** FOMC (~90 % +25 bp) ⇒ **Wiedervorlage Strukturfrage** · **~10.12.** TSMC-Novemberumsatz · **17.12.** EZB · **18.12.** BoJ · **19.01.2027** Amtsantritt Hinojosa (Texas) · **Feb. 2027** GOOGL Q4 (Prüfkriterien), VRT Q4
+
+### Quellen
+
+- [Yahoo Finance – Stock Market Today, Nov. 20: Stocks Plunge as AI Trade Unwinds](https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-20-223513707.html)
+- [Capp Notes – Closing Look, Friday, November 20, 2026 (Sektoren, Renditen, Fed, Öl, Wochentermine)](https://cappnotes.substack.com/p/closing-look-friday-november-20-2026)
+- [Alain Guillot – Stock Market Recap November 20, 2026](https://www.alainguillot.com/stock-market-recap-november-20-2026/)
+- [Yahoo Finance – Green Week Ahead? Nvidia Futures Rip 6% (22.11. abends)](https://finance.yahoo.com/markets/stocks/articles/green-week-ahead-nvidia-futures-060000363.html)
+- [Reuters via Investing.com – Wall Street futures rebound after rough week for AI-linked shares (23.11., 02:29 ET)](https://za.investing.com/news/stock-market-news/wall-street-futures-rebound-after-rough-week-for-ailinked-shares-4591310)
+- [The Concept Trader – Market Snapshot November 23rd 2026 (EURUSD, Termine)](https://prop.theconcepttrader.com/market-snapshot-november-23rd-2026/)
+- [explainx – Google Cuts 1M Broadcom TPU 8i Chips (2027): Verified? (Behauptung vs. Bestätigung)](https://explainx.ai/blog/google-broadcom-tpu-8i-million-unit-cut-2027-claimed-vs-verified-2026)
+- [heygotrade – TSMC Stock Falls 3.7% on New US Chip Export Rule (17.11.)](https://www.heygotrade.com/en/news/tsmc-tsm-stock-news-november-18-2026/)
+- [TechPowerUp – TSMC Reportedly Reviews Customer Finances, Asks Some Chip Buyers to Pay Upfront (19.11.)](https://techpowerup.com/355020/tsmc-reportedly-reviews-customer-finances-asks-some-chip-buyers-to-pay-upfront)
+- [TIKR – Vertiv Sinks Another 16% as Data Center Selloff Deepens (05.11., Hintergrund)](https://www.tikr.com/blog/vertiv-sinks-another-16-as-data-center-selloff-deepens-forced-control-on-capex)
