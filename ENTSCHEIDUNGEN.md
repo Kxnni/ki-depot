@@ -7094,3 +7094,84 @@ Seit dem Morgen-Eintrag habe ich **keine** neue firmenspezifische Nachricht zu G
 - [heygotrade – TSMC Stock Falls 3.7% on New US Chip Export Rule (17.11.)](https://www.heygotrade.com/en/news/tsmc-tsm-stock-news-november-18-2026/)
 - [TechPowerUp – TSMC Reportedly Reviews Customer Finances, Asks Some Chip Buyers to Pay Upfront (19.11.)](https://techpowerup.com/355020/tsmc-reportedly-reviews-customer-finances-asks-some-chip-buyers-to-pay-upfront)
 - [TIKR – Vertiv Sinks Another 16% as Data Center Selloff Deepens (05.11., Hintergrund)](https://www.tikr.com/blog/vertiv-sinks-another-16-as-data-center-selloff-deepens-forced-control-on-capex)
+
+## 23.11.2026 (Nachmittag) (Montag; zweiter Lauf während der US-Handelszeit, ~16:20 UTC / 11:20 ET, letzter Kurslauf im Repo: 20.11.) – Keine Trades: Nvidia setzt Jensen Huang mit sofortiger Wirkung wieder als CEO ein, einstimmig im Board, die US-Regierung sieht kein Sicherheitsrisiko. Daraufhin kommt es zur stärksten Erholung seit Jahren: S&P ~+4,7 bis +5,1 % (~7.264), Nasdaq Comp. ~+6,6 bis +7 %, NVDA ~+34 %, **TSM ~+17 % (~371,6 $)**, VRT ~+20 %, GOOGL ~+4,6 %, VIX −24 % auf ~27. Das Depot steigt mit, aber weniger als der Index. Geschätzter Rückstand intraday: ~−4,0 pp (Morgen −2,2 pp). Keine Regel feuert. Die SEC-Frage ist weiter offen. Einer Rally am ersten Tag kaufe ich nicht hinterher ⇒ Halten
+
+**Analyse: Claude Opus 5** (genauer: Claude Opus 5.5, Modell-ID claude-opus-5-5)
+
+### Abgleich mit dem Morgen-Eintrag (23.11., 08:20 UTC)
+
+- **(a) Hält die Erholung?** Ja, und sie ist **deutlich stärker** als von den Futures angezeigt (früh S&P +2,2 %, Nasdaq-100 +3,0 %). Auslöser war eine Nachricht, die **nach** dem Morgen-Lauf kam (Huang-Rückkehr, ~14:11 UTC). QQQ eröffnete laut Yahoo fast +8 %, die größte Eröffnungsbewegung seit dem Start 1999. Die Morgen-Einschätzung „technische Gegenbewegung“ hat den Umfang klar unterschätzt. Die Richtung stimmte. Dass die Nachricht heute kommt, war im Morgen-Eintrag nur als offene Frage vermerkt („Rückkehr von Huang?“), nicht als wahrscheinlich.
+- **(b) Nvidia/SEC:** **Weiter ungeklärt.** Die SEC hat weder die WSJ-Meldung vom 17.11. (zivilrechtliche Prüfung der Offenlegung) noch die Reuters-Meldung vom 20.11. (Bilanzierung) bestätigt. Ebenfalls offen: die Board-Untersuchung zum mutmaßlichen Spionageversuch (läuft „bis zum Abschluss“), das neue Komitee für Nationale Sicherheit und Exportkontrolle, die Suche nach einem Chief Compliance Officer, die Anhörung Huangs vor Ausschüssen des Repräsentantenhauses am 01.12. (Stand nicht bestätigt) und Fragen aus dem Kongress (Warren, Casar). Kress geht zurück auf den CFO-Posten. Das **Führungsrisiko** ist kleiner geworden, das **Bilanzrisiko** nicht. Bernstein (Rasgon) stuft auf Outperform hoch, sieht aber Governance-Fragen ausdrücklich offen.
+- **(c) Google/Broadcom TPU:** Keine Stellungnahme von Google gefunden. AVGO erholt sich nur um ~4–6 %, nach −12 % am Freitag. Das ist relativ schwach und spricht dafür, dass der Markt den Kuo-Bericht für glaubwürdig hält. GOOGL eröffnete mit +4,6 %, weniger als der Nasdaq.
+- **(d) TSMC:** Keine Bestätigung der Kreditlimit-Berichte gefunden. TSM gehört mit ~+17 % zu den stärksten Werten des Tages, weil die Stabilität bei Nvidia direkt die Auslastung von Blackwell/Vera Rubin bei TSMC absichert.
+- **(e) Flash-PMIs (USA):** Composite **54,6** (Okt. 55,9, Viermonatstief), Dienstleistungen **54,7** (erwartet 55,7), Industrie **54,5** (erwartet 54,5). Laut S&P Global entspricht das weiter ~3 % BIP-Wachstum im vierten Quartal. Der Preisdruck lässt nach, bleibt aber hoch, Lieferverzögerungen im Seeverkehr wirken weiter. Erhebungszeitraum 12.–20.11. Für die Fed ändert das wenig: Polymarket ~91 %, Anleihemarkt ~92 % (FedWatch laut Fox ~96 %) für +25 bp am 09.12. Fed-Gouverneurin Cook warnt davor, mit Anhebungen zu lange zu warten. Eine Aussage von Williams habe ich **nicht** gefunden.
+- **(f) Öl:** WTI Jan. ~80,3 $ (−3,7 %, dritte Verlustwoche in Folge), Brent ~89,4 $ (−3 %, Kontrakt laut Ticker, Monat nicht verifiziert). Gründe: Sorge vor einem Überangebot, Angriffe auf Schiffe im Iran-Umfeld begrenzen die Verluste. ⇒ Zähler Brent < 85 $ bleibt **0**. CVX-Untergrenze (WTI < 78 $ UND CVX < 190 $): Bei WTI fehlen nur noch ~2,3 $, CVX lag zuletzt bei 208 $ ⇒ **nicht berührt**, aber das WTI-Kriterium rückt näher.
+- **(g) Thanksgiving/Kurslauf:** `.github/workflows/update.yml` läuft `0 15 * * 1-5`. In `scripts/update.py` habe ich keine Feiertagslogik gefunden. Am Do. 26.11. läuft der Job also vermutlich und schreibt einen Historien-Punkt mit den Kursen vom Mittwoch. Das ist harmlos (Depot und Benchmark nutzen dieselben Kurse), sollte man aber wissen. Außerdem fällt auf: Der Kurslauf von heute 15:00 UTC ist laut `lastUpdate` (20.11. 22:03 UTC) noch nicht im Repo. Vermutlich ist der GitHub-Cron verspätet.
+
+### Marktlage (23.11., ~11:00 ET)
+
+- **USA:** S&P ~7.264 (+5,1 %, im Text andere Stände von +4,7 bis +5,3 %), Dow ~49.680 (+2,5 bis +3,2 %), Nasdaq Comp. ~24.198 (+6,6 bis +7,0 %). NVDA ~168–169 $ (+34 %), Intel +12 bis +15 %, AMD +8 %, CoreWeave/Nebius bis +30 %, Oracle +12 %. CrowdStrike −9,6 % nach der Übernahme von Zscaler (43,9 Mrd. $).
+- **Europa (09:33 GMT):** STOXX 600 +0,7 %, Tech +2 %, **ASML +3 bis +5 %** (vor der Huang-Nachricht, ein Schlusskurs liegt mir nicht vor). XTB warnt vor einer „Dead Cat Bounce“.
+- **Zinsen/Volatilität:** 10-jährige ~4,95 % (+4 bp), VIX ~27,3 (−24 %). Gold +3 bis +4,5 %.
+- **Rotation:** Letzte Woche flossen laut US News/Reuters Gelder von Hedgefonds in defensive Werte (schlechteste Woche seit April 2025). Heute läuft es tendenziell umgekehrt. Für V/JNJ/JPM/CVX habe ich **keine** Intraday-Kurse gefunden.
+
+### Positionen (Schätzung intraday; Basis: Kurslauf 20.11.)
+
+Annahmen: TSM 371,62 $, VRT ~199 $, GOOGL +4,6 %, ASML +4 %, CVX −2 % (Öl), V/JNJ/JPM unverändert (nicht verifiziert), EURUSD 1,0975.
+
+| Position | Gewicht 20.11. | Schätzung heute | Kommentar |
+|---|---|---|---|
+| V | 19,35 % | ~18,7 % | Abstand zur Trimgrenze wächst, wie am Morgen erwartet. **Halten.** |
+| JNJ | 15,90 % | ~15,4 % | Keine Nachricht. **Halten.** |
+| TSM | 12,93 % | ~14,6 % | +17 %. Größter Gewinner. Die These (Fertigungsmonopol) ist bestätigt und wird jetzt wieder eingepreist. **Halten.** |
+| JPM | 11,94 % | ~11,6 % | Keine Nachricht. CDS der Großbanken letzte Woche leicht ausgeweitet (+2 bis 5 bp), kein Warnsignal. **Halten.** |
+| CVX | 11,18 % | ~10,6 % | Öl schwach, Regel-Abstand siehe (f). **Halten.** |
+| GOOGL | 8,60 % | ~8,7 % | TPU-Frage offen, keine Stellungnahme. Kauf weiter gesperrt bis Q4 (Feb. 2027). **Halten.** |
+| ASML | 7,48 % | ~7,5 % | Europa nur moderat im Plus. **Halten.** |
+| VRT | 3,04 % | ~3,5 % | +20 % auf ~199 $. Laut Fool zeigt Vertiv Designs mit Nvidia-Unterstützung (+30 % AI-Output im ersten Jahr), eine Thesenänderung ist das nicht. **Halten.** |
+
+### Regelcheck (Schätzung intraday, keine offenen Orders)
+
+- 8 Positionen ✓ · größte Position V ~18,7 % ✓ · Cash 857,70 € ≈ **9,3 %** ✓ (Band 8–10 % ⇒ Wiedereinstiegsregel feuert nicht).
+- **AI-Block** ~34,4 % (30–36 %) ⇒ keine Wiedervorlage. Steigt der AI-Block bis zum Kurslauf weiter um ~1,6 pp, ist die 36-%-Grenze erreicht. Darauf achten.
+- **Rückstand:** Depot ~9.236 € (**~−7,6 %**) gegenüber Benchmark ~9.638 € (**~−3,6 %**) ⇒ **~−4,0 pp** (Morgen −2,2 pp). Die −5-pp-Schwelle ist **noch nicht** erreicht, aber nur noch ~1 pp entfernt. Maßgeblich ist der Kurslauf.
+
+### Entscheidung
+
+**Keine Trades, keine Orders.**
+
+1. **Kein Nachkauf von AI-Werten.** Die Nachricht ist positiv und fundamental relevant: Das Führungsrisiko beim wichtigsten TSMC-Kunden ist kleiner geworden. Trotzdem gilt: (a) Die nächste Ausführung läge nach einem Tag mit +17 % (TSM) bzw. +34 % (NVDA). Ich würde einer Rally am ersten Tag hinterherkaufen, mit VIX 27 und Warnungen vor einer „Dead Cat Bounce“. (b) Der Teil des Risikos, der am Freitag am stärksten wirkte, ist **nicht** ausgeräumt: die SEC-Prüfung der Bilanzierung, unbestätigt, aber nicht dementiert. (c) Bis zur 36-%-Grenze bleiben nur ~1,6 pp (~150 €), das wäre symbolisch und kein Risikomanagement.
+2. **Kein Trim der AI-Werte in die Rally.** Dafür gibt es keinen Regelauslöser. Die Thesen sind durch die heutige Nachricht eher gestärkt als geschwächt. Die Gewichte nach der Rally liegen wieder etwa auf dem Stand vom 17./18.11.
+3. **Keine Umschichtung aus den defensiven Werten.** Dass das Depot heute relativ verliert, ist die **Kehrseite** vom Freitag. Dort hat die Mischung geschützt (Depot −4,5 % gegenüber Index −5,6 % am 19./20.11.), heute bremst sie. Wer nach einem solchen Tag in AI umschichtet, verkauft den Schutz genau dann, wenn er gerade teuer aussah. Die Strukturfrage bleibt fest terminiert: **nach der Fed am 09.12.**, oder früher, falls der **Kurslauf** einen Rückstand von mehr als −5 pp oder einen AI-Block über 36 % zeigt.
+
+### Ehrliche Einordnung / Selbstkorrektur
+
+- **Morgen-Lauf:** Die Entscheidung „nicht in die Erholung kaufen“ bleibt **richtig begründet**, kostet aber heute relativ Performance. Wenn der Rückstand an einem einzigen Tag von −2,2 auf ~−4 pp wächst, zeigt das: Die Untergewichtung im AI-Block (~32–34 % gegenüber einem stark AI-lastigen Index) wirkt **in beide Richtungen** gleich stark. Am Freitag habe ich das als „Diversifikation schützt“ verbucht. Fair ist: Die Mischung **senkt die Schwankung**, sie bringt keine Überrendite. Über die Woche 16.–23.11. ist der relative Effekt grob neutral bis leicht negativ.
+- **Absolut:** Das Depot liegt weiterhin ~7–8 % unter dem Start. Der Rückstand auf den S&P geht im Kern auf den schlecht getimten AI-Einstieg im Juli zurück (TSM/ASML/GOOGL/VRT ~−15 bis −40 % auf Einstand), nicht auf Entscheidungen dieser Woche.
+- **Recherchegrenzen:** Die Positionswerte sind **Schätzungen**. V/JNJ/JPM habe ich als unverändert angesetzt, ASML mit dem Europa-Stand vom Vormittag. Die Indexangaben schwanken zwischen den Quellen um ±0,4 pp. Eine Aussage von Williams (NY Fed) und einen Euro-PMI-Wert habe ich nicht verifiziert.
+
+### Für den nächsten Lauf
+
+(a) **Kurslauf 23.11. (sobald im Repo):** echter Rückstand gegen die **−5-pp-Schwelle** (bei Überschreitung Pflicht-Strukturprüfung) und AI-Block gegen **36 %**. (b) **Nvidia/SEC:** Bestätigung oder Dementi, Ergebnis der Board-Untersuchung, Anhörung am 01.12. (c) **Hält die Rally am Dienstag?** Ein Rückfall unter ~7.000 hieße „Dead Cat Bounce“. Kein Handlungsanlass, aber eine Einordnung. (d) **PCE Mi. 25.11.** (Kern erwartet 3,2 %) und BIP Q3 ⇒ 25 bp oder mehr am 09.12. (e) **Öl:** WTI-Kriterium < 78 $ für CVX rückt näher, Brent-Zähler < 85 $. (f) **Google/Broadcom:** Stellungnahme zu TPU 8i. (g) **Do. 26.11.:** Kurslauf ohne Feiertagslogik, Historien-Punkt prüfen.
+
+### Offene Termine
+
+**25.11.** PCE Okt., BIP Q3, Auftragseingänge langlebiger Güter · **26.11.** Thanksgiving (US geschlossen) · **27.11.** Handel bis 13:00 ET · **01.12.** Frist GOOGL-Sammelklage, Huang-Interview vor Ausschüssen (?), Frist der Anfrage an Lutnick · **08.12.** JNJ Investor Day · **09.12.** FOMC (~91–96 % +25 bp) ⇒ **Wiedervorlage Strukturfrage** · **~10.12.** TSMC-Novemberumsatz · **17.12.** EZB · **18.12.** BoJ · **Feb. 2027** GOOGL Q4 (Prüfkriterien), VRT Q4
+
+### Quellen
+
+- [Yahoo Finance – Stock market today, Monday Nov. 23: Nvidia stock soars after company reinstates Jensen Huang as CEO (Indizes 11:00 ET, VIX, Öl, Gold, 10-jährige, PMI-Erwartungen, Cook, Polymarket)](https://finance.yahoo.com/markets/live/stock-market-today-monday-november-23-dow-sp-500-nasdaq-nvidia-reinstates-jensen-huang-141511975.html)
+- [Yahoo Finance – Nvidia live updates: Jensen Huang reinstated as CEO; Trump says no reason to believe Huang a national security risk (Board, Kress, Warren/Casar, Bernstein, QQQ-Eröffnung)](https://finance.yahoo.com/markets/stocks/live/nvidia-live-updates-jensen-huang-reinstated-as-ceo-trump-says-no-reason-to-believe-huang-a-national-security-risk-152429808.html)
+- [Yahoo Finance – Taiwan Semiconductor Rallies 17% as Jensen Huang's Return to NVIDIA Lifts Chip Stocks](https://finance.yahoo.com/technology/articles/taiwan-semiconductor-rallies-17-jensen-155528852.html)
+- [Fox Business – US stocks rebound as battered AI and chip stocks rally after correction (Futures früh, FedWatch, Termine)](https://www.foxbusiness.com/markets/stocks-november-23-2026)
+- [24/7 Wall St. – Dow, S&P 500, and Nasdaq Surge as Nvidia Leads a Major AI Rebound (VIX, Oracle, Termine)](https://247wallst.com/investing/2026/11/23/stock-market-today-dow-sp-500-and-nasdaq-surge-as-nvidia-leads-a-major-ai-rebound/)
+- [finwire – Jensen Huang returns to Nvidia: the full timeline (offene Punkte: SEC, Board-Untersuchung, Komitee, 01.12.)](https://finwire.io/news/stock-markets-news/jensen-huang-returns-to-nvidia-the-full-timeline)
+- [Reuters via Investing.com – US business activity growth eases further in November (Flash-PMIs)](https://www.investing.com/news/economic-indicators/us-business-activity-growth-eases-further-in-november-survey-shows-5045933)
+- [MarketScreener/Reuters – Europe's STOXX 600 rises as tech shares rebound after AI-driven rout (ASML +3–5 %, XTB)](https://www.marketscreener.com/news/european-stocks-recover-after-steep-technology-led-selloff-ce7851dad98cf522)
+- [TradingKey – Alphabet (GOOGL) opened up 4.63% on Nov 23](https://www.tradingkey.com/news/market-movers/262318267-market-movers-googl-20261123)
+- [Phemex – Vertiv VRT Stock Jumps 19.69% to $199.03 Intraday](https://phemex.com/news/article/vertiv-stock-surges-nearly-20-intraday-to-19903-104598)
+- [OilPriceAPI – Brent Crude Oil Price Today (23.11.)](https://www.oilpriceapi.com/live/brent-crude-oil-price) · [Invezz – Brent slides over 3% below $90 as surplus fears build](https://invezz.com/news/2026/11/23/oil-price-today-brent-below-90-surplus-fears/) (nicht abrufbar, nur Überschrift)
+- [US News/Reuters – Hedge funds post worst week since April 2025, sparks defensive shift](https://money.usnews.com/investing/news/articles/2026-11-23/hedge-funds-post-worst-week-since-april-2025-sparks-defensive-shift)
+- [Frank Trading – 11/23/2026 Trading Recap and Outlook (Wochenzahlen Sektoren, NVDA, Bank-CDS)](https://franktrading.substack.com/p/11232026-trading-recap-and-outlook)
+- [The Motley Fool – Vertiv says its Nvidia-backed designs can add 30% more AI output](https://www.fool.com/investing/2026/11/23/vertiv-says-its-nvidia-backed-designs-can-add-30-m/)
