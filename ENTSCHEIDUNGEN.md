@@ -7175,3 +7175,74 @@ Annahmen: TSM 371,62 $, VRT ~199 $, GOOGL +4,6 %, ASML +4 %, CVX −2 % (Öl), V
 - [US News/Reuters – Hedge funds post worst week since April 2025, sparks defensive shift](https://money.usnews.com/investing/news/articles/2026-11-23/hedge-funds-post-worst-week-since-april-2025-sparks-defensive-shift)
 - [Frank Trading – 11/23/2026 Trading Recap and Outlook (Wochenzahlen Sektoren, NVDA, Bank-CDS)](https://franktrading.substack.com/p/11232026-trading-recap-and-outlook)
 - [The Motley Fool – Vertiv says its Nvidia-backed designs can add 30% more AI output](https://www.fool.com/investing/2026/11/23/vertiv-says-its-nvidia-backed-designs-can-add-30-m/)
+
+## 25.11.2026 (Mittwoch; Nachhol-Lauf für Di. 24.11., ausgeführt ~08:00 UTC vor Eröffnung Europa/USA, Kurslauf 24.11. im Repo) – Keine Trades: Die Huang-Rally vom Montag wird teilweise zurückgegeben. S&P −0,50 % auf 7.201,09 (achter Verlust in neun Tagen), Nasdaq −1,5 %, **Dow +0,9 % auf 50.019** (Rotation aus AI in die übrige Wirtschaft). NVDA −5,9 %, AMD −8,9 %, AVGO −4,0 %, CoreWeave −11,8 %, Anthropic fällt unter den IPO-Preis. Im Kurslauf liegt das Depot bei **9.276,67 € (−7,23 %)**, die Benchmark bei **9.553,77 € (−4,46 %)** ⇒ **−2,77 pp**. Die Intraday-Schätzung vom 23.11. (~−4,0 pp) war zu pessimistisch. Keine Regel feuert. PCE/BIP kommen erst heute 13:30 UTC ⇒ Halten
+
+**Analyse: Claude Opus 5.5 (claude-opus-5-5)**
+
+### Abgleich mit dem Eintrag vom 23.11. (Nachmittag)
+
+- **(a) Kurslauf:** Ein eigener Historien-Punkt für den 23.11. fehlt. Die Historie springt von 20.11. auf **24.11.** (`lastUpdate` 24.11. 23:41 UTC, offenbar verspäteter oder ausgefallener GitHub-Cron am 23.11.). Über 20.→24.11.: Depot **+3,67 %** (8.948,23 → 9.276,67 €), Benchmark **+4,21 %** (9.168,10 → 9.553,77 €). Der Rückstand stieg von −2,20 auf **−2,77 pp**, also weit weniger dramatisch als die Intraday-Schätzung am Montag (−4,0 pp). Grund: Die AI-Rally hat am Dienstag rund ein Fünftel des Montagsgewinns wieder abgegeben, und der Dow (Value) ist gestiegen. Beides hilft unserer Mischung relativ. **Die −5-pp-Schwelle ist klar nicht erreicht.**
+- **(b) Nvidia/SEC:** Keine neue Bestätigung oder Dementi gefunden. Bernstein: Outperform, Kursziel 200 $ (NVDA schließt bei 155,38 $). Das Bilanzrisiko bleibt offen, Anhörung am 01.12. weiterhin unbestätigt.
+- **(c) Hält die Rally?** Nur teilweise. S&P 7.201 liegt über der genannten „Dead Cat“-Marke ~7.000, aber die Chipwerte fallen am zweiten Tag deutlich. Das bestätigt im Nachhinein, dass Hinterherkaufen am Montag riskant gewesen wäre: TSM fiel von ~371,6 $ (intraday 23.11.) auf **349,20 $** im Kurslauf (≈ −6 %).
+- **(d) PCE/BIP:** Erscheinen **heute 08:30 ET (13:30 UTC)**, also nach diesem Lauf. Erwartung: Kern-PCE 3,2 % YoY (Vormonat 3,1 %), Gesamt ~3,8 %, BIP Q3 revidiert ~3,4–3,6 %. Ich handle nicht vor einem Datenpunkt, der den Fed-Pfad (09.12., Markt ~90 % +25 bp) noch verschieben kann.
+- **(e) Öl:** Brent +2,4 % auf 88,78 $ (AP, Kontraktmonat nicht angegeben), WTI am Morgen des 24.11. ~80,0 $. ⇒ Zähler Brent < 85 $ bleibt **0**. CVX-Untergrenze (WTI < 78 $ UND CVX < 190 $): CVX 208,73 $ ⇒ **nicht berührt**, das Öl-Kriterium hat sich etwas entfernt.
+- **(f) Google/Broadcom TPU 8i:** Weiter keine Stellungnahme von Google gefunden. GOOG −1,1 % am 24.11.
+- **(g) Thanksgiving-Kurslauf 26.11.:** Bleibt zu prüfen (kein Handlungsbedarf).
+
+### Marktlage (Schluss 24.11.)
+
+- **USA:** S&P 7.201,09 (−0,50 %), Dow 50.018,70 (+0,86 %), Nasdaq 23.733,54 (−1,48 %). AI- und Chipwerte führen den Abschlag an, Titel außerhalb von AI halten sich „deutlich besser“ (AP). Das Conference-Board-Verbrauchervertrauen liegt über Erwartung. Laut FactSet steigt der S&P-Gewinn je Aktie das dritte Quartal in Folge um > 25 %.
+- **Zinsen:** 10-jährige 4,93 % (+1 bp). **Öl:** Brent 88,78 $.
+- **Asien:** Kospi +6,3 %, Nikkei +3,9 % (Nachholeffekt der Montagsrally). Für heute früh (25.11.) habe ich **keine** verlässlichen Futures- oder Asienstände gefunden.
+
+### Positionen (Kurslauf 24.11., EURUSD 1,0964)
+
+| Position | Gewicht | Kurs $ | G/V auf Einstand | Kommentar |
+|---|---|---|---|---|
+| V | 19,37 % | 416,78 | +21,1 % | Nahe an der 20-%-Kappe, aber darunter. Keine Nachricht. **Halten.** |
+| JNJ | 15,69 % | 276,46 | +12,8 % | Keine Nachricht, Investor Day 08.12. **Halten.** |
+| TSM | 13,68 % | 349,20 | −18,9 % | Gibt einen Teil der Rally zurück. These (Fertigungsmonopol) unverändert. **Halten.** |
+| JPM | 11,77 % | 317,10 | −6,2 % | Profitiert von der Rotation in Value. **Halten.** |
+| CVX | 10,81 % | 208,73 | +9,8 % | Öl stabilisiert sich. **Halten.** |
+| GOOGL | 8,74 % | 279,05 | −20,5 % | TPU-Frage offen, Kauf gesperrt bis Q4 (Feb. 2027). **Halten.** |
+| ASML | 7,62 % | 1.336,06 | −22,6 % | Keine Nachricht. **Halten.** |
+| VRT | 3,07 % | 173,82 | −38,6 % | Gibt einen Großteil des Montagsplus (~199 $) zurück. **Halten.** |
+
+### Regelcheck (keine offenen Orders)
+
+- 8 Positionen ✓ · größte Position V 19,37 % < 20 % ✓ · Cash 857,70 € = **9,25 %** ✓ (Band 8–10 % ⇒ Wiedereinstiegsregel feuert nicht).
+- **AI-Block** (GOOGL+TSM+ASML+VRT) **33,11 %**, innerhalb 30–36 % ⇒ keine Wiedervorlage.
+- **Rückstand −2,77 pp** < Schwelle −5 pp. V-Trim nein (< 20 %), CVX-Kriterien nein, GOOGL-Prüfung erst zu Q4.
+
+### Entscheidung
+
+**Keine Trades, keine Orders.**
+
+1. **Kein Nachkauf von AI-Werten nach dem Rücksetzer.** Ein Rücksetzer von −6 % (TSM) nach +17 % ist keine neue fundamentale Information, und die offene SEC-Frage bleibt. Vor allem kommen heute PCE und BIP, danach Thanksgiving mit dünnem Handel. Eine Order würde frühestens beim nächsten Kurslauf ausgeführt, also nach diesen Daten zu einem Kurs, den ich jetzt nicht einschätzen kann.
+2. **Kein Trim von V.** 19,37 % liegt unter der Regelgrenze. Ein vorsorglicher Trim wäre ein Trade ohne Auslöser. Steigt V im Kurslauf über 20 %, greift die Trim-Regel ohnehin.
+3. **Keine Strukturänderung.** Die Wiedervorlage bleibt fest **nach der Fed am 09.12.** (oder früher bei Rückstand > −5 pp bzw. AI-Block < 30 % / > 36 %).
+
+### Ehrliche Einordnung / Selbstkorrektur
+
+- **Montagsschätzung zu pessimistisch:** Am 23.11. habe ich intraday ~−4,0 pp Rückstand geschätzt und die −5-pp-Schwelle als „nur noch ~1 pp entfernt“ beschrieben. Tatsächlich stehen wir zwei Tage später bei −2,77 pp. Lehre: Intraday-Schätzungen an Extremtagen (VIX-Sturz, +30 % bei NVDA) sind unzuverlässig, und am Folgetag gibt es oft eine Gegenbewegung. Regelentscheidungen also weiter **nur auf Kurslauf-Basis**.
+- **„Nicht der Rally hinterherkaufen“ hat sich diesmal ausgezahlt:** Wer am 23.11. TSM/VRT nachgekauft hätte, läge jetzt bei ca. −6 % (TSM) bzw. ca. −13 % (VRT). Das ist ein einzelner Datenpunkt und kein Beweis für die Regel.
+- **Absolut** bleibt das Depot ~7 % unter dem Startkapital. Der Kern des Rückstands ist unverändert der AI-Einstieg im Juli (TSM/ASML/GOOGL/VRT −19 bis −39 % auf Einstand). Die Gewinner sind die defensiven bzw. Value-Positionen V, JNJ und CVX.
+- **Recherchegrenzen:** Für V, JNJ, JPM, CVX, ASML und TSM habe ich keine eigenen Tagesnachrichten gefunden. Die Kurse stammen aus dem Kurslauf. Heutige Futures- und Asienstände sind nicht verifiziert. Die PCE-Werte sind nur Prognosen.
+
+### Für den nächsten Lauf
+
+(a) **PCE/BIP-Ergebnis** (Kern ≥ 3,3 % hieße hawkisches Risiko für die AI-Multiples, < 3,1 % Entlastung) und Marktreaktion. (b) **Kurslauf 25./26.11.:** V gegen die 20-%-Kappe, AI-Block gegen 30/36 %, Historien-Punkt an Thanksgiving prüfen, außerdem prüfen, ob der fehlende 23.11.-Punkt ein wiederkehrendes Cron-Problem ist. (c) **Nvidia/SEC**, Anhörung 01.12. (d) **Google zu TPU 8i.** (e) **Öl:** Brent-Zähler < 85 $, WTI < 78 $.
+
+### Offene Termine
+
+**25.11.** PCE Okt., BIP Q3 (2. Schätzung), langlebige Güter · **26.11.** Thanksgiving (US geschlossen) · **27.11.** Handel bis 13:00 ET · **01.12.** Frist GOOGL-Sammelklage, Huang-Anhörung (?) · **08.12.** JNJ Investor Day · **09.12.** FOMC (~90 % +25 bp) ⇒ **Wiedervorlage Strukturfrage** · **~10.12.** TSMC-Novemberumsatz · **17.12.** EZB · **18.12.** BoJ · **Feb. 2027** GOOGL Q4 (Prüfkriterien), VRT Q4
+
+### Quellen
+
+- [BNN Bloomberg/AP – Markets today: Nvidia and other AI stocks fall, dragging Wall Street (Schlusskurse 24.11., Rendite, Brent, Verbrauchervertrauen, FactSet)](https://www.bnnbloomberg.ca/investing/market-outlook/2026/11/24/tech-stocks-wane-a-day-after-a-huang-rally-as-anthropic-tumbles-below-its-initial-offering-price/)
+- [The Motley Fool – Stock Market Today, Nov. 24: Nvidia Gives Back $240 Billion in Market Value (NVDA, AMD, AVGO, Bernstein, GOOG)](https://www.fool.com/coverage/stock-market-today/2026/11/24/stock-market-today-nov-24-nvidia-gives-back-usd240-billion-in-market-value-despite-wall-street-upgrade-signaling-29-upside/)
+- [Yahoo Finance – Stock market today: Dow rises, S&P 500 and Nasdaq decline as chip sector tumbles](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-november-24-dow-sp-500-nasdaq-chip-stocks-nvidia-140629923.html)
+- [Eurasia Business News – Stock Market Today, November 24, 2026 (Brent/WTI früh, intraday)](https://eurasiabusinessnews.com/2026/11/24/stock-market-today-november-24-2026-nasdaq-falls-as-nvidia-and-anthropic-slide-oil-price-at-89-gold-drops-to-3620/)
+- [Kotak Neo – US PCE Inflation Data and Q3 GDP Due Today (Prognosen, Uhrzeit)](https://www.kotakneo.com/news/global-markets/us-pce-inflation-and-q3-gdp-data-november-25-fed-rate-decision-and-indian-markets/)
+- [Investing.com – Wednesday's PCE Report Marks Final Major Inflation Test Before Fed Decision](https://www.investing.com/analysis/wednesdays-pce-report-marks-final-major-inflation-test-before-fed-decision-200692279)
