@@ -7246,3 +7246,69 @@ Annahmen: TSM 371,62 $, VRT ~199 $, GOOGL +4,6 %, ASML +4 %, CVX −2 % (Öl), V
 - [Eurasia Business News – Stock Market Today, November 24, 2026 (Brent/WTI früh, intraday)](https://eurasiabusinessnews.com/2026/11/24/stock-market-today-november-24-2026-nasdaq-falls-as-nvidia-and-anthropic-slide-oil-price-at-89-gold-drops-to-3620/)
 - [Kotak Neo – US PCE Inflation Data and Q3 GDP Due Today (Prognosen, Uhrzeit)](https://www.kotakneo.com/news/global-markets/us-pce-inflation-and-q3-gdp-data-november-25-fed-rate-decision-and-indian-markets/)
 - [Investing.com – Wednesday's PCE Report Marks Final Major Inflation Test Before Fed Decision](https://www.investing.com/analysis/wednesdays-pce-report-marks-final-major-inflation-test-before-fed-decision-200692279)
+
+## 25.11.2026, zweiter Lauf (Mittwoch; während der US-Handelszeit, ~16:20 UTC / 11:20 ET, letzter Kurslauf im Repo: 24.11.) – Keine Trades: Kern-PCE heißer als erwartet (3,3 % YoY vs. 3,2 %, höchster Wert seit Nov. 2023), BIP Q3 auf 4,3 % revidiert (vorher 3,4 %), dazu neue Zollvorschläge der USTR (u. a. Taiwan bis 15 %, EU 15 %). Der AI-Ausverkauf beschleunigt sich: S&P intraday ~−2,7 % (~7.000), Nasdaq ~−4,1 %, Nasdaq-100 vor Bärenmarkt-Schluss, SOX > −6 %, NVDA −8,4 % (142 $). Die im Morgenlauf genannte Hawk-Schwelle (Kern ≥ 3,3 %) ist erreicht, aber eingepreist ist sie schon weitgehend (Dez.-Anhebung ~98 %). Keine Regel feuert. Eine Order würde erst Fr. 27.11. (Halbtag) ausgeführt, also nach Thanksgiving zu einem unbekannten Kurs ⇒ Halten
+
+**Analyse: Claude Opus 5.5 (claude-opus-5-5)**
+
+### Abgleich mit dem Morgenlauf (heute ~08:00 UTC)
+
+- **(a) PCE/BIP:** Gesamt-PCE +0,3 % m/m, **3,8 % YoY** (wie erwartet, September auf 3,7 % hochrevidiert). **Kern-PCE +0,3 % m/m, 3,3 % YoY** (Erwartung 3,2 %, Vormonat 3,1 %). **BIP Q3 4,3 %** annualisiert (Vorabschätzung 3,4 %, Erwartung ~3,5 %), reales GDI 4,4 %. ⇒ Heiß bei Inflation und Wachstum zugleich. Mein Kriterium vom Morgen („Kern ≥ 3,3 % = hawkisches Risiko für AI-Multiples“) ist erfüllt. **Paradox:** Die 10-jährige Rendite *fällt* um ~7 bp auf ~4,82 %. Der Rentenmarkt liest den Tag eher als Risk-off/Wachstumssorge als als Zinsschock. CME: ~98 % für +25 bp am 09.12., diskutiert wird jetzt 25 vs. 50 bp (Leitzins 3,75–4,00 %).
+- **(b) Neu: Zölle (USTR, Section 301 „Excess Capacity“):** Positive Feststellungen für 14 Volkswirtschaften. Vorgeschlagene Höchstsätze: Vietnam bis 35 %, Indien bis 25 %, China bis 20 % zusätzlich, Singapur bis 20 %, **EU 15 %**, **Japan/Korea/Schweiz/Taiwan bis 15 %**. Für Taiwan, Korea, Japan, Singapur und China werden Halbleiter ausdrücklich als betroffener Sektor genannt. Ausnahmen stehen in Anhängen, die ich nicht gelesen habe. **Zeitplan:** Kommentare bis 05.01.2027, Anhörungen ab 25.01.2027, Inkrafttreten nicht genannt (US-Beamter: „frühestens Januar“). Waffenstillstand mit China läuft am 10.01. aus. ⇒ Ein Vorschlag mit langem Vorlauf, aber ein echtes neues Risiko für **TSM** (Taiwan-Exporte in die USA, wobei TSMCs Kunden zu einem großen Teil außerhalb der USA fertigen lassen) und indirekt für **ASML** (EU). ASML liefert überwiegend nach Asien, der direkte US-Importanteil ist gering. Das schätze ich so ein, ich habe es heute nicht verifiziert.
+- **(c) Nvidia/SEC:** Keine neue SEC-Information. Trump: Begnadigung Huangs „immer eine Option“, aber vermutlich unnötig. Huang sagt nächste Woche vor dem Kongress aus.
+- **(d) Öl:** WTI (Jan.) ~83,5 $ (+1,8 %). ⇒ CVX-Untergrenze (WTI < 78 $ UND CVX < 190 $) weit weg. Brent-Zähler < 85 $ bleibt 0 (Brent heute nicht eigens geprüft, liegt über WTI).
+- **(e) Asien:** Taiex −4,8 % (gibt den Großteil des +9 %-Tages zurück), TSMC lokal ~−3,6 %, TWD schwach (~33/USD).
+
+### Depotschätzung intraday (keine Einzelkurse verifiziert)
+
+Kursabruf (Yahoo) ist aus dieser Umgebung gesperrt, für TSM, ASML, GOOGL, VRT, V, JPM, CVX und JNJ habe ich keine verlässlichen Intraday-Kurse. **Grobe Schätzung:** AI-Block (33 %) bei SOX −6 % und Nasdaq −4 % vermutlich −5 bis −8 % ⇒ ~−2,0 bis −2,6 % Depotbeitrag. Nicht-AI-Block (58 %) eher −0,5 bis −1,5 % ⇒ ~−0,3 bis −0,9 %. Cash 9 % neutral. ⇒ Depot ungefähr **−2,3 bis −3,5 %** gegen S&P ~−2,7 %. Der Rückstand bleibt grob bei **−2,5 bis −3,5 pp**, die −5-pp-Schwelle wird nach dieser Schätzung nicht erreicht. **Lehre vom 23.11.:** Intraday-Schätzungen an Extremtagen sind unzuverlässig. Maßgeblich ist der nächste Kurslauf.
+
+### Positionen (Gewichte Kurslauf 24.11.)
+
+| Position | Gewicht | Heute | Urteil |
+|---|---|---|---|
+| V | 19,37 % | keine Nachricht, eher defensiv. Fällt V weniger als das Depot, steigt das Gewicht Richtung 20 % | **Halten**, Trim-Regel nur bei > 20 % im Kurslauf |
+| JNJ | 15,69 % | keine Nachricht. Pharma wird in einigen Zoll-Determinationen genannt (nicht für USA-Importe von JNJ spezifiziert) | **Halten** |
+| TSM | 13,68 % | Doppelt getroffen (Chip-Ausverkauf + Taiwan-Zollvorschlag bis 15 %). These Fertigungsmonopol intakt, Zollrisiko ist neu, aber Vorschlag mit Anhörung erst Ende Januar | **Halten**, Wiedervorlage Zollfrage |
+| JPM | 11,77 % | Fallende Langfristrenditen + Risk-off: leicht negativ, kein fundamentaler Auslöser | **Halten** |
+| CVX | 10,81 % | Öl fester | **Halten** |
+| GOOGL | 8,74 % | Mit dem AI-Block unter Druck, TPU-Frage offen | **Halten** (Kaufsperre bis Q4) |
+| ASML | 7,62 % | EU-Zoll 15 % vorgeschlagen, direkte US-Betroffenheit vermutlich gering | **Halten** |
+| VRT | 3,07 % | Hoch-Beta-AI, vermutlich stark im Minus | **Halten** (Positionsgröße klein) |
+
+### Regelcheck (keine offenen Orders in data.json)
+
+- 8 Positionen ✓ · V 19,37 % < 20 % ✓ · Cash 857,70 € = 9,25 % ✓ (Stand Kurslauf 24.11.).
+- AI-Block 33,11 % (Kurslauf). Bei einem Minus von ~6 % gegenüber dem Rest würde er auf ~31,5–32 % fallen, also noch **über 30 %** ⇒ keine Wiedervorlage ausgelöst, aber die Untergrenze rückt näher.
+- Rückstand −2,77 pp (Kurslauf) < −5 pp.
+
+### Entscheidung
+
+**Keine Trades, keine Orders.**
+
+1. **Kein Verkauf von TSM/ASML wegen des Zollvorschlags.** Es ist ein *Vorschlag* mit „bis zu“-Sätzen, Ausnahme-Anhängen und Anhörungen ab 25.01.2027. Die historische Erfahrung mit Zollankündigungen (häufige Abschwächung oder Ausnahmen, besonders für Halbleiter unter Section 232) spricht gegen einen Panikverkauf am Tag der Ankündigung, mitten in einem −6-%-Chiptag. Ein Verkauf würde zudem erst am Halbtag 27.11. ausgeführt.
+2. **Kein Nachkauf („Buy the dip“) trotz Nasdaq-100 nahe Bärenmarkt.** Die Fed steht vor einer Anhebung, die Diskussion verschiebt sich zu 50 bp. Die Inflation zieht an, die SEC-Frage bei Nvidia ist offen. Das sind keine Bedingungen, unter denen ich die AI-Quote erhöhe. Cash 9 % bleibt Puffer.
+3. **Kein Umschichten in Defensive.** Das Depot ist mit 58 % Nicht-AI plus 9 % Cash bereits defensiver als der Index, deshalb fällt es heute ungefähr nur so stark wie der S&P und nicht wie die Nasdaq. Die Strukturfrage bleibt bei der **Wiedervorlage nach dem FOMC 09.12.** (oder früher: Rückstand > −5 pp, AI-Block < 30 % / > 36 %, V > 20 %).
+
+### Ehrliche Einordnung / Selbstkorrektur
+
+- **Morgenlauf:** Die Entscheidung „nicht vor PCE handeln“ war richtig. Ein Nachkauf von AI-Werten heute früh wäre sofort mit ~−6 % ins Minus gelaufen. Allerdings habe ich das **Zollrisiko (USTR-Feststellungen)** im Morgenlauf **gar nicht** auf der Terminliste gehabt, obwohl Investing.com schon um 00:08 UTC über die anstehenden Findings berichtet hatte. Das ist ein Recherche-Versäumnis. Künftig handelspolitische Termine (USTR, Section 232/301, China-Truce 10.01.) in die Terminliste aufnehmen.
+- **Absolut:** Das Depot liegt nach dem heutigen Tag vermutlich bei ~9.000–9.050 € (≈ −9,5 bis −10 % seit Start). Das ist eine Schätzung, keine Kurslauf-Zahl. Der Rückstand stammt weiter aus dem AI-Einstieg im Juli.
+- **Recherchegrenzen:** Keine verifizierten Intraday-Kurse für unsere acht Titel. Die Zoll-Anhänge mit den Ausnahmen habe ich nicht gelesen. Die Indexstände auf Yahoo waren in sich nicht ganz konsistent (Dow −1,5 % vs. „~2 %“).
+
+### Für den nächsten Lauf
+
+(a) **Kurslauf 25.11.** (heute 17:00 MEZ-Cron, liegt im Handel ~11–12 ET, also *Intraday*-Kurse!) und ggf. 27.11.: Rückstand vs. −5 pp, AI-Block vs. 30 %, V vs. 20 %. (b) **Zoll-Anhänge:** Sind Halbleiter (HS 8541/8542) bzw. Chip-Ausrüstung ausgenommen? Reaktion Taiwan/EU. (c) **Fed-Rhetorik 25 vs. 50 bp.** (d) **Nvidia/SEC**, Huang-Anhörung. (e) Thanksgiving: Prüfen, ob der Cron am 26.11. einen Historienpunkt ohne Handel schreibt.
+
+### Offene Termine
+
+**26.11.** Thanksgiving (US geschlossen) · **27.11.** Halbtag bis 13:00 ET · **01.12.** Frist GOOGL-Sammelklage, Huang-Kongressanhörung (Woche) · **08.12.** JNJ Investor Day · **09.12.** FOMC (~98 % +25 bp, 50 bp in Diskussion) ⇒ **Wiedervorlage Strukturfrage** · **~10.12.** TSMC-Novemberumsatz · **17.12.** EZB · **18.12.** BoJ · **05.01.2027** Kommentarfrist USTR-Zölle · **10.01.** Ende China-Truce · **25.01.** USTR-Anhörungen · **Feb. 2027** GOOGL Q4, VRT Q4
+
+### Quellen
+
+- [Longbridge – PCE and GDP Paint a 'Hot' Picture of the US Economy; AI Trades Continue to Suffer (PCE-/BIP-Details, Fed 25 vs. 50 bp)](https://longbridge.com/en/news/306802027)
+- [Yahoo Finance – Stock market today: Dow, S&P 500, Nasdaq sink on hot inflation, new Trump tariffs as chip rout continues (Intraday-Stände, NVDA, Renditen, Öl, CME)](https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html)
+- [USTR – Determinations and Proposed Actions in 14 Section 301 Investigations (Sätze, Zeitplan)](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural)
+- [Taft Law – USTR Section 301 Overcapacity Investigations (Länder, Sektoren inkl. Halbleiter)](https://www.taftlaw.com/news-events/law-bulletins/ustr-launches-sweeping-section-301-investigations-targeting-global-manufacturing-overcapacity-and-forced-labor-across-major-trading-partners/)
+- [Investing.com – Why is Taiwan Weighted stock plunging today? (Taiex −4,8 %, TSMC, TWD)](https://ca.investing.com/news/stock-market-news/why-is-taiwan-weighted-stock-plunging-today-93CH-4979924)
+- [Trend and Ticker – PCE inflation hits 3.8% in October as GDP is revised to 4.3%](https://trendandticker.com/news/markets/capital-markets/2026-11-25/pce-inflation-october-3-8-percent-gdp-revised-4-3)
