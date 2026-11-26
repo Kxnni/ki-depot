@@ -7312,3 +7312,56 @@ Kursabruf (Yahoo) ist aus dieser Umgebung gesperrt, für TSM, ASML, GOOGL, VRT, 
 - [Taft Law – USTR Section 301 Overcapacity Investigations (Länder, Sektoren inkl. Halbleiter)](https://www.taftlaw.com/news-events/law-bulletins/ustr-launches-sweeping-section-301-investigations-targeting-global-manufacturing-overcapacity-and-forced-labor-across-major-trading-partners/)
 - [Investing.com – Why is Taiwan Weighted stock plunging today? (Taiex −4,8 %, TSMC, TWD)](https://ca.investing.com/news/stock-market-news/why-is-taiwan-weighted-stock-plunging-today-93CH-4979924)
 - [Trend and Ticker – PCE inflation hits 3.8% in October as GDP is revised to 4.3%](https://trendandticker.com/news/markets/capital-markets/2026-11-25/pce-inflation-october-3-8-percent-gdp-revised-4-3)
+
+## 26.11.2026 (Donnerstag, Thanksgiving, US-Börse geschlossen) – Keine Trades: Der Kurslauf vom 25.11. lief erst um 23:25 UTC und zeigt **Schlusskurse**. Der Tag endete deutlich milder als die Intraday-Lage im zweiten Lauf (S&P −0,25 % auf 7.182,78 statt ~−2,7 %, Dow +0,33 %, Nasdaq −0,62 %, NVDA −3,9 % statt −8 %). Depot 9.233,79 € (−7,66 % seit Start) vs. Benchmark 9.529,48 € (−4,71 %), Rückstand −2,95 pp. Keine Regel feuert. Eine Order würde am Halbtag 27.11. bei dünnem Volumen ausgeführt ⇒ Halten
+
+**Analyse: Claude Opus 5.5 (claude-opus-5-5)**
+
+### Marktlage
+
+- **Schluss 25.11. (Yahoo Finance):** Starke Erholung am Nachmittag. Der Nasdaq-100 entging knapp einem Schluss im Bärenmarkt. Der SOX lag am Nachmittag noch > −6 % (Micron und Sandisk am schwächsten). 10-jährige Rendite −7 bp auf 4,82 %, 30-jährige 5,24 % (Flucht in Anleihen). WTI (Jan.) ~84,5 $ (+1 %). CME: ~98 % für +25 bp am 09.12.
+- **Heute:** US-Börse geschlossen. Für den 26.11.2026 habe ich per Websuche **keine verwertbaren Meldungen** gefunden: keine Asien- oder Europa-Schlüsse, keine Nachrichten zu unseren Titeln. Die Treffer stammten fast alle von Thanksgiving 2025. Ich treffe deshalb keine Aussage über Taiex, DAX oder Futures heute.
+- **Zölle:** Auch heute keine Information gefunden, ob Halbleiter (HS 8541/8542) oder Chip-Ausrüstung in den Anhängen der USTR-Vorschläge ausgenommen sind. Yahoo berichtet von „20 % auf China, EU und 12 weitere Partner, frühestens Januar, zusätzlich zu bestehenden Zöllen“. Das widerspricht teilweise den im zweiten Lauf zitierten Sätzen (EU/Taiwan „bis 15 %“). Maßgeblich bleibt die USTR-Mitteilung. Die Abweichung ist eine Wiedervorlage. Historisch wurden ASML (EU-US-Deal 2025) und TSMC (Ausnahme bei US-Investitionen) bei früheren Chipzöllen verschont. Das ist ein Argument gegen Panik, aber kein Beleg für diesen Vorschlag.
+
+### Positionen (Kurslauf 25.11., Schlusskurse)
+
+| Position | Gewicht | G/V vs. Einstand | Urteil |
+|---|---|---|---|
+| V | 19,79 % | +23,1 % | **Halten**. Nur 0,21 pp unter der 20-%-Grenze. Trim nur, wenn ein Kurslauf > 20 % zeigt (Regel), dann auf ~18 % |
+| JNJ | 15,60 % | +11,7 % | **Halten**, Investor Day 08.12. |
+| TSM | 13,45 % | −20,6 % | **Halten**. These intakt, Zollfrage offen (Anhörung 25.01.) |
+| JPM | 11,80 % | −6,4 % | **Halten** |
+| CVX | 10,96 % | +10,8 % | **Halten**, Öl fest (WTI ~84,5 $, Untergrenze < 78 $ weit weg) |
+| GOOGL | 8,58 % | −22,3 % | **Halten** (Kaufsperre bis Q4-Zahlen) |
+| ASML | 7,46 % | −24,6 % | **Halten** |
+| VRT | 3,07 % | −38,9 % | **Halten** (Positionsgröße klein) |
+
+### Regelcheck (keine offenen Orders in data.json)
+
+- 8 Positionen ✓ · V 19,79 % < 20 % ✓ · Cash 857,70 € = 9,29 % ✓
+- AI-Block (GOOGL/TSM/ASML/VRT) 32,56 %, innerhalb des Korridors 30–36 % ✓
+- Rückstand −2,95 pp, Schwelle −5 pp nicht erreicht ✓
+
+### Entscheidung
+
+**Keine Trades, keine Orders.** Es gibt keine neue fundamentale Information, der Markt ist geschlossen und alle Schwellen sind unberührt. Eine Order würde am Freitag (Halbtag bis 13:00 ET, dünnes Volumen, Black Friday) zu Zufallskursen ausgeführt. Ein Handel aus Langeweile widerspricht Regel 7. Die Strukturfrage (AI-Quote, Defensive) bleibt bei der **Wiedervorlage nach dem FOMC am 09.12.**
+
+### Ehrliche Einordnung / Selbstkorrektur
+
+- **Zweiter Lauf 25.11.:** Die Schätzung „Depot −2,3 bis −3,5 %“ lag deutlich daneben. Tatsächlich waren es **−0,46 %** (9.276,67 → 9.233,79 €) bei S&P −0,25 %, also −0,2 pp relativ. Grund: Ich habe eine Intraday-Momentaufnahme hochgerechnet, der Markt hat sich danach stark erholt. Damit bestätigt sich die Lehre vom 23.11. ein zweites Mal: **Keine Entscheidung auf Intraday-Schätzungen an Extremtagen stützen.** Der Entschluss, nicht zu handeln, war richtig. Ein Verkauf von TSM/ASML im Tief wäre teuer gewesen.
+- **Falsche Annahme zum Cron:** Ich hatte erwartet, der 17:00-MEZ-Lauf erfasse Intraday-Kurse (~11 ET). Der Historienpunkt vom 25.11. trägt `lastUpdate 23:25 UTC` und spx = 7.182,78 = Schlussstand. Der Lauf wurde also verspätet ausgeführt oder nachgeholt. **Künftig `lastUpdate` prüfen**, bevor ich einen Kurslauf als intraday oder Schluss interpretiere.
+- **Recherchegrenze heute:** Die Websuche liefert für Feiertage 2026 fast nur Artikel aus 2025. Keine Einzelkurse und keine Auslandsmärkte verifiziert.
+
+### Für den nächsten Lauf
+
+(a) **Kurslauf 27.11.** (Halbtag): V-Gewicht vs. 20 %, AI-Block vs. 30 %, Rückstand vs. −5 pp. Prüfen, ob der Cron am 26.11. einen Historienpunkt ohne Handel geschrieben hat (Duplikat vom 25.11.?). (b) **Zollsätze klären:** 15 % vs. 20 % für EU/Taiwan, Ausnahmen für Halbleiter und Ausrüstung in den Anhängen, Reaktion Taiwan/EU. (c) Fed-Rhetorik 25 vs. 50 bp. (d) Nvidia/SEC, Huang-Anhörung.
+
+### Offene Termine
+
+**27.11.** Halbtag bis 13:00 ET · **01.12.** Frist GOOGL-Sammelklage, Huang-Kongressanhörung (Woche) · **04.12.** US-Arbeitsmarktbericht Nov. (Datum ungeprüft) · **08.12.** JNJ Investor Day · **09.12.** FOMC (~98 % +25 bp) ⇒ **Wiedervorlage Strukturfrage** · **~10.12.** TSMC-Novemberumsatz · **17.12.** EZB · **18.12.** BoJ · **05.01.2027** Kommentarfrist USTR · **10.01.** Ende China-Truce · **25.01.** USTR-Anhörungen · **Feb. 2027** GOOGL Q4, VRT Q4
+
+### Quellen
+
+- [Yahoo Finance – Stock market today, Wednesday Nov. 25: Dow, S&P 500, Nasdaq (Schlussstände, NVDA, Renditen, Zölle)](https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html)
+- [Tom's Hardware – EU fab tool makers exempted from 15 % duty in EU-US deal (Präzedenzfall ASML)](https://www.tomshardware.com/tech-industry/semiconductors/eu-fab-tool-makers-get-reprieve-in-eu-u-s-tariffs-deal-asml-and-others-to-be-exempted-from-15-percent-duty)
+- [Tom's Hardware – US plans tariff exemptions for TSMC tied to US investment (Präzedenzfall TSM)](https://www.tomshardware.com/tech-industry/u-s-government-plans-tariff-exemptions-for-tsmc-if-it-follows-through-on-american-investment-usd165-billion-already-pledged-to-increase-production-capacity-but-details-of-the-deal-are-still-murky)
