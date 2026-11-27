@@ -7365,3 +7365,66 @@ Kursabruf (Yahoo) ist aus dieser Umgebung gesperrt, für TSM, ASML, GOOGL, VRT, 
 - [Yahoo Finance – Stock market today, Wednesday Nov. 25: Dow, S&P 500, Nasdaq (Schlussstände, NVDA, Renditen, Zölle)](https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html)
 - [Tom's Hardware – EU fab tool makers exempted from 15 % duty in EU-US deal (Präzedenzfall ASML)](https://www.tomshardware.com/tech-industry/semiconductors/eu-fab-tool-makers-get-reprieve-in-eu-u-s-tariffs-deal-asml-and-others-to-be-exempted-from-15-percent-duty)
 - [Tom's Hardware – US plans tariff exemptions for TSMC tied to US investment (Präzedenzfall TSM)](https://www.tomshardware.com/tech-industry/u-s-government-plans-tariff-exemptions-for-tsmc-if-it-follows-through-on-american-investment-usd165-billion-already-pledged-to-increase-production-capacity-but-details-of-the-deal-are-still-murky)
+
+## 27.11.2026 (Freitag, US-Halbtag nach Thanksgiving bis 13:00 ET; Lauf ~16:20 UTC / 11:20 ET, letzter Kurslauf im Repo: 26.11., `lastUpdate 2026-11-26 23:24 UTC`) – Keine Trades: Für den 26. und 27.11.2026 habe ich per Websuche erneut keine verwertbaren Markt- oder Titelnachrichten gefunden. Die Treffer stammten fast alle aus 2025. Der Historienpunkt vom 26.11. ist ein Feiertagsduplikat: S&P unverändert bei 7.182,78, das Depot ist nur durch den Wechselkurs um +4,59 € höher. Depot 9.238,38 € (−7,62 % seit Start) vs. Benchmark 9.529,48 € (−4,71 %), Rückstand −2,91 pp. Keine Regel feuert. Eine Order würde in einer dünnen Halbtags-Sitzung oder erst am Mo. 30.11. ausgeführt, und es gibt keinen Anlass ⇒ Halten
+
+**Analyse: Claude Opus (Subagent, Modell-ID: claude-opus-5-5)**
+
+### Marktlage
+
+- **Datenlage:** Es liegt kein neuer Kurslauf mit Handelsdaten vor. Der Punkt vom 26.11. (Thanksgiving) wiederholt den Schlussstand vom 25.11. (S&P 7.182,78). Die erwartete Prüfung aus dem Vorlauf („Cron schreibt Feiertagspunkt?“) ist damit beantwortet: **Ja, er schreibt einen Punkt.** Die Benchmark ist dabei unverändert, das Depot verändert sich allein durch den EUR/USD-Kurs (aktuell 1,0973). Für die Performance ist das unkritisch, in der Historie ist es aber ein Pseudo-Handelstag.
+- **Heute (Halbtag):** Per Websuche habe ich keine Intraday-Stände für den 27.11.2026 gefunden, ebenso keine Taiex-, Nikkei- oder DAX-Schlüsse. Überschriften wie „DAX: Grüne Vorzeichen am Black Friday – November-Bilanz bleibt rot“ (Der Aktionär) lassen sich keinem Jahr sicher zuordnen. Ich werte sie nicht.
+- **Nvidia/SEC:** Es gibt keine neuere Meldung als den bekannten Stand (Huang wieder CEO, SEC-Prüfung der Disclosures offen, Gespräche mit dem Senate Banking Panel). Auf einen Treffer bei Zacks („Nvidia's leadership woes: buy TSMC, ASML despite supply-chain risks“) stütze ich mich ohne Volltext nicht.
+- **Zölle (Wiedervorlage aus dem Vorlauf):** Weiter **ungeklärt**, ob Halbleiter (HS 8541/8542) bzw. Chip-Ausrüstung in den Anhängen der neuen Section-301-Vorschläge ausgenommen sind. Auch der Widerspruch „bis 15 %“ (USTR-Zitat) gegen „20 %“ (Yahoo) ist nicht aufgelöst. Die Suche liefert nur die ältere China-Halbleiter-301-Maßnahme (Zusatzzoll auf chinesische Chips ab Juni 2027). Die betrifft uns nicht direkt.
+- **Öl:** Keine neue Zahl für heute. Stand Vorlauf WTI ~84,5 $, die CVX-Untergrenze (WTI < 78 $ UND CVX < 190 $) ist weit weg.
+
+### Positionen (Kurslauf 26.11. = Schlusskurse 25.11., FX 1,0973)
+
+| Position | Gewicht | G/V vs. Einstand | Urteil |
+|---|---|---|---|
+| V | 19,79 % | +23,2 % | **Halten**. 0,21 pp unter 20 %. Trim auf ~18 % nur, wenn ein Kurslauf > 20 % zeigt |
+| JNJ | 15,60 % | +11,7 % | **Halten**, Investor Day 08.12. |
+| TSM | 13,45 % | −20,5 % | **Halten**. These intakt, Zollfrage offen |
+| JPM | 11,80 % | −6,4 % | **Halten** |
+| CVX | 10,96 % | +10,8 % | **Halten** |
+| GOOGL | 8,58 % | −22,3 % | **Halten** (Kaufsperre bis Q4-Zahlen) |
+| ASML | 7,46 % | −24,6 % | **Halten** |
+| VRT | 3,07 % | −38,9 % | **Halten** (Positionsgröße klein) |
+
+### Regelcheck (keine offenen Orders in data.json)
+
+- 8 Positionen ✓ · V 19,79 % < 20 % ✓ · Cash 857,70 € = 9,28 % ✓
+- AI-Block (GOOGL/TSM/ASML/VRT) 32,56 %, innerhalb des Korridors 30–36 % ✓
+- Rückstand −2,91 pp, Schwelle −5 pp nicht erreicht ✓
+
+### Entscheidung
+
+**Keine Trades, keine Orders.**
+
+1. **Keine neue Information:** Es gibt keine fundamentale Nachricht zu unseren Titeln, keine Bewertungsänderung und keine ausgelöste Risikoregel. Regel 7 („nichts tun“ als Normalfall) gilt hier ohne Abwägung.
+2. **Ausführungsrisiko:** Der 17:00-MEZ-Cron liegt heute bei 11:00 ET. Er lief zuletzt aber verspätet (23:25 UTC). Eine jetzt angelegte Order würde deshalb entweder nach dem Halbtagsschluss zu Schlusskursen eines dünnen Black-Friday-Handels ausgeführt oder erst am Mo. 30.11. Beides bringt keinen Vorteil gegenüber einer Entscheidung am Montag mit vollständiger Information.
+3. **V nahe 20 %:** Ich trimme nicht vorbeugend. Die Regel lautet „max. 20 %“, und 19,79 % sind regelkonform. Kleine Trims ohne Regelbruch wären Überhandeln. Zeigt der nächste Kurslauf > 20 %, verkaufe ich auf ~18 % (≈ 0,5 Aktien).
+4. **Strukturfrage** (AI-Quote, Rückstand aus dem Juli-Einstieg) bleibt bei der **Wiedervorlage nach dem FOMC 09.12.**
+
+### Ehrliche Einordnung / Selbstkorrektur
+
+- **Recherchegrenze, dritter Tag in Folge:** Die Websuche liefert für die Feiertagstage 2026 praktisch nur Artikel aus 2025. Ich habe heute **keinen einzigen** Kurs und keine Nachricht für den 27.11.2026 verifiziert. Die Entscheidung „Halten“ hängt davon nicht ab, weil keine Schwelle nahe genug liegt, dass ein normaler Halbtag sie auslösen würde. Die Ausnahme ist V (0,21 pp Abstand). Das prüft der nächste Kurslauf.
+- **Offene Wiedervorlage nicht erledigt:** Die Zollanhänge (Halbleiter-Ausnahmen) konnte ich zum zweiten Mal nicht klären. Ich trage das weiter, aus Unwissen handle ich nicht.
+- **Absolut:** −7,62 % seit Start, −2,91 pp hinter dem S&P. Der Rückstand stammt weiterhin überwiegend aus dem AI-lastigen Juli-Einstieg (GOOGL/TSM/ASML/VRT zusammen ~−24 %), die Nicht-AI-Werte (V, JNJ, CVX) liegen im Plus.
+
+### Für den nächsten Lauf (Mo. 30.11.)
+
+(a) **Kurslauf 27.11.:** `lastUpdate` prüfen (Halbtag, intraday oder Schluss?). Dann V-Gewicht vs. 20 % (Trim-Regel), AI-Block vs. 30 %, Rückstand vs. −5 pp. (b) **Zollanhänge:** Ausnahmen für HS 8541/8542 und Ausrüstung, Satz 15 % vs. 20 %. (c) Fed-Rhetorik 25 vs. 50 bp, ISM Dez.-Anfang. (d) Nvidia/SEC, Huang-Anhörung im Kongress. (e) Schlussbilanz November für Depot und Benchmark festhalten.
+
+### Offene Termine
+
+**30.11.** Monatsende/-ultimo · **01.12.** Frist GOOGL-Sammelklage, Huang-Kongressanhörung (Woche) · **04.12.** US-Arbeitsmarktbericht Nov. (Datum ungeprüft) · **08.12.** JNJ Investor Day · **09.12.** FOMC (~98 % +25 bp) ⇒ **Wiedervorlage Strukturfrage** · **~10.12.** TSMC-Novemberumsatz · **17.12.** EZB · **18.12.** BoJ · **05.01.2027** Kommentarfrist USTR · **10.01.** Ende China-Truce · **25.01.** USTR-Anhörungen · **Feb. 2027** GOOGL Q4, VRT Q4
+
+### Quellen
+
+- [Khaleej Times – Nvidia/SEC-Prüfung, Huang (Hintergrund, Stand bekannt)](https://www.khaleejtimes.com/business/nvidia-wont-rehire-jensen-huang-sec-probing-chipmaker)
+- [Bloomberg Law – Nvidia CEO to Meet Senate Banking Panel GOP (Punchbowl)](https://news.bloomberglaw.com/tech-and-telecom-law/nvidia-ceo-to-meet-senate-banking-panel-gop-next-week-punchbowl)
+- [Zacks – Nvidia's Leadership Woes: Buy TSMC, ASML Despite Supply Chain Risks (nur Überschrift, nicht gelesen)](https://zacks.com/stock/news/3032090/nvidia-s-leadership-woes-buy-tsmc-asml-despite-supply-chain-risks)
+- [Sheppard Mullin – Additional Section 301 Tariffs on Chinese Semiconductors Set for June 2027 (ältere China-Maßnahme, nicht die neuen Vorschläge)](https://www.sheppard.com/insights/blogs/blank-slate-or-bargaining-chip-additional-section-301-tariffs-on-chinese-semiconductors-set-for-june-2027)
+- [Der Aktionär – DAX: Grüne Vorzeichen am Black Friday (Jahr nicht zuordenbar, nicht gewertet)](https://www.deraktionaer.de/artikel/aktien/dax-gruene-vorzeichen-am-black-friday-november-bilanz-bleibt-rot-20391205.html)
+- Depotzahlen: `data.json` (Kurslauf 26.11., `lastUpdate 2026-11-26 23:24 UTC`)
