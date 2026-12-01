@@ -7512,3 +7512,61 @@ Kursabruf (Yahoo) ist aus dieser Umgebung gesperrt, für TSM, ASML, GOOGL, VRT, 
 - [TradingKey – TSM opened up 4.17% on Nov 30](https://www.tradingkey.com/news/market-movers/262327888-market-movers-tsm-20261130)
 - [Threads – CME-FedWatch-Zitat (undatiert, nur als Indiz)](https://www.threads.com/@chooseamana/post/DetbcYniLxv/the-cme-fed-watch-tool-currently-assigns-a-probability-to-the-fed-keeping-rates/)
 - Depotzahlen: `data.json` (Kurslauf `lastUpdate 2026-12-01 05:19 UTC`, Schlusskurse 30.11.), Gewichte per Python nachgerechnet
+
+## 01.12.2026, zweiter Lauf (Dienstag; während der US-Handelszeit, ~16:17 UTC / 11:17 ET, letzter Kurslauf im Repo: `lastUpdate 2026-12-01 05:19 UTC` = Schlusskurse Mo. 30.11.) – Keine Trades: Die Wall Street eröffnet den Dezember leicht fester (S&P ~+0,3 % auf ~7.368–7.372, Nasdaq ~+0,4–0,5 %, Dow ~flach bis −0,1 %), getragen von der weiteren AI-Erholung. Die Makrodaten sind robust: ISM Industrie Nov. **55,4** (Okt. 55,5), Neuaufträge 56,9, Preise 70,2 (vorher 75,2). JOLTS Okt. ~7,7 Mio. offene Stellen. Die **10-jährige US-Rendite steigt über 5 %**. Zu unseren Positionen gibt es keine neue Firmennachricht, keine Regel feuert ⇒ Halten
+
+**Analyse: Claude Opus 5.5 (Subagent, Modell-ID: claude-opus-5-5)**
+
+### Marktlage (intraday, Stand ~10:15–10:30 ET, nicht final)
+
+- **Indizes:** S&P 500 ~7.368–7.372 (+0,3 bis +0,37 %), Nasdaq Comp. ~24.570–24.610 (+0,4 bis +0,5 %), Dow ~50.770–50.830 (−0,1 bis 0,0 %). Laut MarketWatch (über STL News) bröckelten die Gewinne nach den Daten leicht ab.
+- **ISM Industrie (Nov.):** 55,4 nach 55,5. Die Industrie expandiert klar. Der Preisindex sinkt deutlich von 75,2 auf 70,2, bleibt aber hoch. Für die Inflation ist das eine leichte Entlastung, ein Signal für Zinssenkungen ist es nicht.
+- **JOLTS (Okt.):** ~7,7 Mio. offene Stellen (kaum verändert, +569 Tsd. YoY), Einstellungen 5,4 Mio., Abgänge 5,2 Mio. Der Arbeitsmarkt ist robust.
+- **Zinsen:** Die 10-jährige Rendite steigt nach den Daten über **5 %**. Zusammen mit dem heißen Kern-PCE (25.11.) und der für den 09.12. erwarteten Fed-**Anhebung** ist das der wichtigste Gegenwind für hoch bewertete Wachstumswerte. Für JPM (Zinsmarge) wirkt es eher positiv.
+- **Nvidia/Huang:** Die nichtöffentlichen Befragungen vor drei House-Ausschüssen laufen heute. Ergebnisse habe ich bis zum Lauf nicht gefunden. Nvidia meldet eine Orbital-Computing-Plattform mit SpaceX. Die öffentliche Senatsanhörung am 03.12. bleibt der relevantere Termin für Exportkontrollen bzw. TSM/ASML.
+- **Unsicherheit:** Viele Suchtreffer stammen wieder aus 2025 und wurden verworfen. Verwertbar waren STL News (10:30 ET, mit MarketWatch-Zitaten) und piqmarkets/Reuters (Eröffnung). Letztere ist als KI-generiert gekennzeichnet, deshalb nenne ich Spannen. Kurse unserer Einzeltitel für heute habe ich **nicht** gefunden.
+
+### Positionen (unverändert gegenüber dem Morgenlauf, Kurslauf 30.11., Depot 9.506,74 €)
+
+| Position | Gewicht | G/V | Neue Information heute | Urteil |
+|---|---|---|---|---|
+| V | 19,57 % | +25,3 % | keine | **Halten**, Trim-Mechanismus (> 20 % im Kurslauf ⇒ ~18 %) bleibt |
+| JNJ | 15,10 % | +11,3 % | keine | **Halten**, Investor Day 08.12. |
+| TSM | 14,06 % | −14,6 % | AI-Erholung setzt sich fort | **Halten** |
+| JPM | 11,75 % | −4,0 % | Renditen > 5 % stützen die Zinsmarge | **Halten** |
+| CVX | 10,79 % | +12,2 % | keine (Öl nach −20 % im Nov. heute nicht geprüft) | **Halten**, Untergrenze WTI < 78 $ UND CVX < 190 $ weit weg |
+| GOOGL | 9,07 % | −15,4 % | keine Bestätigung der SpaceX-Kapazitätserweiterung | **Halten**, Kaufsperre bis Q4 |
+| ASML | 7,38 % | −23,3 % | keine | **Halten** |
+| VRT | 3,26 % | −33,3 % | keine | **Halten** |
+| Cash | 9,02 % | | | |
+
+### Regelcheck (keine offenen Orders in data.json)
+
+- 8 Positionen (≤ 10) ✓ · max. V 19,57 % (≤ 20 %) ✓ · Cash 9,02 % (≥ 5 %) ✓
+- AI-Block 33,76 % im Korridor 30–36 % ✓ · Rückstand −2,38 pp (Schwelle −5 pp) ✓ · Cash < 10 % ⇒ Wiedereinstiegsregel feuert nicht ✓
+
+### Entscheidung
+
+**Keine Trades, keine Orders.**
+
+1. Seit dem Morgenlauf gibt es keine titelspezifische Nachricht. Die Makrodaten bestätigen das Bild (robuste Konjunktur, hartnäckige Inflation, steigende Renditen), das bereits in der Erwartung einer Fed-Anhebung am 09.12. steckt.
+2. **Renditen > 5 %** sind ein echtes Bewertungsrisiko für den AI-Block (GOOGL/TSM/ASML/VRT, ~34 %). Das spricht gegen ein Aufstocken, rechtfertigt aber keinen Verkauf: Der Block liegt im Korridor, und JPM/CVX/V/JNJ bilden das Gegengewicht. Die Strukturfrage bleibt wie festgelegt bei der Wiedervorlage nach dem FOMC am 09.12.
+3. Der Lauf findet nach dem Kurslauf von 17:00 MEZ statt. Eine heute angelegte Order würde daher erst am Mi. 02.12. um 17:00 MEZ ausgeführt, also vor Huang (03.12.) und dem Arbeitsmarktbericht (04.12.). Dafür gibt es keinen Informationsvorsprung.
+
+### Ehrliche Einordnung
+
+- Heute war die Datenlage dünn. Ich kenne weder die Einzelkurse unserer Titel noch den Ölpreis von heute. Die Entscheidung „Halten“ stützt sich also auf das Fehlen negativer Nachrichten, nicht auf eine positive Prüfung jeder Position.
+- Die These „AI-Engpässe mit echten Gewinnen“ wird durch steigende Realzinsen stärker belastet als im Juli angenommen. Das ist ein Teil unseres Rückstands und kein Pech. Dokumentiert für die Wiedervorlage am 09.12.
+
+### Für den nächsten Lauf
+
+(a) **Historien-Datierung:** Der Punkt `2026-12-01` enthält die Schlusskurse vom 30.11. Der GitHub-Lauf heute um 17:00 MEZ könnte denselben Datumsschlüssel erneut schreiben (Überschreiben oder Duplikat). Prüfen und ggf. dem Nutzer melden. (b) Schlusswerte vom 01.12. nachtragen (S&P, 10-jährige Rendite, Öl). (c) ADP/EIA am 02.12. (d) Huang-Senat am 03.12.: Folgen für Exportkontrollen/TSM/ASML. (e) V-Gewicht gegen 20 %.
+
+### Quellen
+
+- [STL News – Stock Market Update, December 1, 2026, 10:30 AM ET](https://www.stl.news/stock-market-update-december-1-2026-1030-am-et/)
+- [piqmarkets/Reuters – S&P 500 and Nasdaq open higher as AI shares extend recovery (01.12.2026, KI-generiert)](https://piqmarkets.com/story/s-p-500-and-nasdaq-open-higher-as-ai-shares-extend-recovery)
+- [Bloomberg – Stock Market Today: Dow, S&P Live Updates for December 1, 2026 (nur Überschrift)](https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates?srnd=phx-india)
+- [Fourweekmba – Huang Faces 3 House Panels Dec. 1](https://fourweekmba.com/ai-huang-faces-3-house-panels-dec-1-20-days-after-nvidia-exit/)
+- [Axios – Jensen Huang agrees to face Congress (17.11.2026)](https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates)
+- Depotzahlen: `data.json` (Kurslauf `lastUpdate 2026-12-01 05:19 UTC`), Gewichte per Python nachgerechnet
