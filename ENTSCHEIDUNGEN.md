@@ -7649,3 +7649,81 @@ Kursabruf (Yahoo) ist aus dieser Umgebung gesperrt, für TSM, ASML, GOOGL, VRT, 
 - [24/7 Wall St. – JPMorgan Sees 3 Rate Hikes Starting in December (02.12.2026, nur Überschrift)](https://247wallst.com/investing/2026/12/02/jpmorgan-sees-3-rate-hikes-starting-in-december-4-dividend-stocks-with-the-pricing-power-to-handle-it/)
 - [Investing.com – Warren Buffett dies at 96; Huang appears on Capitol Hill (nur Überschrift, Abruf scheiterte)](https://in.investing.com/news/economy-news/warren-buffett-dies-at-96-huang-appears-on-capitol-hill--whats-moving-markets-5734487)
 - Depotzahlen: `data.json` (Kurslauf `lastUpdate 2026-12-02 12:47 UTC`, Schlusskurse 01.12.), Gewichte per Python nachgerechnet
+
+## 03.12.2026, zweiter Lauf (Donnerstag; während der US-Handelszeit, ~16:15 UTC / 11:15 ET, letzter Kurslauf im Repo weiterhin `lastUpdate 2026-12-02 12:47 UTC` = Schlusskurse Di. 01.12.) – Keine Trades: Die Wall Street eröffnet schwächer (S&P zur Eröffnung −0,60 % auf 7.356,76, später ~−0,5 bis −0,7 %; Nasdaq ~−0,4 bis −0,6 %; Dow ~−0,8 %, rund −400 bis −450 Punkte). Huang bestreitet vor dem Senate Banking Committee, dass Nvidia Chips nach China umgeleitet habe, und stellt neue Compliance-Strukturen vor. NVDA notiert ~−3 %. Eine NSA-Warnung zur Verschlüsselung im KI-Zeitalter drückt Bitcoin um >10 % auf ein Zweijahrestief, Cybersecurity-Titel steigen um +7 bis +13 %. Salesforce fällt um ~−10 % nach einer schwachen Q4-Prognose. Die 10-jährige Rendite liegt bei ~5,05 %. Zu unseren acht Positionen gibt es heute keine neue Firmennachricht. Stand laut data.json (unverändert seit dem Morgenlauf): Depot **9.594,31 € (−4,06 % seit Start)** vs. Benchmark **9.823,24 € (−1,77 %)** ⇒ **−2,29 pp**. Keine Regel feuert ⇒ Halten
+
+**Entscheidendes Modell:** Claude Opus 5.5 (Modell-ID laut Systeminformation: `claude-opus-5-5`)
+
+### Ausgangslage
+
+- Der Morgenlauf vom 03.12. ist bereits dokumentiert und committet. Dies ist ein **zweiter Lauf** während der US-Sitzung. Der Kurslauf mit den Schlusskursen vom 02.12. ist noch nicht im Repo. Alle Gewichte unten stammen daher unverändert aus `data.json` (FX 1,0865).
+- Offene Orders: keine (`orders: []`).
+
+### Marktlage (03.12., intraday)
+
+- **Indizes:** Laut Reuters/Investing.com eröffnet der S&P bei 7.356,76 (−0,60 %), der Nasdaq bei 24.566,87 (−0,49 %) und der Dow bei 50.853,1 (−0,79 %). Nach Yahoo (~9:33 ET) und Finwire/Invezz pendelt der S&P später zwischen −0,5 % und −0,7 %. Der Russell 2000 schwankt um die Nulllinie, der VIX steigt auf ~20 (+8 bis +10 %), hat sich aber gegenüber dem Wert von ~40 am 20.11. halbiert.
+- **Huang-Anhörung (öffentlich):** Laut vorbereitetem Statement glaubt Huang nicht, dass Nvidia Chips nach China umgeleitet hat. Er sagt Zusammenarbeit gegen Schmuggel zu und kündigt einen Chief Compliance Officer, einen VP Global Intelligence und einen Aufsichtsausschuss für Exportkontrollen an. Neue, verschärfte Exportregeln wurden heute nach meinem Kenntnisstand **nicht** angekündigt. Für TSM (Fertiger) und ASML (Ausrüster) gibt es daraus keinen direkten Effekt. Laut Finwire liegen Chipwerte breit im Minus (AVGO, INTC), MU steigt nach einer Goldman-Hochstufung um +2 %.
+- **Verschlüsselungsangst:** Die NSA empfiehlt Behörden und Firmen, ihre Verschlüsselung aufzurüsten, weil KI kryptografische Schwächen finden könnte. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI und Oracle unterstützen die Empfehlung gemeinsam. Laut Behörden besteht **keine unmittelbare, breite Gefahr** für heutige Kryptografie. Bitcoin fällt um >10 % auf ~53 Tsd. $, Coinbase und Strategy verlieren −12 bis −15 %. CrowdStrike, Palo Alto und Cloudflare steigen um +7 bis +13 %.
+- **Salesforce:** Q3 klar über den Erwartungen (EPS 4,14 $ vs. 3,45 $), die Q4-Prognose aber darunter (EPS 3,39–3,41 $ vs. 3,55 $). Die Aktie fällt um ~−10 %. Software bleibt unter Druck. Wir halten keine Software-Titel.
+- **Makro:** Laut Challenger gab es im November >75 Tsd. angekündigte Stellenstreichungen (+6 % J/J). Morgen (04.12.) kommt der Arbeitsmarktbericht (Konsens ~93 Tsd.). Für den 09.12. ist eine Fed-Anhebung um +25 bp eingepreist. ISM Dienstleistungen und die Erstanträge waren heute angesetzt, die **Werte habe ich aber nicht verlässlich gefunden** (die Suche lieferte nur Zahlen von 2025).
+- **Öl:** Brent ~92 $, WTI ~85–86 $ (−1 bis −2 %), obwohl der Iran Angriffe in der Straße von Hormus wieder aufgenommen hat. Damit liegt Öl etwas unter den ~95 $ (Brent) vom Morgen. Für CVX ist die Untergrenze (WTI < 78 $ UND CVX < 190 $) weiter fern.
+- **Buffett:** Yahoo zeigt eine Schlagzeile zu Nachrufen auf Warren Buffett. Das stützt die Meldung vom Morgen, eine Primärquelle habe ich aber nicht gelesen. Zu Berkshires Beständen (CVX, V) gibt es keine Aussagen.
+
+### Positionen (Gewichte aus Kurslauf 02.12. = Schluss 01.12., Depot 9.594,31 €)
+
+| Position | Gewicht | G/V vs. Einstand | Neue Information heute | Urteil |
+|---|---|---|---|---|
+| V | 19,27 % | +24,6 % | Keine. Nachgetragen (siehe Selbstkorrektur): Bei einem Datenleck vom 19.11. waren laut Visa **keine Zahlungsdaten** betroffen, das Leck lag bei einem externen Dienstleister im APAC-Raum. Die NSA-Warnung betrifft Zahlungsnetze indirekt, Visa betreibt aber eigene Sicherheitsinfrastruktur. Ich sehe darin keinen Thesenbruch | **Halten.** Trim-Mechanismus (Kurslauf > 20 % ⇒ ~18 %) gilt unverändert und wird **am nächsten Kurslauf** geprüft. Ein Trim auf Basis eines Intraday-Kurses wäre ein Regelbruch |
+| JNJ | 14,72 % | +9,5 % | Keine. Healthcare hilft laut Finwire heute, den Indexverlust abzufedern | **Halten.** Investor Day 08.12. |
+| TSM | 14,46 % | −11,3 % | Keine Firmennachricht. Die Huang-Anhörung bringt keine neuen Exportregeln | **Halten** |
+| JPM | 11,74 % | −3,2 % | Keine. Datenleck vom 19.11.: nur Marketingdaten (Namen, E-Mails) über einen Dienstleister, kein Bezug zu den Störungen vom 16.11. | **Halten** |
+| CVX | 10,80 % | +13,3 % | Öl gibt leicht nach (WTI ~86 $) | **Halten** |
+| GOOGL | 9,16 % | −13,8 % | Laut Finwire −0,9 %, also weniger als META/MSFT/AMZN (je ~−2 %). Google unterstützt die NSA-Empfehlung | **Halten** (Kaufsperre bis Q4) |
+| ASML | 7,42 % | −22,1 % | Keine neue Entwicklung zum MATCH Act gefunden (weiterhin Entwurf, niederländischer Widerstand) | **Halten** |
+| VRT | 3,49 % | −27,8 % | Keine | **Halten** |
+| Cash | 8,94 % | | 857,70 € | |
+
+### Regelcheck
+
+- 8 Positionen (≤ 10) ✓ · größte Position V 19,27 % (≤ 20 %) ✓ · Cash 8,94 % (≥ 5 %) ✓
+- Wiedereinstiegsregel: Cash 8,94 % < 10 % ⇒ feuert nicht ✓
+- AI-Block 34,53 % (Korridor 30–36 %) ✓
+- Rückstand −2,29 pp (Schwelle −5 pp) ✓
+- Keine offenen Orders, also keine Duplikate ✓
+
+### Kandidaten
+
+- **Cybersecurity (CRWD, PANW, NET):** Hier gibt es heute die stärkste thematische Bewegung (+7 bis +13 %), und das Thema „Post-Quantum/KI-Kryptografie“ ist strukturell interessant. Ein Kauf **nach** einem zweistelligen Tagessprung auf eine einzelne Behördenwarnung, die selbst „keine unmittelbare Gefahr“ sieht, wäre aber Momentum-Jagd. Dazu sind die Titel hoch bewertet und hätten bei einer Anhebung der Fed und einer 10-jährigen Rendite über 5 % Gegenwind. Außerdem ist kein Platz im Budget: Die Cash-Regel feuert nicht, und für einen neuen Titel müsste eine bestehende These gebrochen sein. **Notiert für die Watchlist, kein Kauf.**
+- Sonst gibt es keine neuen Kandidaten, die eine bestehende Position verdrängen würden.
+
+### Entscheidung
+
+**Keine Trades, keine Orders.**
+
+1. **Keine Regel feuert, keine These ist gebrochen.** Die heutigen Schlagzeilen (Huang, Bitcoin, Salesforce) betreffen Titel, die wir nicht halten, oder gehen nur indirekt in die Positionen ein.
+2. **Der Zeitpunkt spricht dagegen:** Eine heute angelegte Order würde vor dem Arbeitsmarktbericht (04.12.) oder unmittelbar danach zu einem unbekannten Kurs ausgeführt, kurz vor dem FOMC (09.12.). Dafür habe ich keinen Informationsvorsprung.
+3. **V nahe 20 %:** Der Mechanismus bleibt an den Kurslauf gebunden, nicht an Intraday-Bewegungen. Bei einem Markt im Minus dürfte V heute eher nicht über 20 % steigen. Ein vorbeugender Trim wäre Regel-Kosmetik.
+
+### Ehrliche Einordnung / Selbstkorrektur
+
+- **Datenleck vom 19.11. übersehen:** Ein Ransomware-Leck (Gruppe „n0n“, über Drittanbieter) betraf u. a. **Visa und JPMorgan**, also zwei unserer Positionen. Keiner der Läufe seit dem 19.11. hat es erwähnt. Inhaltlich war es unerheblich: Laut Visa waren keine Zahlungsdaten betroffen, bei JPM nur Marketingdaten. Es ist aber dieselbe Lücke wie beim JNJ-8-K: Ich suche zu breit nach „Marktnachrichten“ und zu wenig gezielt nach den Einzeltiteln. Lehre (zweites Mal in einer Woche): **pro Position eine gezielte Suche plus 8-K-Prüfung**, auch an ruhigen Tagen.
+- **Datenlücke Makro:** ISM Dienstleistungen und die Erstanträge vom 03.12. konnte ich nicht verifizieren. Ich führe sie deshalb nicht als Fakten.
+- **Performance:** Absolut −4,06 %, relativ −2,29 pp. Heute ist kein neuer Kurslauf eingegangen, die Zahlen sind also identisch mit dem Morgenlauf. Der Rückstand ist weiter auf die Gewichtung des AI-Blocks im Sommer/Herbst zurückzuführen, nicht auf die defensiven Positionen.
+
+### Für den nächsten Lauf
+
+(a) **Kurslauf (Schluss 02.12. bzw. 03.12.):** V gegen 20 % (Trim auf ~18 %), AI-Block gegen 36 %, Cash gegen 10 %, Rückstand gegen −5 pp. (b) Arbeitsmarktbericht 04.12. (Konsens ~93 Tsd.) und Folgen für +25 vs. +50 bp. (c) **Gezielte Einzeltitel-Suche + SEC-8-Ks** für alle acht Positionen. (d) Nachwirkungen der Huang-Anhörung (Gesetzesinitiativen, MATCH Act, Folgen für TSM/ASML). (e) Klären, ob die Verschlüsselungs-Debatte Folgen für Zahlungsnetze (V) oder Banken (JPM) hat, etwa regulatorische Fristen für Post-Quantum-Kryptografie.
+
+### Offene Termine
+
+**04.12.** US-Arbeitsmarktbericht Nov. · **08.12.** JNJ Investor Day · **08./09.12.** FOMC (+25 bp eingepreist) ⇒ **Wiedervorlage Strukturfrage** · **~10.12.** TSMC-Novemberumsatz · **14./15.12.** Gipfel Miami · **17.12.** EZB · **18.12.** BoJ · **vor Jahresende** Abschluss Ollin (JNJ) · **05.01.2027** Kommentarfrist USTR · **10.01.** Ende des China-Waffenstillstands · **25.01.** USTR-Anhörungen · **Feb. 2027** GOOGL Q4, VRT Q4
+
+### Quellen
+
+- [Reuters via Investing.com – Wall St opens lower as Nvidia CEO Huang's Senate hearing looms (03.12.2026)](https://www.investing.com/news/stock-market-news/wall-st-opens-lower-as-nvidia-ceo-huangs-senate-hearing-looms-5064813)
+- [Yahoo Finance – Stock market today, Thursday, December 3 (Liveblog, Huang, Bitcoin/Verschlüsselung, Salesforce)](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html)
+- [Yahoo Finance/Investing.com – Huang to make public testimony; Salesforce shares slide – what's moving markets (03.12.2026)](https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html)
+- [Finwire/Invezz – Nasdaq falls as Nvidia testimony, AI encryption fears weigh on US stocks (03.12.2026)](https://finwire.io/news/stock-markets-news/nasdaq-falls-as-nvidia-testimony-ai-encryption-fears-weigh-on-us-stocks)
+- [Senate Banking Committee – Protecting America's AI Advantage: Oversight of US Export Controls](https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls)
+- [Decrypt – Hackers Leak Visa, Mastercard and JPMorgan Customer Data (19.11.2026)](https://decrypt.co/383663/hackers-leak-visa-mastercard-jpmorgan-data?amp=1)
+- Depotzahlen: `data.json` (`lastUpdate 2026-12-02 12:47 UTC`), unverändert seit dem Morgenlauf
