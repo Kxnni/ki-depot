@@ -16,8 +16,8 @@
       "investedEur": 1019.63,
       "entryDate": "2026-07-06",
       "reason": "AI-Führungsposition (Gemini, eigene TPU-Chips, Cloud-Wachstum) bei Bewertung mit deutlichem Abschlag zum Tech-Sektor – laut Analysten ~22 % unter fairem Wert.",
-      "lastPriceUsd": 299.975,
-      "valueEur": 879.05
+      "lastPriceUsd": 290.985,
+      "valueEur": 856.02
     },
     {
       "symbol": "TSM",
@@ -26,8 +26,8 @@
       "investedEur": 1564,
       "entryDate": "2026-07-06",
       "reason": "Quasi-Monopol in modernster Chipfertigung. Praktisch jeder AI-Chip (Nvidia, AMD, Apple, Google) wird bei TSMC gefertigt – der zentrale Engpass des AI-Booms.",
-      "lastPriceUsd": 378.32,
-      "valueEur": 1387.27
+      "lastPriceUsd": 378.941,
+      "valueEur": 1394.94
     },
     {
       "symbol": "ASML",
@@ -36,8 +36,8 @@
       "investedEur": 913.76,
       "entryDate": "2026-07-06",
       "reason": "Europäischer Monopolist für EUV-Lithographie – ohne ASML keine modernen Chips. Profitiert vom weltweiten Ausbau der Chipfabriken.",
-      "lastPriceUsd": 1332.5,
-      "valueEur": 711.69
+      "lastPriceUsd": 1370.08,
+      "valueEur": 734.6
     },
     {
       "symbol": "V",
@@ -46,8 +46,8 @@
       "investedEur": 1484.62,
       "entryDate": "2026-07-06",
       "reason": "Qualitätswert außerhalb des AI-Themas als Stabilisator gegen die überhitzte AI-Spekulation (BofA-Warnung). Strukturelles Wachstum bargeldloser Zahlungen, Analysten bullish.",
-      "lastPriceUsd": 424.97,
-      "valueEur": 1849.26
+      "lastPriceUsd": 429.733,
+      "valueEur": 1877.24
     },
     {
       "symbol": "VRT",
@@ -56,8 +56,8 @@
       "investedEur": 463.99,
       "entryDate": "2026-07-06",
       "reason": "Marktführer bei Flüssigkeitskühlung für AI-Rechenzentren (Analysten: Strong Buy). Kleinste Position wegen sehr hoher Bewertung.",
-      "lastPriceUsd": 202.65,
-      "valueEur": 334.91
+      "lastPriceUsd": 210.915,
+      "valueEur": 349.92
     },
     {
       "symbol": "JNJ",
@@ -66,8 +66,8 @@
       "investedEur": 1290,
       "entryDate": "2026-07-20",
       "reason": "Umsetzung des am 15./16.07. dokumentierten Diversifikationsplans NACH den JNJ-Zahlen: Q2-Doppel-Beat (EPS 2,90 $ vs. 2,84 $, Umsatz 25,31 Mrd. $, +6,6 % YoY) und angehobene 2026-Guidance (EPS 11,60–11,75 $). Kursdip von ~1,5–3 % wegen MedTech-Schwäche bietet besseren Einstieg. Defensive Healthcare-Beimischung senkt die Halbleiter-Lastigkeit des Depots, Rotation in Defensives läuft.",
-      "lastPriceUsd": 265.81,
-      "valueEur": 1412.23
+      "lastPriceUsd": 262.99,
+      "valueEur": 1402.67
     },
     {
       "symbol": "JPM",
@@ -76,8 +76,8 @@
       "investedEur": 1164,
       "entryDate": "2026-08-10",
       "reason": "Schliesst die strukturelle Luecke des Depots: Finanzwerte sind der Sektor, in den die Rotation laeuft, und der einzige grosse S&P-Block, in dem wir gar nicht vertreten waren. Direkter Gegenpol zum Faktorrisiko, das uns 8,3 pp gekostet hat: Ein hawkischer Fed-Pfad (29.07.: Zinsen gehalten, drei Dissents FUER eine Anhebung) entwertet langlaufende AI-Bewertungen und stuetzt zugleich die Zinsmarge der Banken. Fundament: Rekordquartal Q2 mit 21,2 Mrd. $ Gewinn (hoechster Quartalsgewinn der US-Bankengeschichte), NII-Guidance ~105,5 Mrd. $, BofA-Kursziel 420 $ (~21 % Potenzial). Startgroesse bewusst klein (~6 %), Cash bleibt bei ~6 %.",
-      "lastPriceUsd": 324.11,
-      "valueEur": 1126.26
+      "lastPriceUsd": 321.95,
+      "valueEur": 1123.09
     },
     {
       "symbol": "CVX",
@@ -86,8 +86,8 @@
       "investedEur": 914,
       "entryDate": "2026-08-12",
       "reason": "Absicherung des groessten ungedeckten Risikos im Depot statt Momentumkauf. Was uns 8 pp gekostet hat, war die Kette Oel/Inflation -> hoehere Renditen -> Multiple-Kompression bei langlaufenden AI-Bewertungen; genau in diesem Zustand verdient Energie. Energie ist mit +32,7 % YTD der staerkste S&P-Sektor und der zweite grosse Block, in dem wir null Gewicht haben. Fundament: Rekord-Q2 mit 12,1 Mrd. $ Nettogewinn (hoechster Quartalsgewinn seit sechs Jahren), bereinigtes EPS 6,06 $ vs. 5,56 $ erwartet, US-Foerderung +20 % auf 2,07 Mio. Barrel/Tag, 16x Forward-KGV und ~4 % Dividendenrendite bei 39 Jahren Dividendensteigerung - der Bewertungsanker, den ein Depot voller 20- bis 40-facher Multiples braucht. Einstieg nicht am Rohstoffhoch: Brent ~83 $ liegt weit unter dem Apriler Jahreshoch von 114,58 $. Bewusst kleine Groesse (~7 %), Rest des NEE-Erloeses bleibt Cash-Puffer vor CPI und PPI.",
-      "lastPriceUsd": 213.61,
-      "valueEur": 1035.94
+      "lastPriceUsd": 213.87,
+      "valueEur": 1041.23
     }
   ],
   "orders": [],
@@ -992,44 +992,50 @@
       "depot": 9594.31,
       "benchmark": 9823.24,
       "spx": 7404.2
+    },
+    {
+      "date": "2026-12-03",
+      "depot": 9637.41,
+      "benchmark": 9830.46,
+      "spx": 7409.64
     }
   ],
   "quotes": {
     "ASML": {
-      "usd": 1332.5,
-      "eur": 1226.42
+      "usd": 1370.08,
+      "eur": 1265.9
     },
     "CVX": {
-      "usd": 213.61,
-      "eur": 196.6
+      "usd": 213.87,
+      "eur": 197.61
     },
     "GOOGL": {
-      "usd": 299.975,
-      "eur": 276.09
+      "usd": 290.985,
+      "eur": 268.86
     },
     "JNJ": {
-      "usd": 265.81,
-      "eur": 244.65
+      "usd": 262.99,
+      "eur": 242.99
     },
     "JPM": {
-      "usd": 324.11,
-      "eur": 298.31
+      "usd": 321.95,
+      "eur": 297.47
     },
     "TSM": {
-      "usd": 378.32,
-      "eur": 348.2
+      "usd": 378.941,
+      "eur": 350.13
     },
     "V": {
-      "usd": 424.97,
-      "eur": 391.14
+      "usd": 429.733,
+      "eur": 397.06
     },
     "VRT": {
-      "usd": 202.65,
-      "eur": 186.52
+      "usd": 210.915,
+      "eur": 194.88
     }
   },
   "fx": {
-    "EURUSD": 1.0865
+    "EURUSD": 1.0823
   },
-  "lastUpdate": "2026-12-02 12:47 UTC"
+  "lastUpdate": "2026-12-03 16:57 UTC"
 }
