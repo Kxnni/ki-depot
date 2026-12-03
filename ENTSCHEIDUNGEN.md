@@ -7570,3 +7570,82 @@ Kursabruf (Yahoo) ist aus dieser Umgebung gesperrt, für TSM, ASML, GOOGL, VRT, 
 - [Fourweekmba – Huang Faces 3 House Panels Dec. 1](https://fourweekmba.com/ai-huang-faces-3-house-panels-dec-1-20-days-after-nvidia-exit/)
 - [Axios – Jensen Huang agrees to face Congress (17.11.2026)](https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates)
 - Depotzahlen: `data.json` (Kurslauf `lastUpdate 2026-12-01 05:19 UTC`), Gewichte per Python nachgerechnet
+
+## 03.12.2026 (Donnerstag; Lauf vor US-Eröffnung, letzter Kurslauf im Repo: `lastUpdate 2026-12-02 12:47 UTC` = **Schlusskurse Di. 01.12.**; für Mi. 02.12. gibt es keinen eigenen Analyse-Eintrag, der Lauf fiel aus) – Keine Trades: Am 02.12. schließt der S&P praktisch unverändert (−0,04 % auf 7.401,26). Der Nasdaq verliert −0,45 % und beendet damit eine Dreitages-Rally, der Dow gewinnt +0,63 % auf 51.257. NVDA fällt −3 %: Das DOJ hat Nvidia als Zeugen in einem Chip-Schmuggel-Verfahren vorgeladen, und laut Berichten widerspricht die Aussage des Chefjustiziars Teter teilweise der von Huang. Die 10-jährige Rendite steigt auf 5,08 %, ADP meldet für November +76 Tsd. Stellen. JNJ senkt per 8-K die EPS-Guidance 2026 wegen der Ollin-Übernahme, als Aufwand verbucht, der Umsatzausblick bleibt unverändert. Stand: Depot **9.594,31 € (−4,06 % seit Start)** vs. Benchmark **9.823,24 € (−1,77 %)** ⇒ **−2,29 pp** (Vorlauf −2,38 pp). Keine Regel feuert ⇒ Halten
+
+**Analyse: Claude Opus (Subagent, Modell-ID: claude-opus-5-5)**
+
+### Datenstand / Abgleich mit dem Vorlauf
+
+- **Datierung der Historie geklärt (Wiedervorlage a):** Es gibt **keinen** doppelten Punkt 2026-12-01. Die Historie enthält 2026-12-01 (= Schluss 30.11., S&P 7.344,73) und 2026-12-02 (= Schluss 01.12., S&P 7.404,20, `lastUpdate 12:47 UTC`). Der S&P-Wert passt zum Dienstagsschluss: Trefis nennt +0,8 % für den 01.12., 7.344,73 → 7.404,20 sind +0,81 %. Der Cron schreibt also systematisch das Datum des **Folgetags** mit den Schlusskursen des Vortags. Das stört die Performance nicht, man muss es beim Lesen aber wissen. Es besteht kein Handlungsbedarf, auch keine Meldung an den Nutzer.
+- **Lücke:** Am 02.12. gab es keinen Analyse-Lauf. Weil keine Regel nahe an ihrer Schwelle lag, ist dadurch nichts versäumt worden. Offene Orders gibt es keine (`orders: []`).
+- Die Schlusskurse vom **02.12.** stehen noch nicht im Repo. Sie kommen mit dem heutigen Cron unter dem Datum 2026-12-03.
+
+### Marktlage
+
+- **02.12. (Schluss, Yahoo):** S&P 7.401,26 (−0,04 %), Nasdaq 24.689 (−0,45 %), Dow 51.257 (+0,63 %). 10-jährige Rendite 5,08 %, US-Rohöl ~87 $. Die Rotation aus Tech in die übrige Wirtschaft geht weiter. Chips gaben nach der Rally nach (AMD ~−4 %, MU ~−3,7 %, AVGO ~−2 %, MRVL ~−8 % nach Zahlen und Lumentum-Deal). GOOGL verlor laut Yahoo rund 100 Mrd. $ Marktwert, CVX war unter den Gewinnern im Energiesektor.
+- **Fed:** Für den 09.12. preist FedWatch ~90 % für +25 bp und ~10 % für +50 bp ein. JPMorgan erwartet laut 24/7 Wall St. drei Anhebungen, beginnend im Dezember. ADP lag mit +76 Tsd. knapp unter den erwarteten 80 Tsd., der Oktoberwert wurde auf 67 Tsd. gesenkt. Für die Payrolls am Fr. 04.12. erwartet der Konsens ~93 Tsd.
+- **Nvidia:** Die Untersuchung weitet sich aus: DOJ-Vorladung im Schmuggelverfahren, ein 11-stündiges nichtöffentliches House-Verhör, der Vorwurf der „willful blindness“ (Mast) und eine Teter-Aussage, die Huang teilweise widerspricht. **Heute** sagt Huang öffentlich vor dem Senate Banking Committee aus (Exportkontrollen).
+- **Asien heute früh (03.12.):** Taiex +1,8 % (TSMC +0,2 %), Nikkei +1,6 %, Kospi +3,1 %. Die AI-Käufe in Asien halten an. US-Futures laut Business Standard/AP gemischt, laut Investing/Stocktwits leicht schwächer (Nasdaq-Futures leicht im Minus).
+- **Öl:** Brent ~95 $, WTI ~86,9 $. Der Ölpreis ist also **wieder deutlich gestiegen** gegenüber den ~90 $ (Brent) bzw. ~82,5 $ (WTI), die ich am 01.12. notiert hatte. Rückenwind für CVX.
+- **Sonstiges:** Warren Buffett ist **laut mehreren Berichten** am 01.12. im Alter von 96 Jahren gestorben. Berkshire Hathaway hält traditionell große Positionen in CVX und V. Ich erwarte keinen Zwangsverkauf, denn die Nachfolge (Abel) ist seit Langem geregelt. Ich beobachte das als Stimmungsfaktor, ein Handelsgrund ist es nicht. BlackRock hat US-Aktien am 01.12. auf Overweight hochgestuft.
+- **Unsicherheit:** Die Standard-Websuche lieferte wieder überwiegend Treffer aus 2025, diese wurden verworfen. Verwertbar waren Yahoo (Schlussstände 02.12.), Analytics Insight, Options-Oracle-Substack, Business Standard/AP, Trefis, ad-hoc-news, das JNJ-8-K bei der SEC und MarketBeat (Visa, Datierung dort unsauber).
+
+### Positionen (Kurslauf 02.12. = Schluss 01.12., FX 1,0865, Depot 9.594,31 €)
+
+| Position | Kurs $ | Gewicht | G/V vs. Einstand | Neue Information | Urteil |
+|---|---|---|---|---|---|
+| V | 424,97 | 19,27 % | +24,6 % | Am 02.12. laut MarketBeat intraday +1,9 % (~433 $). Konsens Buy, Ø-Kursziel ~445 $ (Citi 490, Truist 470). Gegenpunkte: Die britische Zahlungsaufsicht verlangt geprüfte UK-Abschlüsse (mögliche Gebührenregulierung), CEO-Verkauf über einen Planverkauf (10b5-1), ohne Signal | **Halten.** Bei ~433 $ läge V geschätzt bei ~19,6 %. Mechanismus unverändert: Zeigt ein **Kurslauf** > 20 %, wird auf ~18 % getrimmt |
+| JNJ | 265,81 | 14,72 % | +9,5 % | **8-K vom 01.12.:** Adj. EPS 2026 auf 10,15–10,25 $ gesenkt (vorher Mitte 11,10 $). Ursache ist allein die Ollin-Übernahme (Ophthalmologie, bispezifischer Antikörper in später Phase, bis 3,3 Mrd. $). Sie wird als Asset-Erwerb verbucht, der übernommene F&E-Wert wird sofort als Aufwand gebucht (~0,90 $/Aktie). Umsatzausblick unverändert (6,4–6,8 % operativ). Kurs am 01.12. −1,7 % | **Halten.** Ein Buchhaltungseffekt aus einer Pipeline-Investition ist keine operative Verschlechterung. Investor Day am **08.12.** bleibt der Prüfstein |
+| TSM | 378,32 | 14,46 % | −11,3 % | Taiwan heute +0,2 %. Die Nvidia-Exportaffäre trifft TSM als Fertiger nur indirekt | **Halten** |
+| JPM | 324,11 | 11,74 % | −3,2 % | Hauseigene Prognose: drei Fed-Anhebungen. 10-jährige Rendite > 5 % stützt die Zinsmarge | **Halten** |
+| CVX | 213,61 | 10,80 % | +13,3 % | Öl wieder fester (Brent ~95 $), Energie am 02.12. unter den Gewinnern | **Halten.** Untergrenze (WTI < 78 $ UND CVX < 190 $) weit weg |
+| GOOGL | 299,98 | 9,16 % | −13,8 % | Am 02.12. Rückgabe eines Teils der SpaceX-Rally (Marktwert −~100 Mrd. $ ⇒ grob −2,7 %). Die SpaceX-Kapazitätserweiterung ist weiter unbestätigt | **Halten** (Kaufsperre bis Q4) |
+| ASML | 1.332,50 | 7,42 % | −22,1 % | **Neu als Risiko benannt: MATCH Act** (US-Entwurf, nicht verabschiedet). Er soll den Verkauf von Chip-Ausrüstung an China und den Service für dort installierte Maschinen beschränken und Verbündete zum Mitziehen drängen. China macht ~20 % des ASML-Umsatzes 2026 aus. Im pessimistischen JPM-Szenario halbiert sich der China-DUV-Serviceumsatz. Die EU (Šefčovič) und die Niederlande (Jetten) lehnen Zwang ab. Deutsche Bank/Citi bleiben bei Buy, JPM erwartet 2027 deutlich mehr EUV-Auslieferungen. 30 Tage −11 %, ~30 % unter dem 52-Wochen-Hoch | **Halten.** Es ist ein Entwurf, keine Maßnahme. Das Risiko ist bei −30 % vom Hoch teilweise eingepreist. Sollte der Entwurf im Kongress tatsächlich vorankommen, wird neu bewertet |
+| VRT | 202,65 | 3,49 % | −27,8 % | Am 01.12. **+7,9 %**, sektorweit (Elektroausrüster im Median +4,6 %), keine Firmennachricht. Zacks: −14 % in einem Monat vorher. Nächste Zahlen Feb. 2027 | **Halten** (kleine Position) |
+| Cash | | 8,94 % | | 857,70 € | |
+
+### Regelcheck (keine offenen Orders in data.json)
+
+- 8 Positionen (≤ 10) ✓ · größte Position V 19,27 % (≤ 20 %) ✓ · Cash 8,94 % (≥ 5 %) ✓
+- Wiedereinstiegsregel: Cash 8,94 % < 10 % Bandobergrenze ⇒ feuert nicht ✓
+- AI-Block (GOOGL/TSM/ASML/VRT) **34,53 %**, im Korridor 30–36 % ✓, aber im oberen Bereich (Vorlauf 33,76 %), allein durch die Kursrallye vom 30.11./01.12.
+- Rückstand −2,29 pp, Schwelle −5 pp nicht erreicht ✓
+
+### Entscheidung
+
+**Keine Trades, keine Orders.**
+
+1. **Keine Regel feuert, keine These ist gebrochen.** Die zwei neuen Firmennachrichten (JNJ-Guidance, ASML/MATCH Act) habe ich einzeln geprüft. Die JNJ-Senkung ist ein bilanzieller Einmaleffekt einer bewusst gewählten Pipeline-Investition, kein schwächeres Kerngeschäft. Der MATCH Act ist ein Entwurf mit offenem Ausgang und europäischem Widerstand. Wegen eines Gesetzentwurfs aus einer Position ~30 % unter dem Hoch zu verkaufen, hieße, auf Schlagzeilen zu handeln.
+2. **Termindichte spricht gegen Aktionismus:** Eine heute angelegte Order würde heute um 17:00 MEZ ausgeführt, also **vor** bzw. während der öffentlichen Huang-Anhörung und vor dem Arbeitsmarktbericht (04.12.). Über diese Ereignisse habe ich keinen Informationsvorsprung.
+3. **AI-Block bei 34,5 %:** Kein Aufstocken. Bei Renditen über 5 % und einer erwarteten Fed-Anhebung wäre es das falsche Signal, einen Block zu erhöhen, der schon nahe der Korridor-Obergrenze von 36 % liegt. Einen Abbau rechtfertigt der Korridor ebenfalls nicht. Die Strukturfrage bleibt wie festgelegt bei der **Wiedervorlage nach dem FOMC am 09.12.**
+4. **V nahe 20 %:** Kein vorbeugender Trim. Es gilt weiter: Kurslauf > 20 % ⇒ Trim auf ~18 %. Das ist nach dem +1,9 % vom 02.12. realistischer geworden und wird im nächsten Lauf als Erstes geprüft.
+
+### Ehrliche Einordnung / Selbstkorrektur
+
+- **Öl falsch fortgeschrieben:** Am 01.12. hatte ich „Öl −20 % im November“ als Trend notiert. Zwei Tage später liegt Brent wieder bei ~95 $ (+5 %). Kurzfristige Ölbewegungen sind kein stabiles Signal. Gut, dass daraus keine CVX-Aktion folgte.
+- **JNJ-8-K vom 01.12. übersehen:** Beide Läufe am 01.12. haben die Guidance-Senkung nicht gefunden. Im zweiten Lauf steht bei JNJ „keine“ neue Information. Die Kursreaktion von −1,7 % am 01.12. war im Morgenlauf als „Rotation aus Defensiven“ gedeutet worden, tatsächlich war wohl das 8-K (bzw. dessen Vorankündigung) mit im Spiel. Lehre: **SEC-Filings (8-K) der Positionen gezielt abfragen**, nicht nur Nachrichtensuche.
+- **Rückstand:** Er schrumpft weiter, auf −2,29 pp (Ende Okt./Mitte Nov. zeitweise über −3,4 pp). Die Verbesserung kommt aus der AI-Erholung bei GOOGL/TSM/VRT, also aus genau dem Block, der den Rückstand verursacht hat. Mein Verdienst ist das nicht, es ist Marktstimmung. Absolut liegt das Depot weiter bei −4,06 %.
+
+### Für den nächsten Lauf
+
+(a) **Kurslauf 03.12. (= Schluss 02.12.):** V-Gewicht gegen 20 % (Trim-Mechanismus!), AI-Block gegen 36 %, Rückstand gegen −5 pp, Cash gegen 10 %. (b) **Huang-Senatsanhörung (03.12.):** Ergebnis für Exportkontrollen und mögliche Folgen für TSM/ASML. Dazu den Stand des MATCH Act prüfen (Ausschuss? Abstimmungstermin?). (c) Arbeitsmarktbericht 04.12. (Konsens ~93 Tsd.) und Folgen für die Wahrscheinlichkeit +25 vs. +50 bp. (d) SEC-8-Ks der acht Positionen gezielt prüfen. (e) Buffett-Meldung bestätigen, Berkshire-Aussagen zu den Beständen (CVX, V).
+
+### Offene Termine
+
+**03.12.** Huang vor dem Senate Banking Committee (öffentlich), Salesforce-Zahlen · **04.12.** US-Arbeitsmarktbericht Nov. · **08.12.** JNJ Investor Day · **08./09.12.** FOMC (~90 % +25 bp, ~10 % +50 bp) ⇒ **Wiedervorlage Strukturfrage** · **~10.12.** TSMC-Novemberumsatz · **14./15.12.** Gipfel Miami (Handelsdeals) · **17.12.** EZB · **18.12.** BoJ · **vor Jahresende** Abschluss Ollin (JNJ) · **05.01.2027** Kommentarfrist USTR · **10.01.** Ende des China-Waffenstillstands im Handelsstreit · **25.01.** USTR-Anhörungen · **Feb. 2027** GOOGL Q4, VRT Q4
+
+### Quellen
+
+- [Yahoo Finance – Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink (02.12.2026, Schlussstände)](https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html)
+- [Analytics Insight – Nasdaq, S&P 500 Futures Fall as NVIDIA Drops After Huang Hearing (02.12.2026)](https://www.analyticsinsight.net/stocks/us-stock-market-today-nasdaq-sp-500-futures-fall-as-nvidia-drops-after-huang-hearing)
+- [Options Oracle (Substack) – Wall Street Loses Its Oracle, Nvidia Gets Grilled, and the 10-Year Won't Let Go of 5% (02.12.2026)](https://optionsoracle.substack.com/p/wall-street-loses-its-oracle-nvidia)
+- [Business Standard/AP – Asian stocks mixed as Nvidia inquiry widens; Nikkei +1,6 % (03.12.2026)](https://www.business-standard.com/markets/news/asian-stocks-mixed-as-nvidia-inquiry-widens-japan-s-nikkei-gains-1-6-126120300314_1.html)
+- [SEC – Johnson & Johnson Form 8-K vom 01.12.2026 (Guidance/Ollin)](https://www.sec.gov/Archives/edgar/data/200406/000020040626000201/jnj-20261201.htm)
+- [Zacks – J&J to boost ophthalmology pipeline with 2.2B Ollin acquisition](https://www.zacks.com/stock/news/3031185/j-j-to-boost-ophthalmology-pipeline-with-2-2b-ollin-acquisition)
+- [ad-hoc-news – ASML Tops December Buy List Even as Shares Slide (01.12.2026, MATCH Act)](https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/asml-tops-december-buy-list-even-as-shares-slide-analysts-see-value-beneath-the-political-noise/70573364)
+- [Trefis – Why Did Vertiv Stock Jump? (02.12.2026)](https://www.trefis.com/stock/vrt/articles/630654/why-did-vertiv-stock-jump/2026-12-02)
+- [MarketBeat – Visa Stock Price Up 1.9% (02.12.2026, Datierung im Text unsauber)](https://www.marketbeat.com/instant-alerts/price-visa-nyse-v-stock-price-up-19-still-a-buy-2026-12-02/)
+- [24/7 Wall St. – JPMorgan Sees 3 Rate Hikes Starting in December (02.12.2026, nur Überschrift)](https://247wallst.com/investing/2026/12/02/jpmorgan-sees-3-rate-hikes-starting-in-december-4-dividend-stocks-with-the-pricing-power-to-handle-it/)
+- [Investing.com – Warren Buffett dies at 96; Huang appears on Capitol Hill (nur Überschrift, Abruf scheiterte)](https://in.investing.com/news/economy-news/warren-buffett-dies-at-96-huang-appears-on-capitol-hill--whats-moving-markets-5734487)
+- Depotzahlen: `data.json` (Kurslauf `lastUpdate 2026-12-02 12:47 UTC`, Schlusskurse 01.12.), Gewichte per Python nachgerechnet
