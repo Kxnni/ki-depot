@@ -7812,3 +7812,81 @@ Kursabruf (Yahoo) ist aus dieser Umgebung gesperrt, für TSM, ASML, GOOGL, VRT, 
 - [Johnson & Johnson – Johnson & Johnson to Host Enterprise Business Review 2026 (Termin 08.12.)](https://www.jnj.com/media-center/press-releases/johnson-johnson-to-host-enterprise-business-review/2026)
 - [Finviz – Visa's AI-powered fraud defenses help protect holiday shoppers (PR)](https://finviz.com/news/429316/visas-ai-powered-fraud-defenses-help-protect-holiday-shoppers-as-fraud-attempts-surge-during-black-friday-and-cyber-monday)
 - Depotzahlen: `data.json` (`lastUpdate 2026-12-04 22:15 UTC`), Gewichte per Python nachgerechnet
+
+## 07.12.2026, zweiter Lauf (Montag; während der US-Handelszeit, ~16:15 UTC / 11:15 ET, letzter Kurslauf im Repo weiterhin `lastUpdate 2026-12-04 22:15 UTC` = Schlusskurse Fr. 04.12.) – Keine Trades: Die im Morgenlauf noch unbestätigte Taiwan-Schlagzeile ist jetzt verifiziert. Der **Taiex fällt um −5,07 %** auf 38.886 (Tagestief, zum vierten Mal ein Minus von über 2.000 Punkten), **TSMC verliert in Taipeh −5,31 %** auf NT$ 2.140 und rutscht damit unter die 240-Tage-Linie. Auslöser ist Nvidias Prüfung bestimmter Taiwan-Lieferungen kontrollierter Produkte. Dazu kommt eine Erklärung des taiwanischen Wirtschaftsministeriums (06.12. abends): Es kooperiert mit US-Behörden bei Ermittlungen zum illegalen Umweg-Export von AI-**Servern** nach China. US-Vorbörse: NVDA −4 bis −5,6 %, QQQ ~−0,9 %, SPY ~−0,3 %, Dow-Futures +0,1 %. Tesla verliert ~−9 %, weil die Fusionsgespräche mit SpaceX gescheitert sind. GOOGL notiert leicht im Plus. Zu unseren acht Positionen gibt es keine neue Firmennachricht. Keine Regel feuert nachweislich, keine These ist gebrochen ⇒ Halten. **Wichtig:** V liegt nach grober Schätzung heute knapp an der 20-%-Schwelle, siehe Regelcheck
+
+**Entscheidendes Modell:** Claude Opus 5.5 (Modell-ID laut Systeminformation: `claude-opus-5-5`)
+
+### Ausgangslage
+
+- Gegenüber dem Morgenlauf gibt es keinen neuen Kurslauf, die Zahlen in `data.json` sind unverändert: Depot 9.494,35 € (−5,06 % seit Start) vs. Benchmark 9.681,11 € (−3,19 %) ⇒ **−1,87 pp**. Cash 857,70 € (9,03 %). Offene Orders: keine.
+- **Live-Kurse konnte ich nicht abrufen**, die Yahoo-Chart-API lieferte heute weder vom Rechner noch aus der Cloud Daten. Die Tagesbewegungen unten stammen aus Nachrichtenmeldungen (überwiegend vorbörslich) und sind **Schätzungen**.
+
+### Marktlage (Stand ~11:15 ET)
+
+- **Taiwan (verifiziert):** Taiex −5,07 % auf 38.886,28, TSMC −5,31 %, Hon Hai −4,0 %, Elektronik-Subindex −5,55 %, Delta Electronics am Limit-Down (−10 %). TSMC allein erklärt fast die Hälfte des Indexrückgangs. TSMC wird in Nvidias Prüfung **nicht namentlich genannt** (Motley Fool). Die Erklärung des Wirtschaftsministeriums betrifft **Server-Umleitungen über Drittländer**, also Server-Assemblierer und -Händler (im Fokus steht Super Micro). Die Chipfertigung ist nicht betroffen. Taiwan prüft allerdings „breitere Exportkontrollen, auch für fortschrittliche Chips“. Das ist der Punkt, der TSMC direkt treffen könnte. Saxo (Chanana) spricht von einer neuen „politischen und regulatorischen Risikoprämie“ auf Taiwan, zusätzlich zu den Bewertungssorgen bei AI.
+- **USA vorbörslich/Eröffnung:** S&P-Futures −0,3 %, Nasdaq-100-Futures −0,5 bis −1 %, Dow-Futures +0,1 bis +0,2 %. NVDA vorbörslich −4 bis −5,6 %, Citi senkt das Kursziel um 20 %. Tesla ~−9 %. Die AI-Infrastruktur ist vorbörslich schwach (u. a. **VRT ~−3,2 %**, GEV, MRVL, COHR, CRWV jeweils ~−3 bis −3,6 %, laut Kalkine-Überschrift). Eine Schlagzeile nennt „Nasdaq −1,3 % zur Eröffnung, Tesla −11 %“, den Artikel konnte ich nicht abrufen. 10-jährige Rendite ~5,02 %, VIX ~22, WTI ~83,6 $, Brent ~92 $, Bitcoin erholt sich auf ~48 Tsd. $.
+- **Seit dem 06.12. läuft der US-Handel rund um die Uhr (23/5).** NVDA verlor schon in der Nachtsitzung ~−4,8 %, also während Taiwan geöffnet hatte. Der offizielle Schlusskurs kommt weiter aus der regulären Sitzung.
+- Woche unverändert: RBA (Di.), Synopsys (Di. nachbörslich), **FOMC + Nvidia-10-Q + Broadcom (Mi.)**, CPI + Huang-Aussage + SNB (Do.).
+
+### Positionen (Gewichte aus Kurslauf 04.12., Tagesbewegung geschätzt)
+
+| Position | Gewicht 04.12. | Heute (Schätzung) | Neue Information seit dem Morgenlauf | Urteil |
+|---|---|---|---|---|
+| V | 19,82 % | ~flach | Keine | **Halten.** Steht vor der Trim-Schwelle, siehe Regelcheck |
+| JNJ | 15,06 % | ~flach | Keine. Die Enterprise Business Review ist **morgen** (Agenda bestätigt) | **Halten** |
+| TSM | 13,89 % | ~−4 bis −5 % (Taipeh −5,31 %) | Taiwan-Ausverkauf bestätigt. Das Ministerium ermittelt zu Server-Umleitungen, TSMC wird nicht genannt. Kursziel-Effekt unklar | **Halten.** Siehe Analyse unten |
+| JPM | 11,67 % | ~flach | Keine neue Firmennachricht. Ein Yahoo-Artikel vom 04.12. greift nur Q3-Altdaten auf (Kosten-Guidance 2026 ~108,6 Mrd. $, Rückkäufe netto nur 664 Mio. $ in Q3). Nichts Neues | **Halten** |
+| CVX | 10,88 % | ~flach bis leicht + (WTI +0,6 %) | Keine | **Halten.** Untergrenze (WTI < 78 $ UND CVX < 190 $) weit entfernt |
+| GOOGL | 8,84 % | leicht + (GOOG vorbörslich/Ticker ~+1 %) | Berichte über Gespräche zu einer Waymo-Finanzierung bei ~140 Mrd. $ Bewertung (Wochenende). Hochstufungen durch Jefferies und Morgan Stanley am 04.12., die 300-$-Marke hielt aber nicht | **Halten** (Kaufsperre bis Q4, Feb. 2027). Relative Stärke an einem AI-Abverkaufstag stützt die These vom „integrierten Modell“ |
+| ASML | 7,47 % | vermutlich negativ (Halbleiter schwach), keine Zahl gefunden | Keine. JPMorgan bestätigt das Kursziel von 2.287 $ (Blockchain.News, 07.12.) | **Halten** |
+| VRT | 3,34 % | ~−3 % (vorbörslich) | Keine Firmennachricht, reine Sektor-Bewegung | **Halten** |
+| Cash | 9,03 % | | 857,70 € | |
+
+### Regelcheck
+
+- 8 Positionen ✓ · Cash 9,03 % (≥ 5 %, Band 8–10 %, Wiedereinstieg feuert nicht) ✓ · Rückstand −1,87 pp (Schwelle −5 pp) ✓ · keine offenen Orders ✓
+- **V-Trim, grobe Rechnung:** Schätzung für heute: TSM −4,5 % × 13,9 % ≈ −0,63 pp, ASML ~−3 % × 7,5 % ≈ −0,22 pp, VRT −3 % × 3,3 % ≈ −0,10 pp, GOOGL +1 % × 8,8 % ≈ +0,09 pp. Das ergibt ein **Depot von ~−0,9 %**, bei unverändertem V-Kurs und EURUSD läge V damit bei **~20,0 %**. Die Regel greift nach ihrer Fassung (31.10.) aber **erst mit dem offiziellen Kurslauf**. Wenn der heutige Kurslauf V > 20 % zeigt, wird am nächsten Lauf auf ~18 % getrimmt. **Heute kein vorbeugender Trim**, denn die Schätzung hat eine Unsicherheit von ±0,5 pp, und die Regel soll mechanisch auf offiziellen Daten laufen, nicht auf meinen Überschlägen.
+- AI-Block (GOOGL, TSM, ASML, VRT): 33,54 % am 04.12., heute geschätzt ~32,8 %, damit weiter im Korridor von 30–36 % ✓
+
+### Analyse TSM: Halten oder reduzieren?
+
+Die Frage ist berechtigt, denn TSM ist mit −15,7 % unser zweitgrößter Verlustbringer, und jetzt kommt ein Taiwan-spezifisches Regulierungsrisiko hinzu.
+- **Gegen einen Verkauf:** (1) Die Prüfungen betreffen Nvidias Exportkonformität und Server-Umleitungen (Assemblierer/Händler), nicht die Waferfertigung. Ein Fehlverhalten von TSMC wird nirgends behauptet. (2) CEO Wei sagt laut Yahoo (Artikel „TSMC down 26 % from October high“), es gebe „keine Wafer mehr zu verteilen“. Die Nachfrage übersteigt also weiter das Angebot. (3) Die Bewertung liegt bei ~13× KGV (NTM) vs. ~18× im 5-Jahres-Schnitt (TIKR, 21.11.) und ist seitdem weiter gefallen. (4) Ein Verkauf am Tag eines −5-%-Panikausverkaufs, zwei Tage vor zwei binären Ereignissen, würde die Verluste nahe dem lokalen Tief realisieren.
+- **Für eine Reduktion:** Taiwan erwägt breitere Exportkontrollen auch für Chips, das neue politische Risiko kommt zu Zöllen und US-Chipbeschränkungen hinzu. Kunden-Konzentration auf Nvidia. Das Momentum ist klar negativ.
+- **Ergebnis:** Halten. Die **Verkaufsbedingung**, die ich heute festlege: Wenn (a) TSMC im Nvidia-10-Q oder durch Behörden **direkt** mit Verstößen in Verbindung gebracht wird ODER (b) Taiwan konkrete Exportbeschränkungen für TSMC-Fertigung beschließt, die US-Großkunden betreffen ⇒ TSM am nächsten Lauf auf die Hälfte reduzieren. Reine Kursrückgänge ohne neue Fakten sind kein Verkaufsgrund.
+
+### Entscheidung
+
+**Keine Trades, keine Orders.** Seit dem Morgenlauf gibt es nur die Bestätigung des Taiwan-Abverkaufs und einen schwachen Start in den USA, aber keine neue fundamentale Information zu unseren Positionen. Die Argumente vom Morgen (Mittwoch bündelt die Risiken, keine Regel feuert) gelten unverändert. Eine Order jetzt würde in einen laufenden Abverkauf hinein ausgeführt.
+
+### Ehrliche Einordnung / Selbstkorrektur
+
+- **Morgenlauf bestätigt, aber zu vorsichtig formuliert:** Die −4,6-%-Schlagzeile war real und am Ende sogar zu niedrig (−5,07 %). Meine Vorsicht beim Unverifizierten war richtig, an der Entscheidung hätte die Zahl aber nichts geändert.
+- **Fehleinschätzung der letzten Wochen:** Ich habe TSM mehrfach als „Engpass mit geringem direktem Risiko“ beschrieben. Die vergangenen drei Handelstage zeigen, dass bei Problemen des Hauptkunden und einem Länderrisiko (Taiwan) die Ansteckung für TSM real und schnell ist. Das ist eine Schwäche meiner bisherigen Risikobewertung. Ich halte die Position, beobachte aber jetzt die oben definierte, konkrete Verkaufsbedingung.
+- **Datenlücke:** Live-Kurse waren heute nicht abrufbar, die Gewichtsschätzung beruht auf vorbörslichen Meldungen. Der Kurslauf heute Abend liefert die belastbaren Zahlen. Die EDGAR-8-K-Prüfung ist weiter offen.
+
+### Für den nächsten Lauf
+
+(a) **Kurslauf 07.12.:** Liegt V > 20 %? Wenn ja ⇒ Trim auf ~18 % (mechanisch). TSM-Schlusskurs und AI-Block-Gewicht prüfen. (b) **JNJ Enterprise Business Review (08.12.).** (c) **Mi. 09.12.:** FOMC, Nvidia-10-Q (speziell: Wird TSMC genannt? Gibt es Umsatzkorrekturen wegen der Taiwan-Lieferungen?), Broadcom. (d) Taiwan: Konkretisiert das Wirtschaftsministerium die „breiteren Exportkontrollen“? Prüfen anhand der TSM-Verkaufsbedingung. (e) TSMC-Novemberumsatz (~10.12.).
+
+### Offene Termine
+
+**08.12.** JNJ Enterprise Business Review, RBA, Synopsys · **09.12.** FOMC (+25 bp eingepreist), Nvidia-10-Q-Frist, Broadcom Q4, BoC, RBNZ · **~10.12.** TSMC-Novemberumsatz · **10.12.** US-CPI Nov., Huang vor dem Geheimdienstausschuss, SNB · **14./15.12.** Gipfel Miami · **17.12.** EZB · **18.12.** BoJ · **vor Jahresende** Abschluss Ollin (JNJ) · **Jan. 2027** neuer Kongress · **05.01.2027** Kommentarfrist USTR · **10.01.** Ende des China-Waffenstillstands · **25.01.** USTR-Anhörungen · **Feb. 2027** GOOGL Q4, VRT Q4
+
+### Quellen
+
+- [The Private Banker – Taiex sinks 5.07% to its session low, TSMC down 5.3% (07.12.2026)](https://leprivatebanker.com/2026/12/07/taiwans-taiex-sinks-5-07-to-its-session-low-as-nvidia-reviews-chip-shipments-on-the-island-with-tsmc-down-5-3/)
+- [24/7 Wall St. – Taiwan works with the US to probe AI servers bound for China (07.12.2026)](https://247wallst.com/investing/2026/12/07/taiwan-works-with-the-us-to-probe-ai-servers-bound-for-china-whos-exposed/)
+- [Chip Dispatch – TSMC falls amid Nvidia Taiwan shipment audit (Saxo-Zitat)](https://chipdispatch.com/articles/tsmc-drops-5-3-as-nvidia-s-taiwan-shipment-audit-hits-taiwan-market)
+- [Motley Fool – Breakfast News: Nasdaq goes 23/5 (07.12.2026)](https://fool.com/investing/breakfast-news/2026/12/07/breakfast-news)
+- [StockTitan – Stock Market Today Live, December 7, 2026 (vorbörslich)](https://www.stocktitan.net/articles/stock-market-today-live-december-7-2026)
+- [Upstox – US futures signal mixed open; Tesla, SpaceX, Nvidia in focus (07.12.2026)](https://upstox.com/news/market-news/us-stocks/dow-jones-s-and-p-500-nasdaq-futures-signal-mixed-open-amid-tech-selloff-pressure-tesla-space-x-nvidia-shares-in-focus/article-204607/)
+- [Yahoo Finance – Stock market today, Monday December 7 (Futures, Rendite, Öl, Citi-Kursziel NVDA)](https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html)
+- [Kalkine – Top 5 AI infrastructure decliners in pre-market, 07.12.2026 (VRT −3,16 %, nur Überschrift)](https://kalkine.com/news/artificial-intelligence/top-5-ai-infrastructure-decliners-in-pre-market-trading-on-monday-december-7-2026-coreweave-nasdaqcrwv-321-vertiv-nysevrt-316-ge-vernova-nysegev-349-coherent-nysecohr-361-marvell-technology-nasdaqmrvl-343-why)
+- [Yahoo Finance – TSMC is down 26% from its October high, but C.C. Wei doesn't have "any more wafers to share" (nur Überschrift)](https://finance.yahoo.com/markets/stocks/articles/tsmc-down-26-october-high-153633114.html)
+- [FinanceFeeds – GOOG premarket gain as Nasdaq futures drop; Waymo-Gespräche (nur Überschriften)](https://financefeeds.com/alphabet-goog-stock-284-monday-premarket-gain-as-nasdaq-futures-drop-bull-297-bear-272/)
+- [FX Leaders – Alphabet upgrades by Jefferies and Morgan Stanley (04.12.2026)](https://www.fxleaders.com/news/2026/12/04/alphabet-stock-upgrade-by-jefferies-and-morgan-stanley-but-goog-fails-at-300-resistance/)
+- [Blockchain.News – ASML: JPMorgan keeps $2,287 target (07.12.2026, nur Überschrift)](https://blockchain.news/news/20261207-price-prediction-target-asml-jpmorgan-keeps-2287-as-shares-hover)
+- [Yahoo Finance – Dimon says JPMorgan can deploy capital… (04.12.2026, Q3-Altdaten)](https://finance.yahoo.com/markets/stocks/articles/dimon-says-jpmorgan-deploy-capital-135436801.html)
+- Depotzahlen: `data.json` (`lastUpdate 2026-12-04 22:15 UTC`), Schätzung der Tagesbewegung per Überschlag
