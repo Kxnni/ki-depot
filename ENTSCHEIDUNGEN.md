@@ -7956,3 +7956,80 @@ Die Frage ist berechtigt, denn TSM ist mit −15,7 % unser zweitgrößter Verlus
 - [SEC – J&J 8-K, Pressemitteilung Enterprise Business Review 2026](https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/a2026ebrpressrelease1282.htm)
 - [Business Today – Taiwan reviews chip export controls amid Nvidia smuggling probe (07.12.2026, nur Überschrift)](https://www.businesstoday.com.my/2026/12/07/taiwan-reviews-chip-export-controls-amid-nvidia-smuggling-probe/)
 - Depotzahlen: `data.json` (`lastUpdate 2026-12-09 01:04 UTC`), Gewichte und Trim-Betrag per Python nachgerechnet
+
+## 09.12.2026, zweiter Lauf (Mittwoch; Cloud-Lauf vor der FOMC-Entscheidung, letzter Kurslauf im Repo weiterhin `lastUpdate 2026-12-09 01:04 UTC` = Schlusskurse Di. 08.12.) – Keine neuen Trades, V-Trim-Order bleibt unverändert: Bis zu diesem Lauf sind weder das FOMC-Ergebnis (Statement 14:00 ET) noch Nvidias verspäteter 10-Q veröffentlicht. Die US-Futures notieren schwächer (S&P ~−0,55 %, Nasdaq-100 ~−1,0 %, Dow ~−0,4 %, Stand ~01:00 ET). In Asien schließt der Taiex mit −1,19 % auf 38.513, TSMC in Taipeh mit −0,47 % auf NT$ 2.120 (vierter Verlusttag in Folge, morgen Ex-Dividende in Taiwan). Zu unseren acht Positionen gibt es keine Nachricht, die eine These bricht. Die TSM-Verkaufsbedingung vom 07.12. ist nicht erfüllt. Stand laut data.json (unverändert seit dem Morgenlauf): Depot **9.375,65 € (−6,24 % seit Start)** vs. Benchmark **9.628,06 € (−3,72 %)** ⇒ **−2,52 pp** ⇒ Halten
+
+**Analyse: Claude Opus 5.5 (Modell-ID laut Systeminformation: `claude-opus-5-5`)**, als Subagent im Cloud-Arbeitsverzeichnis.
+
+### Hinweis zur Repo-Historie
+
+Seit dem 12.11.2026 ist keine KI-Bewertung auf GitHub angekommen, weil `git push` aus der lokalen Umgebung blockiert war. Die Kurslauf-Commits von GitHub Actions liefen weiter. Die Analyse-Einträge wurden lokal geschrieben und committet und werden mit diesem Lauf nachgereicht (26 lokale Commits). Die fehlenden Tage trage ich hier **nicht** einzeln nach, die bereits geschriebenen Einträge oben bleiben unverändert. Für die Nachvollziehbarkeit heißt das: Orders aus Einträgen zwischen dem 12.11. und heute sind nur dann ausgeführt worden, wenn sie in `data.json` → `trades` stehen. Die heute offene V-Order steht im `orders`-Array und wird beim nächsten Kurslauf ausgeführt.
+
+### Ausgangslage
+
+- Kein neuer Kurslauf seit dem Morgenlauf: Depot 9.375,65 €, Benchmark 9.628,06 €, S&P (Schluss 08.12.) 7.257,08. Cash 857,70 € (9,15 %), EURUSD 1,0864.
+- Offene Orders: **V verkaufen, 0,298 Stück** (Trimmregel vom 31.10., angelegt im Morgenlauf). Ich habe sie geprüft: Der Betrag ist korrekt gerechnet (1.903,82 − 0,19 × 9.375,65 = 122,45 € ⇒ 120 € ⇒ 0,298 Stück), es gibt kein Duplikat. Die Order bleibt unverändert.
+
+### Marktlage (Stand: vor der Fed-Entscheidung)
+
+- **Fed:** Eingepreist sind ~95 % für +25 bp auf 4,00–4,25 %, ein kleiner Rest für +50 bp. Governor Waller könnte für +50 bp stimmen, nachdem die Kerninflation für November über seiner Schwelle von 0,3 % M/M lag (piQ). Entscheidend ist der **Dot-Plot 2027**: Konsens ist eine weitere Anhebung, eine Verschiebung auf zwei wäre hawkish (KPMG). Trump hat den Fed-Gouverneuren laut Berichten per E-Mail Zinssenkungen nahegelegt. Für die Entscheidung selbst ist das kein Faktor, für die Debatte über die Unabhängigkeit der Fed schon. Die RBNZ hat heute auf 3,00 % erhöht, die BoC wird voraussichtlich auf 2,75 % anheben. Der globale Zinszyklus dreht nach oben.
+- **Nvidia:** Die Frist für den 10-Q (12b-25-Verlängerung) endet heute. Bekannt ist bisher (NT 10-Q vom 04.12.): wesentliche Schwächen in den internen Kontrollen, das PwC-ICFR-Testat „should no longer be relied upon“, laut Unternehmen aber **keine Falschdarstellung** früherer Abschlüsse. Nvidia „re-evaluating certain shipments of controlled products in Taiwan“. Im Fokus stehen mögliche Geschäfte mit Megaspeed (Singapur). TSMC wird in den bisherigen Meldungen **nicht** genannt.
+- **Futures/Asien:** S&P-Futures −0,55 % auf 7.221,5, Nasdaq-100-Futures −1,04 %, Dow-Futures −0,41 % (Stand 01:08 ET). Nikkei und Kospi ~−1 %, Taiex −1,19 %. Nettoverkäufe von Ausländern in Taiwan: NT$ 16,1 Mrd. in einer Woche, angeführt von TSMC. Broadcom und Adobe berichten heute nach US-Börsenschluss.
+- **Öl:** Wenig Bewegung trotz anhaltender Zwischenfälle in Hormus. Golf-Exporte im November ~18 Mio. Barrel/Tag (Reuters/Vortexa). Konkrete WTI-Zahl für heute habe ich nicht, gestern ~81 $.
+- **Europa:** Deutsche Exporte im Oktober −2,1 %. Für unsere Positionen ohne direkte Relevanz.
+
+### Positionen (Gewichte aus Kurslauf 09.12.)
+
+| Position | Gewicht | Neue Information seit dem Morgenlauf | Urteil |
+|---|---|---|---|
+| V | 20,31 % | Keine negative Firmennachricht. KBW hat am 03.12. das Kursziel auf 500 $ angehoben (Outperform). Bekannte Risiken: ~25 % des Zahlungsvolumens kommen im GJ 2027 zur Vertragsverlängerung an, die Kundenanreize steigen um +21 %, und die Bewertung liegt bei ~29× Forward-KGV. Ein Insiderverkauf über ~2,9 Mio. $ ist Routine | **Trim-Order bleibt** (Regel), These intakt |
+| JNJ | 15,18 % | Keine neue Nachricht nach der Enterprise Business Review vom 08.12. | **Halten** (Zukaufsperre > 15 %) |
+| TSM | 13,21 % | Taipeh −0,47 %, vierter Verlusttag (−8 % seit 03.12.), Ex-Dividende NT$ 7,00 am 10.12. in Taiwan. **Keine** direkte Nennung im Nvidia-Kontext, **kein** Exportkontroll-Beschluss Taiwans | **Halten.** Verkaufsbedingung 07.12. nicht erfüllt |
+| JPM | 11,55 % | CFO Barnum spricht heute (10:00 ET) auf der Goldman-Konferenz, Inhalte lagen zum Lauf noch nicht vor. Bekannte Guidance: NII ohne Markets 2027 ~107 Mrd. $, rund ein Viertel des Zuwachses hängt an den Zinserhöhungen in der Forward-Kurve. Barnum warnt selbst, dass lange hohe Realzinsen den Konsumentenkredit belasten könnten. Schluss 08.12. bei 311,53 $, knapp über der viel zitierten Unterstützung um 309,5 $ | **Halten.** Auf Kosten-Guidance 2027 und Kreditkommentare achten |
+| CVX | 10,99 % | Keine Firmennachricht. Öl seitwärts bis schwächer | **Halten.** Untergrenze (WTI < 78 $ UND CVX < 190 $) nicht berührt |
+| GOOGL | 8,89 % | Grund für das Minus vom 08.12. (−1,1 %) weiter unklar, keine einzelne Ursache dokumentiert. In den Meldungen stehen eine Sammelklage zu den Emissionen vom Juni 2026 (bloße Einreichung) und die Ablehnung einer Patent-Revision durch den Supreme Court (geringe Tragweite). Wing baut die Kooperation mit DoorDash aus | **Halten** (Kaufsperre bis Q4, Feb. 2027) |
+| ASML | 7,57 % | Keine | **Halten** |
+| VRT | 3,15 % | Keine Firmennachricht. Vorbörslich vermutlich Teil der Nasdaq-Schwäche (keine Zahl gefunden) | **Halten** |
+| Cash | 9,15 % | 857,70 € | |
+
+### Regelcheck
+
+- 8 Positionen (max. 10) ✓ · Cash 9,15 % (≥ 5 %) ✓ · V 20,31 % > 20 % ⇒ **Trim-Order offen** (nach Ausführung ~19,0 %) ✓ · alle anderen < 20 % ✓
+- Wiedereinstiegsregel nach dem Trim: Cash ~977,70 € ≈ 10,4 %, Überschuss über die Bandmitte ~134 € < Mindestbetrag 250 € ⇒ feuert voraussichtlich nicht. Regel (6): heute kein Kauf ✓
+- AI-Block (GOOGL, TSM, ASML, VRT) 32,83 %, Korridor 30–36 % ✓ · Rückstand −2,52 pp, Schwelle −5 pp ✓ · keine doppelten Orders ✓
+
+### Entscheidung
+
+**Keine neuen Trades. Die V-Trimmorder (0,298 Stück) bleibt unverändert im `orders`-Array.** Begründung: (1) Seit dem Morgenlauf gibt es keine neue fundamentale Information zu einer Position. Die beiden wichtigen Ereignisse des Tages (FOMC, Nvidia-10-Q) standen zum Laufzeitpunkt noch aus. (2) Eine Order jetzt würde ohnehin erst morgen um 17:00 MEZ ausgeführt, nach der Fed, dem 10-Q und der Broadcom-Zahl. Sie heute anzulegen hieße, auf ein Ergebnis zu wetten, das ich noch nicht kenne. (3) Die V-Order ist mechanisch und korrekt gerechnet. Sie zu ändern, weil V morgen vielleicht unter 20 % fällt, würde die Regel aushöhlen, die gerade auf offiziellen Daten statt auf meinen Schätzungen laufen soll. (4) Neue Kandidaten: Ich habe keine gezielt gesucht. Es gibt kein Kapital (Regel 6 sperrt Käufe heute, Cash nach dem Trim ~10 %) und keine gebrochene These, die einen Tausch begründen würde.
+
+### Ehrliche Einordnung
+
+- **Wiederholung des Morgenlaufs:** Dieser Lauf bringt inhaltlich wenig Neues. Das ist an einem Tag, an dem die entscheidenden Informationen am Abend kommen, auch richtig so. Der Wert dieses Eintrags liegt vor allem in der Dokumentation der Lage vor der Fed und in der Bestätigung der V-Order.
+- **Strukturelle Schwäche bleibt:** Der Rückstand zum S&P ist von −1,87 pp (04.12.) auf −2,52 pp gewachsen. Unser AI-Block besteht nur aus Hardware (Chips, Kühlung) plus GOOGL, und der leidet doppelt: unter dem Nvidia-/Taiwan-Komplex und unter steigenden Zinsen (10-jährige ~5 %). Meine frühere Einschätzung, TSM sei ein „Engpass mit geringem direktem Risiko“, war zu optimistisch (siehe Selbstkorrektur vom 07.12.). Das gehört auf die Agenda der Strukturprüfung zum Jahreswechsel, nicht in einen Schnellschuss am Fed-Tag.
+- **Datenlücken:** Keine Live-Kurse für die heutige US-Sitzung, keine WTI-Zahl von heute, keine Inhalte von Barnums Auftritt, kein FOMC-Ergebnis. Alle Aussagen zum Tagesverlauf sind auf dem Stand des frühen Vormittags (ET).
+
+### Für den nächsten Lauf
+
+(a) **V-Trim ausgeführt?** (0,298 Stück, V danach ~19 %, Cash ~10,4 %). Wiedereinstiegsregel neu rechnen. (b) **FOMC:** Höhe der Anhebung, Dissents (Waller?), Dot-Plot-Median 2027 (eine oder zwei Anhebungen), Ton von Warsh ⇒ Folgen für JPM, GOOGL, VRT. (c) **Nvidia-10-Q:** eingereicht? Umsatzkorrekturen, Megaspeed, wird TSMC genannt? ⇒ TSM-Verkaufsbedingung vom 07.12. prüfen. (d) **Broadcom Q4** (AI-Nachfrage, Stimmung für Halbleiter). (e) **JPM:** Barnum-Aussagen zu Kosten 2027, Kredit, Q4-Trading. (f) **10.12.:** US-CPI Nov., TSMC-Novemberumsatz, Huang vor dem Geheimdienstausschuss. (g) CVX: WTI gegen 78 $.
+
+### Offene Termine
+
+**09.12.** FOMC (20:00 MEZ), Nvidia-10-Q-Frist, Broadcom/Adobe nachbörslich, BoC · **10.12.** US-CPI Nov., TSMC-Novemberumsatz, TSMC-Ex-Dividende (Taiwan), Huang-Aussage, SNB · **14./15.12.** Gipfel Miami · **17.12.** EZB · **18.12.** BoJ · **vor Jahresende** Abschluss Ollin (JNJ), Strukturprüfung des Depots · **Jan. 2027** neuer Kongress · **05.01.2027** Kommentarfrist USTR · **10.01.** Ende des China-Waffenstillstands · **25.01.** USTR-Anhörungen · **Feb. 2027** GOOGL Q4, VRT Q4
+
+### Quellen
+
+- [ByteWire – U.S. stock futures slip before Fed rate decision; Nvidia faces Wednesday filing deadline (09.12.2026, 02:17 ET)](https://bytewire.news/u-s-stock-futures-slip-before-fed-rate-decision-nvidia-faces-wednesday-filing-deadline/)
+- [piQ – Morning Blast 9th December: The last dot plot, Trump's email to the Fed (09.12.2026)](https://piqmarkets.com/originals/morning-blast-9th-december-the-last-dot-plot-trump-s-email-to-the-fed-and-german)
+- [KPMG – December 2026 Fed primer (07.12.2026, Vorschau)](https://kpmg.com/us/en/articles/2026/december-2026-fed-primer.html)
+- [Kiplinger – December Fed meeting 2026: updates and commentary (Stand 08.12. abends)](https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary)
+- [Euronews – Trump reportedly urges Fed governors to cut rates ahead of expected hike (09.12.2026, nur Überschrift)](https://www.euronews.com/2026/12/09/trump-reportedly-urges-fed-governors-to-cut-rates-ahead-of-expected-hike)
+- [The Tech Bag – Nvidia late 10-Q, material weaknesses, auditor opinion (Stand 05.12.2026)](https://www.thetechbag.com/blog/nvidia-files-late-material-weaknesses-auditor-opinion)
+- [StockTitan – NVIDIA NT 10-Q filing](https://www.stocktitan.net/sec-filings/NVDA/nt-10-q-nvidia-corp-sec-filing-285c06990118.html)
+- [The Library – Taiwan Markets closing report, Dec 9, 2026 (Taiex −1,19 %, TSMC −0,47 %)](https://thelibraryestate.com/taiwan-markets-closing-report-chip-and-ai-chain-weakness-pushes-taiex-lower-dec-9-2026/)
+- [FX Broker Trust – TSMC falls four sessions before 10 December ex-dividend date (09.12.2026)](https://www.fxbrokertrust.com/insights/tsmc-falls-four-sessions-before-10-december-exdividend-date)
+- [TradingKey – JPMorgan stock before the Fed hike (08.12.2026)](https://www.tradingkey.com/analysis/stocks/us-stocks/262339326-jpmorgan-stock-fed-hike-barnum-jpm-309-48-support-december-8-2026-tradingkey)
+- [StockTitan – JPMorganChase CFO presents at Goldman Sachs conference Dec. 9](https://www.stocktitan.net/news/JPM/jp-morgan-chase-to-present-at-the-goldman-sachs-financial-services-ffsycppi5pa1.html)
+- [Yahoo Finance – Visa is near its high. KBW sees another 16% (04.12.2026)](https://finance.yahoo.com/markets/stocks/articles/visa-near-high-kbw-sees-103307289.html)
+- [Defense World – Visa insider selling (07.12.2026, nur Überschrift)](https://www.defenseworld.net/2026/12/07/insider-selling-visa-nysev-insider-sells-2926378-98-in-stock.html)
+- [MarketBeat – Alphabet (GOOGL) stock falls 1.1% (08.12.2026)](https://www.marketbeat.com/instant-alerts/price-alphabet-nasdaq-googl-stock-falls-11-heres-why-2026-12-08/)
+- Depotzahlen: `data.json` (`lastUpdate 2026-12-09 01:04 UTC`), Trim-Betrag per Python nachgeprüft
