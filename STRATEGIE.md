@@ -5,7 +5,7 @@
 ## Regeln
 
 1. **Universum:** Liquide Aktien aus USA und Europa (US-Listings/ADRs, alle Kurse in USD, Depotführung in EUR).
-2. **Positionsgrößen:** Maximal 10 Positionen, maximal 20 % des Depotwerts je Position, mindestens 5 % Cash-Reserve.
+2. **Positionsgrößen:** Maximal 10 Positionen, maximal 20 % des Depotwerts je Position. Eine Cash-Reserve ist nicht nötig (seit 09.12.2026): Das Depot darf voll investiert sein, Cash wird nicht aus Prinzip gehalten. Selbst gesetzte Cash-Bänder oder Wiedereinstiegsregeln aus `ENTSCHEIDUNGEN.md`, die auf einer Mindest-Cash-Quote beruhen, gelten nicht mehr.
 3. **Bruchstücke:** Erlaubt (Paper Trading), keine Transaktionskosten (Vereinfachung – bei täglichem Handel real relevant, daher: wenige, begründete Trades).
 4. **Orderausführung:** Die KI legt Orders an; ausgeführt werden sie beim nächsten automatischen Kurslauf (börsentäglich 17:00 MESZ) zum dann aktuellen Kurs – Orders vom Vorabend also am Folgetag.
 5. **Dokumentationspflicht:** Jede Kauf-/Verkaufsentscheidung wird mit Begründung in `data.json` (Trades) und `ENTSCHEIDUNGEN.md` festgehalten.
