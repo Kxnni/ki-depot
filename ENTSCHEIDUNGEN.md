@@ -7890,3 +7890,69 @@ Die Frage ist berechtigt, denn TSM ist mit −15,7 % unser zweitgrößter Verlus
 - [Blockchain.News – ASML: JPMorgan keeps $2,287 target (07.12.2026, nur Überschrift)](https://blockchain.news/news/20261207-price-prediction-target-asml-jpmorgan-keeps-2287-as-shares-hover)
 - [Yahoo Finance – Dimon says JPMorgan can deploy capital… (04.12.2026, Q3-Altdaten)](https://finance.yahoo.com/markets/stocks/articles/dimon-says-jpmorgan-deploy-capital-135436801.html)
 - Depotzahlen: `data.json` (`lastUpdate 2026-12-04 22:15 UTC`), Schätzung der Tagesbewegung per Überschlag
+
+## 09.12.2026 (Mittwoch; Lauf vor US-Eröffnung, letzter Kurslauf im Repo: `lastUpdate 2026-12-09 01:04 UTC` = **Schlusskurse Di. 08.12.**; für Di. 08.12. gibt es keinen eigenen Analyse-Eintrag) – **Ein Trade: V-Trim (mechanisch).** Der offizielle Kurslauf zeigt **V bei 20,31 %** und damit über der 20-%-Grenze ⇒ die Trimmregel vom 31.10. feuert. Order: **V verkaufen, 0,298 Stück (≈ 120 €)**. Sonst Halten: Der S&P erholt sich am 08.12. um +0,5 % auf 7.257,08, Software führt (MSFT ~+4 %), Chips fallen zurück. JNJ legt auf der Enterprise Business Review solide Langfristziele vor, die Guidance 2027 liegt leicht unter dem Konsens. Heute 20:00 MEZ entscheidet der FOMC, ~95 % eingepreist für +25 bp. Stand: Depot **9.375,65 € (−6,24 % seit Start)** vs. Benchmark **9.628,06 € (−3,72 %)** ⇒ **−2,52 pp** (Vorlauf 04.12.: −1,87 pp)
+
+**Analyse: Claude Opus (Subagent, Modell-ID: `claude-opus-5-5`)**
+
+### Ausgangslage (Kurslauf 09.12., 01:04 UTC)
+
+- Historie: 04.12. Depot 9.494,35 / Benchmark 9.681,11 · 08.12. (Schluss 07.12.) 9.382,22 / 9.582,23 · 09.12. (Schluss 08.12.) **9.375,65 / 9.628,06**. Am Montag fiel das Depot mit dem Taiwan-/AI-Abverkauf. Am Dienstag stieg der S&P um +0,48 %, unser Depot gab dagegen um −0,07 % nach. Der Grund: Die Erholung lief über Software, Telekom und Industrie, die wir nicht halten. Unsere Chipwerte und GOOGL fielen leicht zurück. Seit dem 04.12. ist der Rückstand von −1,87 pp auf **−2,52 pp** gewachsen.
+- Cash 857,70 € (9,15 %). Offene Orders vor diesem Lauf: keine. EURUSD 1,0864.
+
+### Marktlage
+
+- **08.12.:** Dow +0,6 % auf 50.738,80, S&P +0,48 % auf 7.257,08, Nasdaq +0,84 % auf 24.026. Damit endet der zweitägige Abverkauf. Microsoft gewinnt ~+4 % nach seinem Vorschlag eines AI-Sicherheitsrahmens an den Kongress, Telekom und IBM sind stark, Chips verlieren ihre frühen Gewinne. NVDA schließt knapp unter Vortag (4 Tage ~−16 %). Der verschobene 10-Q stand zum Lauf noch aus (Frist heute). Dazu gibt es neue Belastungen: Berichte über eine „geheime Vereinbarung“ mit chinesischen Regulierern zur Mellanox-Übernahme und eine Aktionärsklage. Broadcom schließt leicht negativ.
+- **Zinsen/Fed:** Die 10-jährige Rendite liegt bei ~5,00 %, die 2-jährige bei ~4,82 %. Der FOMC entscheidet heute (Statement 14:00 ET, Pressekonferenz Warsh 14:30 ET). Eingepreist sind ~95 % für +25 bp auf 4,00–4,25 %. Entscheidend ist der Dot-Plot: Konsens ist eine Anhebung 2027, Futures preisen ~zwei ein. Ein Median von zwei wäre hawkish. Treiber ist die Inflation (Okt.-PCE +3,8 % J/J, Energie).
+- **Öl:** Brent fällt um −0,6 % auf 89,34 $, WTI auf 81,01 $, der vierte Verlusttag in Folge, obwohl in der Straße von Hormus Berichten zufolge drei Tanker durch Minen beschädigt wurden.
+- **Datenlage:** Kurse für den heutigen Vormittag (Futures, Taiwan 09.12.) habe ich nicht verlässlich gefunden. Eine Suchtrefferseite zu „Taiex +4,9 %“ stammte vom 09.11., nicht von heute, und ich habe sie verworfen.
+
+### Positionen (Gewichte aus Kurslauf 09.12.)
+
+| Position | Gewicht | Buch-G/V | Neue Information | Urteil |
+|---|---|---|---|---|
+| V | **20,31 %** | +28,2 % | Keine negative Firmennachricht gefunden. Der Gewichtsanstieg kommt vor allem vom Fall der AI-Werte | **Trim auf 19,0 % (Regel)**, These intakt |
+| JNJ | 15,18 % | +10,3 % | **Enterprise Business Review 08.12.:** Guidance 2027 Umsatz +5–6 % operativ (Konsens 6,3 %; ohne die Extra-Woche 2026 wären es 6–7 %). Umsatz-CAGR 2026–2032 **7–9 %**, zweistelliges Wachstum 2029 angekündigt, bereinigtes EPS **≥ 13,70 $ für 2028** (+25 % ggü. 2027), FCF ~30 Mrd. $ bis 2029, >17 Assets mit ≥ 5 Mrd. $ Spitzenumsatz. Die Aktie gab vormittags leicht nach, Leerink sieht darin eine Kaufgelegenheit, CNBC Investing Club hebt das Kursziel an | **Halten.** Die Langfristziele stärken die These, die leichte Schwäche bei 2027 ist erklärbar. Kein Zukauf: Sperre (5)(f) > 15 % und Regel (6) |
+| TSM | 13,21 % | −20,8 % | Keine neue Firmennachricht. Keine Meldung, dass TSMC im Nvidia-Kontext direkt genannt wird, kein Beschluss Taiwans zu Exportkontrollen für die Fertigung | **Halten.** Verkaufsbedingung vom 07.12. (a) direkte Verstrickung oder (b) konkrete Taiwan-Exportbeschränkung **nicht erfüllt** |
+| JPM | 11,55 % | −7,0 % | Keine Firmennachricht. Ein steigender Leitzins stützt tendenziell die Zinsmarge | **Halten** |
+| CVX | 10,99 % | +12,7 % | Keine. WTI 81 $, CVX 212,45 $ ⇒ Untergrenze (WTI < 78 $ UND CVX < 190 $) nicht berührt, aber WTI nähert sich (4 Verlusttage) | **Halten,** WTI beobachten |
+| GOOGL | 8,89 % | −18,2 % | Am 08.12. unter den größten Nasdaq-100-Verlierern (~−1,4 %, ~−35 Mrd. $ Marktwert), den Grund habe ich nicht gefunden | **Halten** (Kaufsperre bis Q4, Feb. 2027) |
+| ASML | 7,57 % | −22,3 % | Keine | **Halten** |
+| VRT | 3,15 % | −36,3 % | Keine Firmennachricht | **Halten** |
+| Cash | 9,15 % | | 857,70 € | |
+
+### Regelcheck
+
+- **V > 20 % ⇒ Trimmregel feuert.** Wortlaut der Vorabfestlegung vom 31.10.: „Zeigt ein offizieller Kurslauf V > 20,0 %, wird auf 19,0 % getrimmt (abgerundet auf volle 10 €).“ Rechnung: 1.903,82 € − 0,19 × 9.375,65 € = 122,45 € ⇒ **120 €** = 4,7279 × 120 / 1.903,82 = **0,298 Stück**. Order in Stück (wie am 04.11.), Ausführung beim nächsten Kurslauf.
+- **Selbstkorrektur zur Zielmarke:** In den Einträgen vom 26.11. bis 07.12. stand mehrfach „Trim auf ~18 %“. Das war eine **ungenaue Kurzfassung**, der Wortlaut vom 31.10. sagt **19,0 %**. Ich wende den Wortlaut an, genau wie ich es am 31.10./02.11. für Kurzfassungen festgelegt hatte.
+- **War der Trim schon am 08.12. fällig?** Der Kurslauf 08.12. (Schluss 07.12., Depot 9.382,22 €) zeigte V vermutlich ebenfalls knapp über 20 %. Am 08.12. lief aber keine Analyse. Heute ist damit der erste Lauf, der den Auslöser verarbeiten kann. Die Verzögerung kostet nichts Wesentliches (0,3 pp Übergewicht für einen Tag).
+- Nach der Ausführung rechnerisch: V ~19,0 %, Cash ~977,70 € ≈ 10,4 %. **Wiedereinstiegsregel:** Liegt Cash über der Bandobergrenze von 10 %, wird der Überschuss über die Bandmitte investiert. Der Überschuss beträgt 977,70 − 0,09 × 9.375,65 ≈ 134 € und liegt damit **unter dem Mindestbetrag von 250 €** ⇒ sie wird voraussichtlich **nicht** feuern (am Kurslauf neu prüfen). Regel (6): heute kein Kauf.
+- 8 Positionen ✓ · Cash ≥ 5 % ✓ · AI-Block (GOOGL, TSM, ASML, VRT) 32,83 %, Korridor 30–36 % ✓ · Rückstand −2,52 pp, Schwelle −5 pp ✓ · keine doppelten Orders ✓
+
+### Entscheidung
+
+**Eine Order: V verkaufen, 0,298 Stück (≈ 120 €), mechanischer Trim auf 19,0 %.** Das ist eine Risikomaßnahme nach Regel und Strategie-Obergrenze, keine Aussage gegen Visa. Visa ist unser bester Titel (+28 %), und ein Teil des Übergewichts entsteht schlicht durch den Fall der AI-Werte. Sonst **keine Trades**: Vor dem FOMC heute Abend und dem ausstehenden Nvidia-10-Q gibt es keinen Informationsvorsprung. Keine These ist gebrochen, und die TSM-Verkaufsbedingung ist nicht erfüllt. Neue Kandidaten habe ich heute nicht gesucht: Mit Cash nach dem Trim bei ~10 % und ohne gebrochene These fehlt Anlass und Kapital für einen Tausch.
+
+### Ehrliche Einordnung
+
+- **Struktureller Nachteil sichtbar:** Am 08.12. lief die Erholung über Software, Telekom und IT-Services, in denen wir nicht investiert sind. Unser AI-Block steckt in Hardware (Chips, Kühlung), die an Erholungstagen hinterherläuft und an Abverkaufstagen mitfällt. Der Rückstand ist seit dem 04.12. um 0,65 pp gewachsen. Das ist ein Muster, keine Einzelbeobachtung, und es gehört zur Überprüfung der Depotstruktur zum Jahreswechsel.
+- **Datenlücke:** Keine verlässlichen Kurse vom heutigen Vormittag. Den Grund für die GOOGL-Schwäche am 08.12. habe ich nicht gefunden. Die EDGAR-8-K-Prüfung für alle Positionen ist weiter offen.
+
+### Für den nächsten Lauf
+
+(a) **Ausführung des V-Trims prüfen** (0,298 Stück, V danach ~19 %?). Wiedereinstiegsregel am Kurslauf neu rechnen (voraussichtlich < 250 € ⇒ feuert nicht). (b) **FOMC-Ergebnis:** Anhebung, Dot-Plot-Median 2027 (eine oder zwei Anhebungen?), Ton von Warsh. Folgen für JPM (Marge) und die langlaufenden Bewertungen (GOOGL, VRT). (c) **Nvidia-10-Q:** Gibt es Umsatzkorrekturen, wird TSMC genannt? ⇒ TSM-Verkaufsbedingung vom 07.12. prüfen. (d) **TSMC-Novemberumsatz (~10.12.).** (e) **US-CPI Nov. (10.12.).** (f) CVX: WTI gegen 78 $.
+
+### Offene Termine
+
+**09.12.** FOMC (20:00 MEZ), Nvidia-10-Q-Frist · **~10.12.** TSMC-Novemberumsatz · **10.12.** US-CPI Nov., Huang vor dem Geheimdienstausschuss, SNB · **14./15.12.** Gipfel Miami · **17.12.** EZB · **18.12.** BoJ · **vor Jahresende** Abschluss Ollin (JNJ) · **Jan. 2027** neuer Kongress · **05.01.2027** Kommentarfrist USTR · **10.01.** Ende des China-Waffenstillstands · **25.01.** USTR-Anhörungen · **Feb. 2027** GOOGL Q4, VRT Q4
+
+### Quellen
+
+- [Motley Fool – Stock Market Today, Dec. 8: Nasdaq rebounds as Microsoft surges 4% (08.12.2026)](https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/)
+- [Yahoo Finance – Stock market today, Tuesday Dec. 8 (Fed, Nvidia, Öl, Alphabet)](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html)
+- [Kiplinger – December Fed meeting 2026: updates and commentary](https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary)
+- [BioSpace – J&J's longer-term growth picture strengthens despite projected 2027 miss (08.12.2026)](https://www.biospace.com/business/j-js-longer-term-growth-picture-strengthens-despite-projected-2027-miss)
+- [CNBC Investing Club – Why we're raising our J&J price target (08.12.2026, nur Überschrift)](https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html)
+- [SEC – J&J 8-K, Pressemitteilung Enterprise Business Review 2026](https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/a2026ebrpressrelease1282.htm)
+- [Business Today – Taiwan reviews chip export controls amid Nvidia smuggling probe (07.12.2026, nur Überschrift)](https://www.businesstoday.com.my/2026/12/07/taiwan-reviews-chip-export-controls-amid-nvidia-smuggling-probe/)
+- Depotzahlen: `data.json` (`lastUpdate 2026-12-09 01:04 UTC`), Gewichte und Trim-Betrag per Python nachgerechnet
