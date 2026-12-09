@@ -90,7 +90,16 @@
       "valueEur": 1030.41
     }
   ],
-  "orders": [],
+  "orders": [
+    {
+      "type": "sell",
+      "symbol": "V",
+      "name": "Visa",
+      "shares": 0.298,
+      "created": "2026-12-09",
+      "reason": "Mechanische Trimmregel (Vorabfestlegung 31.10.2026, Wortlaut: offizieller Kurslauf V > 20,0 % => Trim auf 19,0 %, abgerundet auf volle 10 EUR). Kurslauf 09.12.2026 01:04 UTC (Schlusskurse 08.12.) zeigt V bei 20.31 % (1.903,82 EUR von 9375.65 EUR) - zugleich Verletzung der Strategie-Obergrenze 20 %. Rechnung: 1.903,82 - 0,19 x 9375.65 = 122.45 EUR, abgerundet 120 EUR = 0.298 Stueck (4,7279 x 120/1.903,82). Risikomassnahme, keine Thesenaussage: Visa-These intakt, keine negative Firmennachricht. Nach Regel (6) heute kein Kauf."
+    }
+  ],
   "trades": [
     {
       "date": "2026-07-06",
