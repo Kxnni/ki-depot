@@ -7,7 +7,7 @@
     "started": "2026-07-06",
     "benchmarkStart": 7537.43
   },
-  "cash": 857.7,
+  "cash": 978.08,
   "positions": [
     {
       "symbol": "GOOGL",
@@ -16,8 +16,8 @@
       "investedEur": 1019.63,
       "entryDate": "2026-07-06",
       "reason": "AI-Führungsposition (Gemini, eigene TPU-Chips, Cloud-Wachstum) bei Bewertung mit deutlichem Abschlag zum Tech-Sektor – laut Analysten ~22 % unter fairem Wert.",
-      "lastPriceUsd": 284.55,
-      "valueEur": 833.93
+      "lastPriceUsd": 282.54,
+      "valueEur": 826.44
     },
     {
       "symbol": "TSM",
@@ -26,8 +26,8 @@
       "investedEur": 1564,
       "entryDate": "2026-07-06",
       "reason": "Quasi-Monopol in modernster Chipfertigung. Praktisch jeder AI-Chip (Nvidia, AMD, Apple, Google) wird bei TSMC gefertigt – der zentrale Engpass des AI-Booms.",
-      "lastPriceUsd": 337.64,
-      "valueEur": 1238.21
+      "lastPriceUsd": 341.43,
+      "valueEur": 1249.69
     },
     {
       "symbol": "ASML",
@@ -36,18 +36,18 @@
       "investedEur": 913.76,
       "entryDate": "2026-07-06",
       "reason": "Europäischer Monopolist für EUV-Lithographie – ohne ASML keine modernen Chips. Profitiert vom weltweiten Ausbau der Chipfabriken.",
-      "lastPriceUsd": 1329.57,
-      "valueEur": 710.19
+      "lastPriceUsd": 1309.24,
+      "valueEur": 697.98
     },
     {
       "symbol": "V",
       "name": "Visa",
-      "shares": 4.7279,
-      "investedEur": 1484.62,
+      "shares": 4.4299,
+      "investedEur": 1391.04,
       "entryDate": "2026-07-06",
       "reason": "Qualitätswert außerhalb des AI-Themas als Stabilisator gegen die überhitzte AI-Spekulation (BofA-Warnung). Strukturelles Wachstum bargeldloser Zahlungen, Analysten bullish.",
-      "lastPriceUsd": 437.47,
-      "valueEur": 1903.82
+      "lastPriceUsd": 439.72,
+      "valueEur": 1789.54
     },
     {
       "symbol": "VRT",
@@ -56,8 +56,8 @@
       "investedEur": 463.99,
       "entryDate": "2026-07-06",
       "reason": "Marktführer bei Flüssigkeitskühlung für AI-Rechenzentren (Analysten: Strong Buy). Kleinste Position wegen sehr hoher Bewertung.",
-      "lastPriceUsd": 178.85,
-      "valueEur": 295.6
+      "lastPriceUsd": 185.03,
+      "valueEur": 305.23
     },
     {
       "symbol": "JNJ",
@@ -66,8 +66,8 @@
       "investedEur": 1290,
       "entryDate": "2026-07-20",
       "reason": "Umsetzung des am 15./16.07. dokumentierten Diversifikationsplans NACH den JNJ-Zahlen: Q2-Doppel-Beat (EPS 2,90 $ vs. 2,84 $, Umsatz 25,31 Mrd. $, +6,6 % YoY) und angehobene 2026-Guidance (EPS 11,60–11,75 $). Kursdip von ~1,5–3 % wegen MedTech-Schwäche bietet besseren Einstieg. Defensive Healthcare-Beimischung senkt die Halbleiter-Lastigkeit des Depots, Rotation in Defensives läuft.",
-      "lastPriceUsd": 267.84,
-      "valueEur": 1423.15
+      "lastPriceUsd": 266.58,
+      "valueEur": 1413.72
     },
     {
       "symbol": "JPM",
@@ -76,8 +76,8 @@
       "investedEur": 1164,
       "entryDate": "2026-08-10",
       "reason": "Schliesst die strukturelle Luecke des Depots: Finanzwerte sind der Sektor, in den die Rotation laeuft, und der einzige grosse S&P-Block, in dem wir gar nicht vertreten waren. Direkter Gegenpol zum Faktorrisiko, das uns 8,3 pp gekostet hat: Ein hawkischer Fed-Pfad (29.07.: Zinsen gehalten, drei Dissents FUER eine Anhebung) entwertet langlaufende AI-Bewertungen und stuetzt zugleich die Zinsmarge der Banken. Fundament: Rekordquartal Q2 mit 21,2 Mrd. $ Gewinn (hoechster Quartalsgewinn der US-Bankengeschichte), NII-Guidance ~105,5 Mrd. $, BofA-Kursziel 420 $ (~21 % Potenzial). Startgroesse bewusst klein (~6 %), Cash bleibt bei ~6 %.",
-      "lastPriceUsd": 311.53,
-      "valueEur": 1082.64
+      "lastPriceUsd": 312.69,
+      "valueEur": 1084.58
     },
     {
       "symbol": "CVX",
@@ -86,20 +86,11 @@
       "investedEur": 914,
       "entryDate": "2026-08-12",
       "reason": "Absicherung des groessten ungedeckten Risikos im Depot statt Momentumkauf. Was uns 8 pp gekostet hat, war die Kette Oel/Inflation -> hoehere Renditen -> Multiple-Kompression bei langlaufenden AI-Bewertungen; genau in diesem Zustand verdient Energie. Energie ist mit +32,7 % YTD der staerkste S&P-Sektor und der zweite grosse Block, in dem wir null Gewicht haben. Fundament: Rekord-Q2 mit 12,1 Mrd. $ Nettogewinn (hoechster Quartalsgewinn seit sechs Jahren), bereinigtes EPS 6,06 $ vs. 5,56 $ erwartet, US-Foerderung +20 % auf 2,07 Mio. Barrel/Tag, 16x Forward-KGV und ~4 % Dividendenrendite bei 39 Jahren Dividendensteigerung - der Bewertungsanker, den ein Depot voller 20- bis 40-facher Multiples braucht. Einstieg nicht am Rohstoffhoch: Brent ~83 $ liegt weit unter dem Apriler Jahreshoch von 114,58 $. Bewusst kleine Groesse (~7 %), Rest des NEE-Erloeses bleibt Cash-Puffer vor CPI und PPI.",
-      "lastPriceUsd": 212.45,
-      "valueEur": 1030.41
+      "lastPriceUsd": 212.37,
+      "valueEur": 1028.04
     }
   ],
-  "orders": [
-    {
-      "type": "sell",
-      "symbol": "V",
-      "name": "Visa",
-      "shares": 0.298,
-      "created": "2026-12-09",
-      "reason": "Mechanische Trimmregel (Vorabfestlegung 31.10.2026, Wortlaut: offizieller Kurslauf V > 20,0 % => Trim auf 19,0 %, abgerundet auf volle 10 EUR). Kurslauf 09.12.2026 01:04 UTC (Schlusskurse 08.12.) zeigt V bei 20.31 % (1.903,82 EUR von 9375.65 EUR) - zugleich Verletzung der Strategie-Obergrenze 20 %. Rechnung: 1.903,82 - 0,19 x 9375.65 = 122.45 EUR, abgerundet 120 EUR = 0.298 Stueck (4,7279 x 120/1.903,82). Risikomassnahme, keine Thesenaussage: Visa-These intakt, keine negative Firmennachricht. Nach Regel (6) heute kein Kauf."
-    }
-  ],
+  "orders": [],
   "trades": [
     {
       "date": "2026-07-06",
@@ -387,6 +378,17 @@
       "priceUsd": 210.78,
       "amountEur": 64,
       "reason": "Wiedereinstiegsregel (Fassung 16.09.2026), mechanische Cash-Allokation, KEINE Konviktionsaussage. Kurslauf 06.11.2026: Depot 9.425,37 EUR, Cash 1.177,70 EUR = 12,50 % > Bandobergrenze 10,0 % => feuert. Betrag: 1.177,70 - 9,0 % x 9.425,37 = 329,42 EUR, abgerundet 320 EUR (>= 250 EUR Mindestbetrag, < 5 %-Kappe 471 EUR). Regel (6) sperrt nicht (keine Verkaufsregel gefeuert, V 19,05 % < 20 %). Berechtigt: TSM, ASML, VRT, JPM, CVX => je 64 EUR. Gesperrt: V (19,05 %) und JNJ (15,11 %) nach (5)(f) > 15 %; GOOGL nach (5)(a) (datierte Q4-Pruefkriterien vom 29.10., Stichtag Feb. 2027). AI-Block danach ~34,0 % < 36 %. Cash danach ~9,1 %."
+    },
+    {
+      "date": "2026-12-10",
+      "type": "sell",
+      "symbol": "V",
+      "name": "Visa",
+      "shares": 0.298,
+      "priceUsd": 439.72,
+      "amountEur": 120.38,
+      "realizedPnlEur": 26.8,
+      "reason": "Mechanische Trimmregel (Vorabfestlegung 31.10.2026, Wortlaut: offizieller Kurslauf V > 20,0 % => Trim auf 19,0 %, abgerundet auf volle 10 EUR). Kurslauf 09.12.2026 01:04 UTC (Schlusskurse 08.12.) zeigt V bei 20.31 % (1.903,82 EUR von 9375.65 EUR) - zugleich Verletzung der Strategie-Obergrenze 20 %. Rechnung: 1.903,82 - 0,19 x 9375.65 = 122.45 EUR, abgerundet 120 EUR = 0.298 Stueck (4,7279 x 120/1.903,82). Risikomassnahme, keine Thesenaussage: Visa-These intakt, keine negative Firmennachricht. Nach Regel (6) heute kein Kauf."
     }
   ],
   "history": [
@@ -1025,44 +1027,50 @@
       "depot": 9375.65,
       "benchmark": 9628.06,
       "spx": 7257.08
+    },
+    {
+      "date": "2026-12-10",
+      "depot": 9373.3,
+      "benchmark": 9629.37,
+      "spx": 7258.07
     }
   ],
   "quotes": {
     "ASML": {
-      "usd": 1329.57,
-      "eur": 1223.83
+      "usd": 1309.24,
+      "eur": 1202.79
     },
     "CVX": {
-      "usd": 212.45,
-      "eur": 195.55
+      "usd": 212.37,
+      "eur": 195.1
     },
     "GOOGL": {
-      "usd": 284.55,
-      "eur": 261.92
+      "usd": 282.54,
+      "eur": 259.57
     },
     "JNJ": {
-      "usd": 267.84,
-      "eur": 246.54
+      "usd": 266.58,
+      "eur": 244.91
     },
     "JPM": {
-      "usd": 311.53,
-      "eur": 286.75
+      "usd": 312.69,
+      "eur": 287.27
     },
     "TSM": {
-      "usd": 337.64,
-      "eur": 310.79
+      "usd": 341.43,
+      "eur": 313.67
     },
     "V": {
-      "usd": 437.47,
-      "eur": 402.68
+      "usd": 439.72,
+      "eur": 403.97
     },
     "VRT": {
-      "usd": 178.85,
-      "eur": 164.63
+      "usd": 185.03,
+      "eur": 169.99
     }
   },
   "fx": {
-    "EURUSD": 1.0864
+    "EURUSD": 1.0885
   },
-  "lastUpdate": "2026-12-09 01:04 UTC"
+  "lastUpdate": "2026-12-10 05:22 UTC"
 }
