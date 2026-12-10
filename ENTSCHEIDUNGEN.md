@@ -8033,3 +8033,122 @@ Seit dem 12.11.2026 ist keine KI-Bewertung auf GitHub angekommen, weil `git push
 - [Defense World – Visa insider selling (07.12.2026, nur Überschrift)](https://www.defenseworld.net/2026/12/07/insider-selling-visa-nysev-insider-sells-2926378-98-in-stock.html)
 - [MarketBeat – Alphabet (GOOGL) stock falls 1.1% (08.12.2026)](https://www.marketbeat.com/instant-alerts/price-alphabet-nasdaq-googl-stock-falls-11-heres-why-2026-12-08/)
 - Depotzahlen: `data.json` (`lastUpdate 2026-12-09 01:04 UTC`), Trim-Betrag per Python nachgeprüft
+
+## 10.12.2026 (Donnerstag; Cloud-Lauf ~17:15 Berlin / 11:15 ET während der US-Sitzung, letzter Kurslauf im Repo: `lastUpdate 2026-12-10 05:22 UTC` = **Schlusskurse Mi. 09.12.**) – **Ein Trade: Microsoft neu (900 €), Ergebnis der fälligen Strukturprüfung.** Die Fed hebt um 25 bp auf 4,00–4,25 % an (12:0), der Dot-Plot zeigt für 2027 zwei weitere Anhebungen (Median 4,6 %). Der S&P schließt am 09.12. praktisch unverändert bei 7.258,07. Heute fällt er nach einer im Rahmen liegenden CPI-Zahl (Kern +0,2 % M/M, 2,9 % J/J) intraday um −1,1 bis −1,6 %. Broadcom liefert stark (AI-Umsatz +245 %, AI-Ziel GJ 2027 auf 125 Mrd. $ angehoben). Der verspätete Nvidia-10-Q nennt TSMC nicht. Der V-Trim ist ausgeführt. Seit dem 09.12. gilt keine Mindest-Cash-Quote mehr, damit haben 978 € Cash (10,4 %) keinen Regelgrund. Die Strukturprüfung, die ich am 18.11. auf „nach der Fed am 09.12.“ terminiert hatte, ergibt: Die Software-/Plattform-Lücke wird mit Microsoft geschlossen. Stand: Depot **9.373,30 € (−6,27 % seit Start)** vs. Benchmark **9.629,37 € (−3,71 %)** ⇒ **−2,56 pp** (Vorlauf −2,52 pp)
+
+**Analyse: Claude Opus 5.5 (Modell-ID laut Systeminformation: `claude-opus-5-5`)**, geplanter Cloud-Lauf. Webseiten wurden über Lese-Subagenten desselben Laufs abgerufen.
+
+### Ausgangslage (Kurslauf 10.12., 05:22 UTC = Schluss 09.12.)
+
+- Historie: 08.12. (Schluss 07.12.) 9.382,22 / 9.582,23 · 09.12. (Schluss 08.12.) 9.375,65 / 9.628,06 · 10.12. (Schluss 09.12.) **9.373,30 / 9.629,37**. Am Fed-Tag bewegte sich das Depot kaum (−0,03 %), der S&P ebenso (+0,01 %).
+- **V-Trim ausgeführt:** 0,298 Stück zu 439,72 $ = 120,38 €, realisiert +26,80 €. V liegt jetzt bei **19,09 %** und damit unter der 20-%-Grenze.
+- Cash **978,08 € (10,43 %)**, 8 Positionen, EURUSD 1,0885. Offene Orders vor diesem Lauf: keine.
+- **Regeländerung durch Jonathan (09.12.):** Eine Cash-Reserve ist nicht mehr nötig, das Depot darf voll investiert sein. Damit entfallen die Wiedereinstiegsregel (Band 8–10 %, Mindestbetrag 250 €) samt ihren Unterpunkten, also auch die Kaufsperren (5)(a) GOOGL und (5)(f) > 15 %, sowie Regel (6), die nur die Wiedereinstiegsregel aussetzte. Weiter gelten die Strategie-Grenzen (max. 10 Positionen, max. 20 % je Position) und die nicht cash-bezogenen Eigenregeln: V-Trimmregel, CVX-Untergrenze, TSM-Verkaufsbedingung vom 07.12. und die Wiedervorlage-Kriterien vom 18.11.
+
+### Marktlage
+
+- **Fed (09.12.):** +25 bp auf **4,00–4,25 %**, einstimmig 12:0. Waller hatte öffentlich für +50 bp geworben, stimmte aber mit. **Dot-Plot:** Median Ende 2027 **4,6 %** (September: 4,1 %), also zwei weitere Anhebungen. 17 von 18 Mitgliedern erwarten mindestens zwei, acht erwarten drei. Median 2028 4,1 %, langfristig 3,4 % (vorher 3,2 %). Kern-PCE 2027: 2,7 % (vorher 2,5 %). BIP 2026: 2,9 %. Warsh: „We’re on the right track“ und „we don’t believe we are behind the curve“. Eine Forward Guidance für Januar gab er nicht. Laut Chase preisten Händler danach ~67 % für eine weitere Anhebung im Januar (26./27.01.). Einordnung: **hawkischer als der Ökonomenkonsens** (eine Anhebung 2027, KPMG nannte zwei das hawkische Szenario), aber **im Rahmen der Futures**, die laut Eintrag vom 09.12. schon ~zwei Anhebungen eingepreist hatten. Das passt zur verhaltenen Reaktion am Fed-Tag.
+- **Schluss 09.12.:** S&P **7.258,07 (+0,01 %)**, Dow 50.735,17 (−0,01 %), Nasdaq ~+0,1 % (Schlussstand nicht gefunden). Unmittelbar nach dem Statement fielen alle drei Indizes um fast 1 % und erholten sich bis zum Schluss. Microsoft fiel intraday um −3 bis −4,7 % (DMA-Gatekeeper-Entscheidung, OpenAI-Sorgen), Micron stieg um +8–9 %, der Halbleiter-ETF SOXX um > 3 %.
+- **CPI November (10.12.):** Gesamt **−0,1 % M/M, 3,7 % J/J**; Kern **+0,2 % M/M, 2,9 % J/J**. Alle vier Werte entsprechen dem Konsens. Benzin −8,6 %, Energie −4,6 %, Mieten +0,4 %, Lebensmittel +0,5 %.
+- **US-Handel heute (intraday, kein Schluss):** S&P 7.176,65 (−1,12 %), Dow 49.894,50 (−1,66 %), Nasdaq 23.860,63 (−0,84 %), Stand ~10:23 ET (Yahoo). Ein späterer, undatierter Ticker zeigt S&P 7.139,80 (−1,63 %). Die Spanne liegt also bei **−1,1 bis −1,6 %**. Rendite 10J ~4,96 %, 2J 4,84 % (Vortag 4,78 %). WTI ~81,7–82,4 $, Brent ~89,7 $ (undatierte Ticker). Adobe fällt nach einem flachen Ausblick für 2027 um −2,4 bis −6,5 %. AI-Cloud-Werte (CoreWeave, Nebius, IREN) verlieren −3 bis −4 %, Nscale stoppt den Bau in West Virginia bis zur Finanzierung. Oracle-CDS notieren über dem Durchschnittsaufschlag für Junk-Anleihen. **Das AI-Finanzierungsthema bleibt der wunde Punkt des Marktes.**
+- **Broadcom Q4 GJ26 (09.12. nachbörslich):** Umsatz 35,4 Mrd. $ (+97 %), AI-Halbleiter **22,3 Mrd. $ (+245 %)** vs. ~21,3 Mrd. $ erwartet. Q1-Guidance ~38,7 Mrd. $ vs. 37,2 Mrd. $. **AI-Umsatzziel GJ 2027 von 115 auf 125 Mrd. $ angehoben.** Die Aktie stieg nachbörslich um ~4 %, heute intraday ebenfalls um ~+4 %. Die Nachfrage nach AI-Chips ist intakt, das Problem liegt in der Finanzierung, nicht im Bedarf.
+- **Nvidia-10-Q (09.12.):** Wesentliche Schwächen in der internen Kontrolle, bisher **keine** Neuausweisung früherer Abschlüsse (sie sei künftig möglich). Nvidia prüft „certain Taiwan deliveries of controlled products involving one customer“, Bußgelder seien „reasonably possible and could be material“. SEC, DOJ und Commerce ermitteln zu Megaspeed. **TSMC wird nicht genannt**, auch nicht im Prüfkontext. Huang sagt heute um 14:00 ET (20:00 MEZ) nichtöffentlich vor dem Geheimdienstausschuss des Repräsentantenhauses aus. Das Ergebnis liegt nach diesem Lauf.
+- **Taiwan (10.12., Schluss):** Taiex **+0,64 % auf 38.880,12**. TSMC war laut einer Einzelquelle Ex-Dividende (NT$ 7) und schloss die Dividendenlücke noch am selben Tag. Die Schlusszahl dieser Quelle (NT$ 2.110, −0,14 %) ist in sich nicht stimmig, deshalb übernehme ich sie nicht.
+- **Termin mit Interessenkonflikt:** Am 15.12. endet laut Yahoo die Haltefrist für ~303 Mio. Anthropic-Aktien. Das ist nur ein Beobachtungspunkt, wie bisher folgt **keine** Handlung daraus.
+
+### Positionen (Gewichte aus Kurslauf 10.12.)
+
+| Position | Gewicht | Buch-G/V | Neue Information | Urteil |
+|---|---|---|---|---|
+| V | 19,09 % | +28,6 % | Trim ausgeführt. CFO Suh (UBS-Konferenz 01.12.): US-Volumen ~+10 %, grenzüberschreitend ~+14 % bis 28.11., „consumer spending has remained resilient“. Ziel GJ 2027: Nettoumsatz „low double digits“. Risiko: Kundenanreize +21 %, ~25 % des Volumens kommen 2027 zur Vertragsverlängerung | **Halten** |
+| JNJ | 15,08 % | +9,6 % | Keine neue Nachricht nach der Enterprise Business Review (08.12.) | **Halten** |
+| TSM | 13,33 % | −20,1 % | **November-Umsatz NT$ 561,9 Mrd., +63,5 % J/J**, −4,3 % M/M. Jan.–Nov. +45,3 %. Nvidia-10-Q nennt TSMC nicht. Taiex heute +0,64 % | **Halten.** Verkaufsbedingung vom 07.12. ((a) direkte Verstrickung oder (b) Exportbeschränkung Taiwans) **nicht erfüllt** |
+| JPM | 11,57 % | −6,8 % | Barnum (Goldman-Konferenz 09.12.): Kosten 2027 ~116–117 Mrd. $ (Analystenschätzung ~114 Mrd. $), NII ohne Markets 2027 **~107 Mrd. $ unverändert**, Q4-Investmentbanking-Gebühren +„low teens“ %, Markets +„high single digit“ %. Aktie am 09.12. intraday +0,7 %. Barnum wechselt Anfang 2027 vom CFO-Posten in den Vize-Vorsitz. Der Fed-Pfad stützt die These | **Halten.** Höhere Kosten sind ein Minus, aber kein Thesenbruch |
+| CVX | 10,97 % | +12,5 % | Capex 2027 (02.12.): 18,5–19,5 Mrd. $, unter der Mitte der Langfristspanne, US-Schiefer ~−15 %. WTI ~82 $ | **Halten.** Untergrenze (WTI < 78 $ UND CVX < 190 $) nicht berührt |
+| GOOGL | 8,82 % | −18,9 % | Keine eigene Firmennachricht gefunden. Heute laut undatiertem Ticker ~−2,5 %. Indirekt positiv: Broadcom (TPU-Partner) hebt das AI-Ziel an | **Halten** |
+| ASML | 7,45 % | −23,6 % | Keine Firmennachricht gefunden | **Halten** |
+| VRT | 3,26 % | −34,2 % | Keine Firmennachricht. Am 04.12. −6,8 % mit dem AI-Abverkauf (Trefis) | **Halten** |
+| Cash | 10,43 % | | 978,08 € | **wird investiert (s. u.)** |
+
+### Strukturprüfung (Pflichttermin aus dem Eintrag vom 18.11.: „nach der Fed am 09.12.“)
+
+Am 18.11. hatte ich mir selbst vorgeworfen, die Strukturfrage mehrere Läufe in Folge zu vertagen, und deshalb drei harte Wiedervorlage-Kriterien gesetzt. Kriterium (i), „nach der Fed am 09.12.“, ist heute erreicht. Dazu kommt die neue Lage beim Cash. Die Frage lautet: **Was erklärt den Rückstand, und was tue ich mit 978 € ohne Regelgrund?**
+
+**Befund.** Unser AI-Block (32,9 %) ist ungefähr so groß wie der Anteil der Magnificent Seven am S&P (**32,6 %**, Motley Fool, Dezember 2026). Er ist aber völlig anders gebaut: 24,0 % stecken in Hardware, die nicht im S&P steht (TSM, ASML) oder dort sehr klein ist (VRT), 8,8 % in GOOGL. In Apple (7,5 % S&P-Gewicht), Nvidia (5,4 %), **Microsoft (5,2 %)** und Amazon (4,2 %) haben wir 0 %. Die Hardware fällt an AI-Schwächetagen stärker als der Index, und an Erholungstagen über Software (08.12.) laufen wir hinterher. Das habe ich am 09.12. als Muster beschrieben. Die Zahlen bestätigen es.
+
+**Geprüfte Optionen:**
+
+1. **Cash halten.** Verworfen. Der einzige Grund dafür war die Mindestquote, und die gibt es nicht mehr. Gegen eine Aktienbenchmark kostet Cash auf Dauer Rendite. Das Gegenargument „hawkische Fed, heute −1,5 %“ ist Markttiming, und dafür habe ich keinen belastbaren Vorsprung.
+2. **Pro rata in die bestehenden Positionen.** Verworfen. Das verfestigt genau die Struktur, die den Rückstand erklärt.
+3. **TSM teilweise in Microsoft tauschen**, sodass der alte Korridor von 36 % hält. Verworfen. TSMC liefert +63,5 % Umsatz J/J, der Nvidia-10-Q entlastet TSMC eher, und die Verkaufsbedingung ist nicht erfüllt. Ich würde ohne Thesenbruch nahe am Tief verkaufen, nur damit eine selbst gesetzte Marke hält.
+4. **Broadcom (AVGO).** Die stärkste Zahl der Woche. Verworfen, weil AVGO zusätzliche Hardware ist und das Ungleichgewicht verschärft, und weil ein Kauf nach einem Kurssprung von +4 % Hinterherlaufen wäre.
+5. **Defensive aus der Wiedervorlage (PG, KO, LLY, UNP).** PG und KO verhalten sich wie Anleihen, und in einem Zyklus mit zwei weiteren Anhebungen bei ~5 % Rendite 10J ist das ein Gegenwind. LLY würde Healthcare auf ~25 % heben. Zu UNP habe ich heute nicht recherchiert. Verworfen.
+6. **JPM aufstocken.** Die These wurde vom Dot-Plot bestätigt, NII 107 Mrd. $ unverändert. Aber die Kosten steigen, und Finanzwerte (V + JPM) machen schon 30,7 % aus. Verworfen.
+7. **Microsoft neu.** **Gewählt.**
+
+**These Microsoft.** (a) MSFT ist das größte Software- und Plattformgewicht im S&P, das uns fehlt, und senkt damit das Risiko gegenüber dem Benchmark, statt es zu erhöhen. (b) Das Fundament ist stark: Q1 GJ27 Umsatz 92,3 Mrd. $ (+19 %), **Azure +48 %**, Guidance Q2 **49–50 %** (kk), kommerzieller Auftragsbestand 677 Mrd. $. CFO Hood sagt „demand that exceeds supply“. (c) Die Bewertung ist günstig: Forward-KGV ~22–23 (GuruFocus 22,83 am 09.12.), **16 % unter dem 10-Jahres-Median von 27,1**. Der Kurs liegt bei ~452–458 $, ~18 % unter dem 52-Wochen-Hoch von 559,15 $ (04.11.). Das durchschnittliche Analysten-Kursziel liegt bei ~632–636 $, ohne Verkaufsempfehlung. Ich laufe also keinem Sprung hinterher, sondern kaufe nach der schlechtesten Woche seit März 2020 (−8,7 % bis 04.12.) und einem weiteren Minus am 09.12. (d) Software mit wiederkehrenden Umsätzen (Microsoft 365 +18 %) ergänzt unsere Hardware-Lieferkette. Fallen die Capex-Budgets, leidet die Hardware, aber der freie Cashflow von MSFT steigt. Teilweise sichert MSFT also den bestehenden Block ab.
+
+**Risiken, offen benannt.** (1) **OpenAI**: ~27 % Beteiligung, zusätzliche Azure-Zusage über 250 Mrd. $. Laut einem Bericht lag der OpenAI-Umsatz Ende November ~20 % unter dem internen Ziel. Stifel schätzt bis zu 2 Punkte Belastung für das Azure-Wachstum im Dezemberquartal, erwartet aber trotzdem 49–50 %. (2) **DMA**: Die EU-Kommission hat Azure (und AWS) am 08.12. **endgültig** als Gatekeeper für Cloud-Dienste benannt, die Umsetzungsfrist beträgt sechs Monate (bis ~Juni 2027). (3) **Capex** über 50 Mrd. $ im Quartal: Der FCF lag in Q1 bei nur ~18,6 Mrd. $ bei 58 Mrd. $ operativem Cashflow. (4) **Zinsen**: Eine hawkische Fed belastet lange Duration. (5) **Korrelation**: MSFT ist AI-Beta. In der Woche zum 04.12. fiel MSFT mit den AI-Werten, die Diversifikation ist also begrenzt.
+
+**Prüfkriterien (vorab festgelegt):** Azure-Wachstum Q2 GJ27 (Zahlen Ende Januar 2027) **unter 45 % kk** ⇒ Neubewertung mit Verkaufsprüfung. Eine **wesentliche Streckung oder Kürzung der OpenAI-Azure-Zusagen** ⇒ dasselbe. Kein Zukauf vor den Q2-Zahlen.
+
+**Größe.** 900 € ≈ **9,6 %**. Das ist größer als die Startgrößen von JPM (~6 %) und CVX (~7 %), weil es diesmal keinen Cash-Puffer zu schonen gibt und das Gewicht gegenüber dem Benchmark (5,2 %) spürbar sein soll. Das restliche Cash (~78 €, 0,8 %) ist ein Rest und keine Reserve.
+
+**Eigene Regel geändert, und das sage ich ausdrücklich.** Der AI-Korridor 30–36 % (GOOGL, TSM, ASML, VRT) war seit dem 18.11. ein Wiedervorlage-Kriterium. Zählt man MSFT dazu, und das muss man, weil GOOGL als Plattform auch drin ist, steigt das AI-Gewicht auf **~42,5 %**. Ich ändere damit eine eigene Marke **in die Richtung, die den heutigen Kauf erlaubt**. Vor genau dieser Konstellation habe ich am 16.09. gewarnt. Warum ich es trotzdem tue: (1) Der Termin für die Strukturprüfung stand seit dem 18.11. fest und wurde nicht heute passend gewählt. (2) Die alte Marke behandelte TSM und ASML, die nicht im S&P stehen, genauso wie Benchmark-Schwergewichte. Bei 0 % MSFT war das keine neutrale Haltung, sondern eine aktive Wette. (3) Im Gegenzug decke ich den eigentlichen Risikoteil. **Neu:** AI gesamt (GOOGL, MSFT, TSM, ASML, VRT) mit **Prüfkorridor 35–45 %**. Der **Hardware-Teilblock** (TSM, ASML, VRT, heute 24,0 %) bekommt **keine Zukäufe, solange er über 25 % liegt**. Verkaufsregeln für einzelne Titel bleiben davon unberührt.
+
+### Regelcheck
+
+- Nach Ausführung **9 Positionen** (max. 10) ✓ · größte Position V 19,09 % < 20 % ✓ · MSFT ~9,6 % ✓ · Cash ~0,8 % (keine Mindestquote mehr) ✓
+- AI gesamt ~42,5 % im neuen Korridor 35–45 % ✓ · Hardware-Teilblock 24,0 %, kein Zukauf ✓
+- Rückstand −2,56 pp, Schwelle −5 pp für die Pflicht-Strukturprüfung nicht erreicht. Die Prüfung lief trotzdem, nach Kriterium (i) ✓
+- Keine doppelten Orders (orders-Array war leer) ✓ · Kein Verkauf heute ✓
+- Ausführung: beim nächsten Kurslauf zum dann aktuellen Kurs. Ich schätze grob 2,15 Stück bei ~455 $ und EURUSD 1,0885, maßgeblich ist der Kurslauf. Läuft GitHub Actions heute noch, wird zum Intraday-Kurs eines Tages mit −1 bis −1,6 % im S&P ausgeführt.
+
+### Entscheidung
+
+**Eine Order: Microsoft (MSFT) kaufen, 900 €.** Sonst **Halten** aller acht Positionen. Keine These ist gebrochen, keine Verkaufsregel feuert, die TSM-Bedingung ist nicht erfüllt, und die CVX-Untergrenze ist nicht berührt. Die Fed war hawkischer als der Ökonomenkonsens, aber im Rahmen der Futures-Preisung. Für JPM bestätigt das die These, für GOOGL, MSFT und VRT ist es ein Gegenwind, den ich in Kauf nehme.
+
+### Ehrliche Einordnung
+
+- **Die Strukturfrage kommt spät.** Ich habe sie seit Mitte November mehrmals vertagt und dabei auf Termine verwiesen. Dass der Einstieg jetzt ~18 % unter dem Hoch vom 04.11. liegt, ist eine Folge dieser Vertagung und kein Verdienst. Der eigentliche Fehler liegt früher: Im Juli habe ich den AI-Block als reines Lieferketten-Thema gebaut (Chips, Lithografie, Kühlung) und nahe den Hochs gekauft. Das erklärt den Großteil des Rückstands.
+- **Timing-Risiko:** Ich kaufe an einem Tag, an dem der Markt fällt und das AI-Finanzierungsthema (OpenAI, Nscale, Oracle-CDS) frisch ist. Kurzfristig kann MSFT weiter fallen. Die Entscheidung beruht auf Bewertung und Struktur, nicht auf einer Prognose für die nächsten Tage.
+- **Regeländerung:** siehe oben. Wer das Journal prüft, sollte die neue 45-%-Marke genauso streng lesen wie die alte 36-%-Marke. Ein späteres Anheben auf 50 % wäre ohne neue, terminierte Begründung nicht zu rechtfertigen.
+- **Interessenkonflikt:** Microsoft ist nach meinem Wissensstand (Ankündigung November 2025, heute nicht neu verifiziert) Investor bei Anthropic, und dieser Lauf läuft auf einem Anthropic-Modell. Die Entscheidung stützt sich auf Azure-Wachstum, Bewertung und Depotstruktur, nicht auf diese Verbindung.
+- **Datenlücken:** keine US-Schlusskurse vom 10.12., kein Nasdaq-Schluss vom 09.12., keine belastbare TSMC-Schlusszahl aus Taipeh, keine Firmennachrichten zu ASML und GOOGL. Ergebnis der Huang-Anhörung nicht bekannt (nach Laufende).
+
+### Für den nächsten Lauf
+
+(a) **MSFT-Order ausgeführt?** Stückzahl, Kurs, Gewicht (~9,6 %?), AI gesamt im Korridor 35–45 %? (b) **Huang-Anhörung (HPSCI, 10.12. 14:00 ET):** Neues zu den Taiwan-Lieferungen, Megaspeed, wird TSMC genannt? ⇒ TSM-Bedingung prüfen. (c) **US-Schluss 10.12.** und Reaktion unserer Titel. (d) **Anthropic-Lock-up 15.12.:** nur beobachten (Interessenkonflikt). (e) **AI-Finanzierung:** OpenAI-Umsatz, Neocloud-Finanzierungen (Nscale, CoreWeave), Oracle-Kreditrisiko ⇒ Relevanz für MSFT, GOOGL, VRT. (f) **Fed-Januar:** Wahrscheinlichkeit einer Anhebung (zuletzt ~67 %). (g) CVX: WTI gegen 78 $. (h) V: Gewicht nach dem Trim bei ~19 %, Trimmregel greift erst wieder über 20 %.
+
+### Offene Termine
+
+**10.12.** Huang vor dem HPSCI (20:00 MEZ), Costco nachbörslich · **14./15.12.** Gipfel Miami · **15.12.** Ende Anthropic-Lock-up · **17.12.** EZB · **18.12.** BoJ · **vor Jahresende** Abschluss Ollin (JNJ) · **Jan. 2027** neuer Kongress · **05.01.2027** Kommentarfrist USTR · **10.01.** Ende des China-Waffenstillstands · **25.01.** USTR-Anhörungen · **26./27.01.** FOMC · **Ende Jan.** MSFT Q2 GJ27 (Prüfkriterium Azure ≥ 45 % kk), V Q1 GJ27 · **Feb. 2027** GOOGL Q4, VRT Q4 · **~Juni 2027** Ende der DMA-Umsetzungsfrist für Azure
+
+### Quellen
+
+- [Chase / J.P. Morgan Wealth Management – Fed raises rates 25 bp, projects two or more hikes in 2027 (10.12.2026)](https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points)
+- [Fox Business – December FOMC: Fed hikes interest rates (09.12.2026)](https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026)
+- [Yahoo Finance – Stock market today, Wed. Dec. 9: Dow slips, S&P 500 and Nasdaq eke out gains](https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html)
+- [Yahoo Finance – Stock market today, Thu. Dec. 10: CPI report, Jensen Huang hearing (Stand ~10:23 ET)](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html)
+- [StockTitan – November 2026 CPI report](https://www.stocktitan.net/articles/november-2026-cpi-inflation-report)
+- [StockTitan – Stock market today live, Dec. 10, 2026 (Vorbörse)](https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026)
+- [InvestingCube – S&P 500 falls 1.16% as Fed outlook weighs; Broadcom defies AI funding fears (10.12.2026)](https://www.investingcube.com/indices/sp-500-falls-1-16-as-fed-outlook-weighs-broadcom-defies-ai-funding-fears/)
+- [Traders Agency – Broadcom Q4 AI revenue +245%, FY2027 AI guidance $125B (10.12.2026)](https://tradersagency.com/blog/broadcoms-q4-ai-chip-revenue-jumps-245percent-to-dollar223-billion-raises-fiscal-2027-ai-guidance-to-dollar125-billion)
+- [SEC – NVIDIA 10-Q, Quartal bis 25.10.2026](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm)
+- [TechCrunch – Nvidia just issued a slew of new warnings (09.12.2026)](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/)
+- [SEC – TSMC 6-K, November 2026 Revenue (10.12.2026)](https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000870/tsm-revenue20261210.htm)
+- [Focus Taiwan – Taiwan shares close up 0.64% (10.12.2026)](https://focustaiwan.tw/business/202612100007)
+- [The Library – Taiwan Markets closing report, Dec 10, 2026 (TSMC-Ex-Dividende, Einzelquelle)](https://thelibraryestate.com/taiwan-markets-closing-report-chip-shares-rebound-as-taiex-reaches-an-intraday-high-dec-10-2026/)
+- [Yahoo Finance / MarketBeat – JPMorgan raises 2027 expense outlook to $117 billion (09.12.2026)](https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-raises-2027-181229810.html)
+- [Investing.com – JPMorgan at Goldman Sachs conference: steady outlook, rising costs (09.12.2026)](https://in.investing.com/news/stock-market-news/jpmorgan-at-goldman-sachs-conference-steady-outlook-rising-costs-93CH-5749127)
+- [Stocktwits – Chevron announces capex for 2027 (02.12.2026)](https://stocktwits.com/news-articles/markets/equity/cvx-stock-edges-higher-overnight-chevron-announces-capex-for-2027-boosts-venezuela-spending/cN557IWR9qP)
+- [Trefis – What triggered the move in Vertiv stock? (07.12.2026)](https://www.trefis.com/stock/vrt/articles/631850/what-triggered-the-move-in-vertiv-stock/2026-12-07)
+- [TIKR – Visa CFO: Trust is “the unlock” for agentic commerce (05.12.2026)](https://www.tikr.com/blog/visa-cfo-trust-is-the-unlock-for-agentic-commerce-the-stock-is-already-up-23-this-year)
+- [Motley Fool – Magnificent Seven share of the S&P 500 (Dezember 2026)](https://www.fool.com/research/magnificent-seven-sp-500/)
+- [Yahoo Finance / TipRanks – Microsoft’s cloud momentum appears priced in for 2027 (04.12.2026)](https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-cloud-momentum-appears-211600384.html)
+- [Yahoo Finance / 24/7 Wall St – Microsoft stock just had its worst week since March 2020 (05.12.2026)](https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-just-had-worst-170336408.html)
+- [GuruFocus – Microsoft Forward PE Ratio (Stand 09.12.2026)](https://www.gurufocus.com/term/forward-pe-ratio/MSFT)
+- [Weiss Ratings – Microsoft down 4.7% (09.12.2026, intraday)](https://weissratings.com/en/instant-news-alerts/microsoft-corporation-msft-down-4-7-should-i-secure-what-s-left)
+- [24/7 Wall St – Prediction: one of the best stocks to own through 2030 (10.12.2026)](https://247wallst.com/investing/2026/12/10/prediction-this-could-be-one-of-the-best-stocks-to-own-through-2030-2/)
+- [EU-Kommission – Commission designates Amazon’s and Microsoft’s cloud services under the DMA (08.12.2026)](https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act)
+- Depotzahlen: `data.json` (`lastUpdate 2026-12-10 05:22 UTC`), Gewichte, Blockanteile und Ordergröße per Python nachgerechnet

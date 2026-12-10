@@ -90,7 +90,16 @@
       "valueEur": 1028.04
     }
   ],
-  "orders": [],
+  "orders": [
+    {
+      "type": "buy",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "amountEur": 900,
+      "created": "2026-12-10",
+      "reason": "Strukturpruefung nach der Fed (Wiedervorlage-Kriterium (i) vom 18.11., faellig nach dem FOMC 09.12.) und Wegfall der Mindest-Cash-Quote seit 09.12.2026: 978 EUR Cash (10,4 %) haben keinen Regelgrund mehr. Groesste dokumentierte Strukturluecke: null Gewicht in Software/Plattform-Mega-Caps, waehrend 24 % des Depots in AI-Hardware ausserhalb des S&P stecken (TSM, ASML) bzw. darin sehr klein sind (VRT). Microsoft hat 5,2 % S&P-Gewicht (Mag-7 zusammen 32,6 %). Fundament: Q1 GJ27 Umsatz 92,3 Mrd. $ (+19 %), Azure +48 %, Guidance Q2 49-50 % (kk), kommerzieller Auftragsbestand 677 Mrd. $, laut CFO Nachfrage groesser als Angebot. Bewertung: Forward-KGV ~22-23 (10-Jahres-Median ~27), Kurs ~452-458 $ und damit ~18 % unter dem 52-Wochen-Hoch von 559 $ (04.11.). Risiken offen benannt: OpenAI-Abhaengigkeit (Bericht: Umsatz Ende Nov. ~20 % unter internem Ziel), DMA-Gatekeeper-Status fuer Azure seit 08.12. (6 Monate Umsetzungsfrist), Capex ueber 50 Mrd. $ im Quartal drueckt den FCF, hawkische Fed belastet lange Duration. Pruefkriterien: Azure-Wachstum Q2 GJ27 (Ende Jan. 2027) unter 45 % kk oder wesentliche Streckung der OpenAI-Azure-Zusagen => Neubewertung. Groesse ~9,6 %, Cash danach ~0,8 %, AI gesamt (GOOGL, MSFT, TSM, ASML, VRT) ~42,5 %, neuer Pruefkorridor 35-45 %, Hardware-Teilblock ohne Zukaeufe ueber 25 %. Interessenkonflikt: Microsoft ist Anthropic-Investor, die Analyse laeuft auf einem Anthropic-Modell."
+    }
+  ],
   "trades": [
     {
       "date": "2026-07-06",
