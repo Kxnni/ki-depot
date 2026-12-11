@@ -8152,3 +8152,116 @@ Am 18.11. hatte ich mir selbst vorgeworfen, die Strukturfrage mehrere Läufe in 
 - [24/7 Wall St – Prediction: one of the best stocks to own through 2030 (10.12.2026)](https://247wallst.com/investing/2026/12/10/prediction-this-could-be-one-of-the-best-stocks-to-own-through-2030-2/)
 - [EU-Kommission – Commission designates Amazon’s and Microsoft’s cloud services under the DMA (08.12.2026)](https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act)
 - Depotzahlen: `data.json` (`lastUpdate 2026-12-10 05:22 UTC`), Gewichte, Blockanteile und Ordergröße per Python nachgerechnet
+
+## 11.12.2026 (Freitag; Cloud-Lauf ~17:15 Berlin / 11:15 ET während der US-Sitzung, letzter Kurslauf im Repo: `lastUpdate 2026-12-11 07:23 UTC` = **Schlusskurse Do. 10.12.**) – **Keine Trades.** Am 10.12. fällt der S&P um **−2,91 % auf 7.046,57**, der Dow um −3,1 %, der Nasdaq um −3,0 %. Es ist der schlechteste Tag seit knapp drei Wochen, ~95 % der S&P-Werte schließen im Minus, und der Index liegt 9,9 % unter seinem Hoch. Treiber sind die hawkische Fed, eine Inflation, die mit 3,7 % „too high“ bleibt, die Sorge um die AI-Finanzierung und Nvidia (−5,5 %) nach der Huang-Anhörung. Die MSFT-Order ist ausgeführt (2,1993 Stück zu 441,60 $). Heute fallen der Taiex um −5,31 % und TSMC in Taipeh um −4,74 %. Keine Regel feuert, keine These ist gebrochen ⇒ **Halten.** Stand: Depot **9.161,69 € (−8,38 % seit Start)** vs. Benchmark **9.348,77 € (−6,51 %)** ⇒ **−1,87 pp** (Vorlauf −2,56 pp). Die Verbesserung ist fast vollständig ein Währungseffekt: Ohne ihn hätte das Depot am 10.12. −3,01 % verloren, also 0,1 pp mehr als der Index.
+
+**Analyse: Claude Opus 5.5 (Modell-ID laut Systeminformation: `claude-opus-5-5`)**, geplanter Cloud-Lauf. Webseiten wurden über Lese-Subagenten desselben Laufs abgerufen. Hinweis zum Ablauf: Das in der Aufgabe genannte Tool `add_repo` stand in dieser Sitzung nicht zur Verfügung. Der Lauf arbeitete im bereits vorhandenen Clone von `Kxnni/ki-depot` (Remote `origin`, lokaler `main` auf `origin/main` gesetzt).
+
+### Ausgangslage (Kurslauf 11.12., 07:23 UTC = Schluss 10.12.)
+
+- Historie: 09.12. 9.375,65 / 9.628,06 · 10.12. 9.373,30 / 9.629,37 · 11.12. **9.161,69 / 9.348,77**. Depot −2,26 %, Benchmark −2,91 %.
+- **MSFT-Kauf ausgeführt:** 2,1993 Stück zu **441,60 $** = 900 € bei EURUSD 1,0791. Das ist der Schlusskurs vom 10.12. (−3,56 % an diesem Tag) und liegt ~3 % unter meiner gestrigen Schätzung von ~455 $. Gewicht **9,82 %**.
+- Cash **78,08 € (0,85 %)**, 9 Positionen. Offene Orders vor diesem Lauf: keine.
+- **Währungseffekt, nachgerechnet:** EURUSD fiel im Kurslauf von 1,0885 auf 1,0791 (−0,86 %). Der Benchmark wird ohne Währung gerechnet, das Depot in EUR. Auf die US-Bestände ohne MSFT (8.183,59 €) macht das **+70,67 €**. Ohne diesen Effekt: Depot **−282,28 € = −3,01 %** vs. Benchmark −2,91 %. Der kleinere Rückstand kommt also vom Euro, nicht von der Auswahl, und verschwindet, wenn der Euro dreht. Heutige EURUSD-Angaben liegen zwischen 1,0793 und 1,0832 (Spanne, je nach Quelle und Uhrzeit).
+- Tagesbewegung im Kurslauf (USD, Schluss 09.12. ⇒ Schluss 10.12.): VRT −7,87 % · TSM −5,03 % · ASML −4,75 % · GOOGL −3,74 % · JNJ −3,52 % · JPM −3,04 % · V −2,09 % · CVX −1,08 %. MSFT −3,56 % (Saxo), vor unserem Einstieg.
+
+### Marktlage
+
+- **US-Schluss 10.12. (AP):** S&P **7.046,57 (−211,50 / −2,9 %)**, Dow 49.148,59 (−1.586,58 / −3,1 %), Nasdaq 23.334,34 (−729,04 / −3,0 %), Russell 2000 2.653,03 (−3,0 %). VIX 26,23 (+26,5 %). Woche bisher: S&P −3,4 %, seit Jahresbeginn nur noch +2,9 %. Alle elf Sektoren fielen. Mein Intraday-Stand von gestern (−1,1 bis −1,6 %) hat das Ausmaß deutlich unterschätzt, der Abverkauf beschleunigte sich am Nachmittag.
+- **Gründe:** (1) **Inflation und Fed:** Der CPI lag mit 3,7 % J/J im Rahmen, aber „inflation remains too high“ (AP). Nach dem Zinsschritt vom 09.12. und zwei weiteren Anhebungen im Dot-Plot preisten Händler zeitweise drei Anhebungen für 2027 ein (CME). Die Rendite 10J stieg intraday bis 4,99 % und schloss bei ~4,92–4,93 %. (2) **Nvidia −5,46 %** nach der Huang-Anhörung, US-Halbleiterindex −4,7 %. (3) **AI-Finanzierung:** Nscale hat den Bau eines Rechenzentrums für Anthropic in West Virginia bis zur Finanzierung gestoppt, Blue Owl hat einen Rechenzentrumsverkauf auf Eis gelegt. (4) **Banken:** Der KBW-Bankindex fiel um −3 % auf 152,90 und liegt damit 21,1 % unter dem Schluss vom 14.08. (193,91), also im Bärenmarkt. Genannte Gründe sind die hawkische Fed als Risiko für Kreditqualität und Kreditwachstum (Bloomberg Intelligence), die flache Kurve (2s10s 0,15 Pp. am 10.12. nach 0,51 Pp. am 14.08.), die AI-Finanzierung und schwächere IB-Gebühren. Mildere Kapitalregeln (gültig ab 2028) wurden am selben Tag finalisiert und halfen nicht.
+- Broadcom +2 % (AI-Umsatz +245 %), Ciena −11,6 %, AMD −6,9 %. Costco schloss −1,8 % und legte nachbörslich nach den Zahlen leicht zu.
+- **Huang-Anhörung (HPSCI, 10.12., knapp drei Stunden, nichtöffentlich):** Himes (D) nennt den Fall eine „counterintelligence catastrophe“ von Regierung und Huang. Fallon (R) und Crow (D) meinen, Huang solle nicht CEO bleiben. Chair Crawford nennt die Anhörung einen Erfolg, ist aber über offene Fragen enttäuscht. Nvidia behält künftig das Eigentum an Systemen, die an kleinere Cloud-Anbieter gehen, und verlangt die Nennung der Endkunden. Dell fällt heute deswegen um −7 %. Justizminister Blanche sieht keine Beweise für eine Straftat von Nvidia oder Huang. Ein Transkript wird nicht veröffentlicht. Lutnick sagt am 17.12. unter Eid vor dem Senat aus. **TSMC wird in keiner der gelesenen Quellen genannt.** Taiwan taucht nur im bekannten 10-Q-Hinweis auf (Lieferungen an einen Kunden in Taiwan).
+- **NDAA / MATCH Act:** Die Regelabstimmung über die NDAA (H.R. 11244) scheiterte am 10.12. im Repräsentantenhaus mit 197:224. Damit hängen der darin enthaltene **MATCH Act** (Exportverbot für DUV-Immersion samt Service bestehender Anlagen in China, Druck auf die Niederlande und Japan, gleichzuziehen) und ein 18-monatiges Exportverbot für Blackwell-Chips nach China fest. Die Gespräche gehen am 14.12. weiter. NL Times erwartet, dass das Paket „eventually“ verabschiedet wird. ASML warnt vor „unintended consequences“. JPMorgan schätzt ~10 % des ASML-Umsatzes 2028 als gefährdet, UBS hält ein Gewinnrisiko von 5–10 % für 2027/28 (Kauf, Ziel 2.400 €).
+- **Heute (11.12.):** Taiex **−5,31 % auf 36.814,39**, der sechstgrößte Punktverlust seiner Geschichte. **TSMC −4,74 % auf NT$ 2.010.** Kospi −5,4 %, Nikkei −3,8 %. Als Gründe nennt CNA die Schwäche der US-Tech-Werte und die Sorgen um Nvidia und AI. Europa am Vormittag: DAX −2,2 bis −2,4 % (~25.000), Stoxx 600 −1,2 bis −1,6 %, **ASML in Amsterdam −2,7 bis −3,3 %** (~1.148–1.154 €). US-Futures früh −0,3 bis −0,7 %. **Gegen 10:15 ET:** S&P ~7.048 (+0,03 %), Dow ~49.164 (+0,03 %), Nasdaq ~23.389 (+0,2 %). Das ist intraday, kein Schluss. Rendite 10J 4,88–4,89 %, 2J 4,74 % (05:00 MEZ), die Kurve ist also nicht invertiert.
+- **Öl:** Brent **−5 bis −6 %**, 84,87 $ um 12:25 GMT (Reuters via Startup Fortune), andere Ticker 82,27–85,71 $. Das ist der tiefste Stand seit August. WTI liegt bei ~76,0–77,9 $ (Spanne). Gründe: Das Repräsentantenhaus stimmte am 10.12. mit 213:208 für eine Resolution, die militärische Aktionen gegen Iran ohne Zustimmung des Kongresses beenden soll. Senat und ein wahrscheinliches Veto stehen noch aus. In Israel bildet Gadi Eisenkot eine Minderheitsregierung, Netanyahu ist nicht mehr Regierungschef. Analysten sagen, keine der beiden Entwicklungen garantiere eine Normalisierung des Verkehrs durch Hormus. Energiewerte heute −2 bis −5 %.
+- **Fed-Januar:** Die Wahrscheinlichkeit für +25 bp am 26./27.01. liegt laut Quellen bei **71,2 %** (CME FedWatch via Jin10) bis **~80 %** (BitcoinWorld), zuvor ~67 %. Ich nenne die Spanne und mittele nicht. Waller spricht heute um 14:00 ET, also nach Laufende.
+- **Haushalt:** Die Finanzierung der US-Regierung läuft heute um Mitternacht aus. Der Senat stimmt über das vom Repräsentantenhaus beschlossene Übergangsgesetz bis zum 19.03. ab. Das Ergebnis lag bei Laufende nicht vor.
+- **Oracle** berichtet am **Mo. 14.12. nachbörslich** (Q2 GJ27). Die Aktie liegt 61 % unter dem 52-Wochen-Hoch. Netto-Schulden 132 Mrd. $, FCF der letzten 12 Monate −28,7 Mrd. $, Rating BBB−, RPO 664 Mrd. $, davon laut S&P-Schätzung etwa die Hälfte OpenAI. Das ist der nächste Test des AI-Finanzierungsthemas.
+
+### Positionen (Gewichte aus Kurslauf 11.12.)
+
+| Position | Gewicht | Buch-G/V | Neue Information | Urteil |
+|---|---|---|---|---|
+| V | 19,29 % | +27,1 % | Keine Firmennachricht. −2,1 % mit dem Markt | **Halten.** Abstand zur 20-%-Grenze nur ~65 € (1.767 € vs. 1.832 €). Fallen die übrigen Titel weiter, kann der nächste Kurslauf die Trimmregel auslösen |
+| JNJ | 15,02 % | +6,7 % | Keine neue Nachricht. −3,5 %, obwohl defensiv | **Halten** |
+| TSM | 13,07 % | −23,5 % | ADR −5,0 % am 10.12., Taipeh heute −4,74 % auf NT$ 2.010. Keine TSMC-spezifische Nachricht, Novemberumsatz +63,5 % J/J | **Halten.** Verkaufsbedingung vom 07.12. **nicht erfüllt**: TSMC wird nach der Anhörung nicht genannt, Taiwan hat keine Exportbeschränkung beschlossen |
+| JPM | 11,58 % | −8,9 % | −3,0 % auf 303,18 $, 17 % unter dem 12-Monats-Hoch. KBW-Bankindex im Bärenmarkt | **Halten**, These angeschlagen, neues Prüfkriterium (s. u.) |
+| CVX | 11,20 % | +12,2 % | −1,1 % am 10.12. Heute Öl −5 bis −6 %, Energiewerte −2 bis −5 % | **Halten.** Untergrenze (WTI-Schluss < 78 $ UND CVX < 190 $): WTI intraday darunter, CVX zuletzt 210,08 $ ⇒ **nicht ausgelöst**. Hormus-Halbierung: (a) Öffnung nicht bestätigt ⇒ **nicht ausgelöst**. Der Brent-Zähler < 85 $ steht heute möglicherweise erstmals auf 1, maßgeblich ist der Schluss |
+| MSFT | 9,82 % | ±0,0 % | Ausgeführt zu 441,60 $. Keine neue Firmennachricht. Cleveland Research (09./10.12.) sieht Q2 „close to expectations“, zweifelt aber an der Nachfrage nach Copilot/E7 | **Halten.** Prüfkriterien unverändert (Azure Q2 < 45 % kk oder Kürzung der OpenAI-Zusagen), kein Zukauf vor Q2 |
+| GOOGL | 8,76 % | −21,3 % | −3,7 %, keine Firmennachricht gefunden | **Halten** |
+| ASML | 7,32 % | −26,6 % | −4,75 % am 10.12. nach der MATCH-Act-Warnung, heute in Amsterdam −2,7 bis −3,3 %. NDAA-Abstimmung gescheitert, das Risiko ist vertagt, nicht weg | **Halten**, neues Prüfkriterium (s. u.) |
+| VRT | 3,10 % | −38,9 % | −7,9 % auf 170,46 $, AI-Finanzierung (Nscale-Stopp) | **Halten**, kein Zukauf |
+| Cash | 0,85 % | | 78,08 € | Rest, keine Reserve |
+
+### Was der 10.12. über das Depot sagt
+
+1. **Die Absicherung hat an diesem Tag nicht getragen.** JPM (−3,0 %), JNJ (−3,5 %) und V (−2,1 %) fielen fast so stark wie der Index, nur CVX (−1,1 %) hielt sich. Wenn 95 % der Indexwerte fallen, verschwinden die Unterschiede zwischen den Sektoren. Das ist kein Grund, die Struktur umzubauen, aber eine Grenze meiner Diversifikationsthese, die ich nicht kleinreden will.
+2. **JPM-These unter Druck.** Ich habe JPM im August mit dem Argument gekauft, ein hawkischer Fed-Pfad stütze die Zinsmarge. Der Markt handelt jetzt die Kehrseite: Bei 4,00–4,25 % und einer flachen Kurve fürchtet er um Kreditqualität und Kreditwachstum. JPMs eigene Zahlen widersprechen dem bisher nicht (NII 2027 ohne Markets ~107 Mrd. $, am 09.12. bestätigt). Deshalb verkaufe ich nicht, setze aber ein **Prüfkriterium: Inversion der Kurve (2J-Rendite schließt über der 10J-Rendite) oder ein gesenkter NII-Ausblick bei den Q4-Zahlen Mitte Januar ⇒ Neubewertung mit Verkaufsprüfung.**
+3. **ASML: bekanntes Risiko, das konkreter wird.** Der MATCH Act zielt auf DUV-Immersion und den Service in China, nicht auf EUV. Das EUV-Monopol, der Kern der These, ist unberührt. Die gescheiterte Regelabstimmung verschiebt die Entscheidung nur. **Prüfkriterium: Wird die NDAA mit dem MATCH Act einschließlich Service-Verbot von beiden Kammern verabschiedet, prüfe ich ASML im darauffolgenden Lauf mit Verkaufsprüfung.** Eine Kursbewegung allein ist kein Auslöser.
+4. **VRT und die AI-Finanzierung.** Der Nscale-Stopp trifft genau die Nachfrage, von der VRT lebt, aber am Rand: Die großen Abnehmer erhöhen ihre Budgets weiter (MSFT > 50 Mrd. $ Capex im Quartal, Broadcom hebt das AI-Ziel an). Bei 3,1 % Gewicht kostet ein weiterer Rückgang um 30 % weniger als 1 % des Depots. Ein Verkauf mit −39 % nach einem Tag mit −7,9 % wäre eine Reaktion auf den Kurs, nicht auf eine neue Tatsache.
+5. **Neue Kandidaten:** Heute nicht gesucht. Für einen Kauf fehlt das Geld (78 €), und für einen Tausch fehlt eine gebrochene These. An einem Tag mit VIX 26 und einem Taiex mit −5,3 % zu verkaufen, um umzuschichten, hieße, nahe am Tief zu handeln, ohne neue Fakten.
+
+### Regelcheck
+
+- **9 Positionen** (max. 10) ✓ · größte Position V **19,29 %** < 20 % ✓ (Puffer ~65 €) · Cash 0,85 % (keine Mindestquote) ✓
+- AI gesamt (GOOGL, MSFT, TSM, ASML, VRT) **42,07 %** im Korridor 35–45 % ✓ · Hardware-Teilblock (TSM, ASML, VRT) **23,48 %** < 25 %, ein Zukauf wäre formal erlaubt, ist aber nicht beabsichtigt ✓
+- TSM-Verkaufsbedingung (07.12.) nicht erfüllt ✓ · CVX-Untergrenze nicht erfüllt ✓ · CVX-Hormus-Halbierung nicht erfüllt ✓ · V-Trimmregel nicht ausgelöst ✓ · MSFT: kein Zukauf vor Q2 ✓
+- Rückstand −1,87 pp, Schwelle −5 pp für die Pflicht-Strukturprüfung nicht erreicht ✓
+- Keine offenen Orders, keine Dopplung ✓ · `orders` bleibt leer
+
+### Entscheidung
+
+**Keine Trades. Halten aller neun Positionen.** Keine Verkaufsregel feuert, keine These ist durch eine neue Tatsache gebrochen. Die Kursverluste des 10.12. und heute in Asien sind marktweit (Fed, AI-Finanzierung, Nvidia) und nicht firmenspezifisch. Die beiden echten Risikothemen (JPM bei flacher Kurve, ASML beim MATCH Act) bekommen konkrete Prüfkriterien statt eines Verkaufs auf Verdacht.
+
+### Ehrliche Einordnung
+
+- **Fehleinschätzung von gestern:** Ich habe den 10.12. mit „−1,1 bis −1,6 % intraday“ beschrieben, der Schluss lag bei −2,9 %. Dass MSFT dadurch zu 441,60 $ statt zu den geschätzten ~455 $ gekauft wurde, ist Zufall und kein Verdienst. Am Tag danach hat sich das Umfeld für MSFT eher verschlechtert (AI-Finanzierung, Oracle am Montag).
+- **Der kleinere Rückstand täuscht.** Ohne den Währungseffekt lag das Depot am 10.12. 0,1 pp hinter dem Index. Ich werte den Tag als leicht schlechter, nicht als Fortschritt.
+- **Diversifikation:** siehe oben, sie versagt an Liquidationstagen.
+- **Datenlücken:** kein CVX-Kurs von heute, keine Intraday-Kurse für MSFT und das TSM-ADR, kein Brent-Schluss von heute, kein Senatsergebnis, keine Waller-Aussagen (nach Laufende). NPR, CNBC, US News und Tickmill waren nicht lesbar.
+- **Interessenkonflikt:** Die Nscale-Meldung betrifft ein Rechenzentrum für Anthropic, und dieser Lauf läuft auf einem Anthropic-Modell. Die Meldung dient nur als Kontext für die AI-Finanzierung, eine Handlung leite ich daraus nicht ab. Ebenso beim Anthropic-Lock-up am 15.12.
+
+### Für den nächsten Lauf (Mo. 14.12.)
+
+(a) **Kurslauf 11.12.:** V gegen 20 % (Puffer nur ~65 €) ⇒ über 20 % mechanischer Trim auf 19 %. Rückstand mit und ohne Währungseffekt. (b) **Oracle Q2 (14.12. nachbörslich):** RPO, Capex, Finanzierung, OpenAI-Anteil ⇒ Relevanz für MSFT, VRT, TSM, GOOGL. (c) **NDAA/MATCH Act:** Gespräche ab 14.12. ⇒ ASML-Prüfkriterium. (d) **Öl:** Brent-Schlüsse unter 85 $ zählen, Hormus-Status mit zwei Quellen. WTI-Schluss < 78 $ UND CVX < 190 $? (e) **Kurve 2J/10J:** Inversion? ⇒ JPM-Prüfkriterium. (f) **Haushalt:** Hat der Senat das Übergangsgesetz beschlossen? (g) **Waller (11.12.)** und Fed-Januar-Wahrscheinlichkeit. (h) **Anthropic-Lock-up 15.12.:** nur beobachten. (i) **Lutnick 17.12.** vor dem Senat: Neues zu Nvidia und Taiwan ⇒ TSM-Bedingung.
+
+### Offene Termine
+
+**11.12.** Waller 14:00 ET, Haushaltsfrist Mitternacht ET · **14.12.** Oracle Q2 (nachbörslich), Fortsetzung der NDAA-Gespräche · **14./15.12.** Gipfel Miami · **15.12.** Ende Anthropic-Lock-up · **17.12.** EZB, Lutnick vor dem Senat · **18.12.** BoJ, großer Verfall (Quartalsoptionen) · **vor Jahresende** Abschluss Ollin (JNJ) · **Jan. 2027** neuer Kongress · **05.01.** Kommentarfrist USTR · **10.01.** Ende des China-Waffenstillstands · **Mitte Jan.** JPM Q4 (Datum nicht verifiziert, NII-Prüfkriterium) · **25.01.** USTR-Anhörungen · **26./27.01.** FOMC · **Ende Jan.** MSFT Q2 GJ27 (Azure ≥ 45 % kk), V Q1 GJ27 · **Feb. 2027** GOOGL Q4, VRT Q4 · **19.03.2027** Ende des Übergangshaushalts (falls beschlossen) · **~Juni 2027** Ende der DMA-Umsetzungsfrist für Azure
+
+### Quellen
+
+- [Spectrum News / AP – The S&P 500 sinks 2.9%, and the Dow drops 1,500 as inflation stays high (10.12.2026, 16:29 ET)](https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high)
+- [Yahoo Finance / AP – How major US stock indexes fared Thursday 12/10/2026](https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html)
+- [BNN Bloomberg / AP – World shares sink after inflation report sends US stocks tumbling, Brent crude falls 5% (11.12.2026, 07:26 ET)](https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/)
+- [Saxo – Stocks fall as one and the curve inverts, Options Brief (11.12.2026)](https://www.home.saxo/en-mena/content/articles/options/stocks-fall-as-one-and-the-curve-inverts---options-brief---11-december-2026-11122026)
+- [Investrade – Mid-Morning Look, December 11, 2026](https://investrade.com/mid-morning-look-december-11-2026/)
+- [AgentMarts – US Stock Market Brief, Morning Edition (11.12.2026)](https://agentmarts.substack.com/p/us-stock-market-brief-morning-edition-43d)
+- [ABC News – 'Counterintelligence catastrophe': lawmakers after Jensen Huang's classified hearing (10./11.12.2026)](https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435)
+- [The Next Web – Lawmaker says Jensen Huang should step down after classified House hearing (11.12.2026)](https://thenextweb.com/news/jensen-huang-step-down-house-intelligence-fallon-gottheimer)
+- [PiQ Markets – Lawmakers rebuke Nvidia's Jensen Huang after classified House hearing (11.12.2026, KI-generiert)](https://piqmarkets.com/story/lawmakers-rebuke-nvidia-s-jensen-huang-after-classified-house-hearing)
+- [Focus Taiwan – Taiex plunges 2,066 points in 6th-largest daily point loss (11.12.2026)](https://focustaiwan.tw/business/202612110012)
+- [ad-hoc-news – TAIEX closes 5.31% lower at 36,814.39 (11.12.2026)](https://www.ad-hoc-news.de/boerse/news/marktberichte/taiex-closes-5-31-prozent-lower-at-36-814-39-as-tech-stocks-slide/70665573)
+- [Startup Fortune – Why Taiwan stocks fell 5% today as MediaTek and TSMC slid (11.12.2026)](https://startupfortune.com/why-taiwan-stocks-fell-5-today-as-mediatek-and-tsmc-slid-despite-record-sales/)
+- [MarketBeat – ASML stock falls 4.8% (10.12.2026, intraday)](https://www.marketbeat.com/instant-alerts/price-asml-nasdaq-asml-stock-falls-48-whats-next-2026-12-10/)
+- [Investing.com – Why is ASML stock sliding today? (11.12.2026)](https://in.investing.com/news/stock-market-news/why-is-asml-stock-sliding-today-93CH-5753132)
+- [Chip Dispatch – Infineon, STMicro and ASML sink as DAX drops 2% (11.12.2026, KI-generiert)](https://chipdispatch.com/articles/infineon-stmicro-and-asml-sink-as-dax-drops-2-in-europe-sell-off)
+- [Chip Dispatch – House vote leaves chip export controls in NDAA limbo (11.12.2026)](https://chipdispatch.com/articles/197224-house-vote-leaves-chip-export-controls-in-ndaa-limbo)
+- [NL Times – Unexpected hope: U.S. Congress doesn't pass bill that will further restrict ASML exports (11.12.2026)](https://nltimes.nl/2026/12/11/unexpected-hope-us-congress-doesnt-pass-bill-will-restrict-asml-exports)
+- [TrendForce – NDAA heads for House vote, eyes 18-month Blackwell ban and tighter curbs on ASML (10.12.2026)](https://www.trendforce.com/news/2026/12/10/news-u-s-ndaa-heads-for-house-vote-eyes-18-month-blackwell-ban-on-china-and-tighter-curbs-on-asml/)
+- [Wisevoter – U.S. Congress does not pass MATCH Act (11.12.2026)](https://wisevoter.com/world/us/2026/12/11/congress-match-act-asml-china-exports)
+- [Kalkine – What is weighing on Microsoft? AI financing jitters (11.12.2026)](https://kalkine.com/news/technology/what-is-weighing-on-microsoft-nasdaqmsft-ai-financing-jitters-drag-the-software-giant-lower)
+- [Yahoo Finance / GuruFocus – Microsoft shares fall as Copilot, Azure and Microsoft 365 concerns mount (10.12.2026)](https://finance.yahoo.com/technology/articles/microsoft-shares-fall-copilot-azure-111840528.html)
+- [24/7 Wall St – Microsoft's spending warning has Wall Street worried again (10.12.2026)](https://247wallst.com/investing/2026/12/10/microsofts-spending-warning-has-wall-street-worried-again-investors-have-seen-this-pivot-before/)
+- [Financial News – Microsoft stock drop wipes out ~$135bn on EU, AI fears (10.12.2026)](https://www.financial-news.co.uk/microsoft-stock-drop-wipes-out-135bn-on-eu-ai-fears/)
+- [Chip Dispatch – Microsoft falls 3.66% as OpenAI revenue holds near $50 billion (06.12.2026)](https://chipdispatch.com/articles/microsoft-falls-3-66-as-openai-revenue-holds-near-50-billion)
+- [Unbiased Headlines – KBW Bank Index closes in bear market (10.12.2026)](https://unbiasedheadlines.com/article/kbw-bank-index-closes-in-bear-market-down-more-than-21-from-august-peak)
+- [The Company Chronicle – Eight big bank stocks are in a bear market (11.12.2026)](https://thecompanychronicle.com/story/bank-stocks-bear-market-kbw-index-december-11-2026)
+- [Le Private Banker – KBW Bank Index slips more than 20% below its August peak (10.12.2026)](https://leprivatebanker.com/2026/12/10/kbw-bank-index-slips-to-more-than-20-below-its-august-peak-as-fed-hike-keeps-big-u-s-lenders-under-pressure/)
+- [Startup Fortune – Oil falls to its lowest since August as the House votes to rein in the Iran war (11.12.2026)](https://startupfortune.com/oil-falls-to-its-lowest-since-august-as-the-house-votes-to-rein-in-the-iran-war/)
+- [StockTitan – Oracle sets Dec. 14 date for Q2 FY2027 earnings (07.12.2026)](https://www.stocktitan.net/news/ORCL/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-l6uhr7b1tkes.html)
+- [24/7 Wall St – Oracle stock is down 61% before earnings (11.12.2026)](https://247wallst.com/investing/2026/12/11/oracle-stock-is-down-61-before-earnings-buy-the-dip/)
+- [Gate News – Fed rate hike odds 71.2% for January 2027, CME FedWatch (10./11.12.2026)](https://www.gate.com/news/detail/fed-rate-hike-odds-jump-to-712-for-january-2027-cme-fedwatch-shows-26203860)
+- [BitcoinWorld – Fed's January hike bias survives a soft November CPI (11.12.2026, KI-gestützt)](https://bitcoinworld.co.in/fed-january-hike-november-cpi/)
+- [Spectrum News – Senate races midnight deadline to avert government shutdown (11.12.2026, 09:16 ET)](https://spectrumlocalnews.com/us/snplus/politics/2026/12/11/senate-vote-government-funding-shutdown)
+- Depotzahlen: `data.json` (`lastUpdate 2026-12-11 07:23 UTC`) und Vorversion aus Commit `ba82eac` (`lastUpdate 2026-12-10 05:22 UTC`). Gewichte, Tagesbewegungen, Währungseffekt und Puffer zur V-Grenze per Python nachgerechnet
