@@ -16,8 +16,8 @@
       "investedEur": 1019.63,
       "entryDate": "2026-07-06",
       "reason": "AI-Führungsposition (Gemini, eigene TPU-Chips, Cloud-Wachstum) bei Bewertung mit deutlichem Abschlag zum Tech-Sektor – laut Analysten ~22 % unter fairem Wert.",
-      "lastPriceUsd": 271.98,
-      "valueEur": 802.48
+      "lastPriceUsd": 268.85,
+      "valueEur": 793.25
     },
     {
       "symbol": "TSM",
@@ -26,8 +26,8 @@
       "investedEur": 1564,
       "entryDate": "2026-07-06",
       "reason": "Quasi-Monopol in modernster Chipfertigung. Praktisch jeder AI-Chip (Nvidia, AMD, Apple, Google) wird bei TSMC gefertigt – der zentrale Engpass des AI-Booms.",
-      "lastPriceUsd": 324.26,
-      "valueEur": 1197.19
+      "lastPriceUsd": 330.97,
+      "valueEur": 1221.96
     },
     {
       "symbol": "ASML",
@@ -36,8 +36,8 @@
       "investedEur": 913.76,
       "entryDate": "2026-07-06",
       "reason": "Europäischer Monopolist für EUV-Lithographie – ohne ASML keine modernen Chips. Profitiert vom weltweiten Ausbau der Chipfabriken.",
-      "lastPriceUsd": 1247.01,
-      "valueEur": 670.6
+      "lastPriceUsd": 1313.11,
+      "valueEur": 706.14
     },
     {
       "symbol": "V",
@@ -46,8 +46,8 @@
       "investedEur": 1391.04,
       "entryDate": "2026-07-06",
       "reason": "Qualitätswert außerhalb des AI-Themas als Stabilisator gegen die überhitzte AI-Spekulation (BofA-Warnung). Strukturelles Wachstum bargeldloser Zahlungen, Analysten bullish.",
-      "lastPriceUsd": 430.51,
-      "valueEur": 1767.32
+      "lastPriceUsd": 429.4,
+      "valueEur": 1762.76
     },
     {
       "symbol": "VRT",
@@ -56,8 +56,8 @@
       "investedEur": 463.99,
       "entryDate": "2026-07-06",
       "reason": "Marktführer bei Flüssigkeitskühlung für AI-Rechenzentren (Analysten: Strong Buy). Kleinste Position wegen sehr hoher Bewertung.",
-      "lastPriceUsd": 170.46,
-      "valueEur": 283.64
+      "lastPriceUsd": 172.29,
+      "valueEur": 286.69
     },
     {
       "symbol": "JNJ",
@@ -66,8 +66,8 @@
       "investedEur": 1290,
       "entryDate": "2026-07-20",
       "reason": "Umsetzung des am 15./16.07. dokumentierten Diversifikationsplans NACH den JNJ-Zahlen: Q2-Doppel-Beat (EPS 2,90 $ vs. 2,84 $, Umsatz 25,31 Mrd. $, +6,6 % YoY) und angehobene 2026-Guidance (EPS 11,60–11,75 $). Kursdip von ~1,5–3 % wegen MedTech-Schwäche bietet besseren Einstieg. Defensive Healthcare-Beimischung senkt die Halbleiter-Lastigkeit des Depots, Rotation in Defensives läuft.",
-      "lastPriceUsd": 257.19,
-      "valueEur": 1375.8
+      "lastPriceUsd": 258.48,
+      "valueEur": 1382.7
     },
     {
       "symbol": "JPM",
@@ -76,8 +76,8 @@
       "investedEur": 1164,
       "entryDate": "2026-08-10",
       "reason": "Schliesst die strukturelle Luecke des Depots: Finanzwerte sind der Sektor, in den die Rotation laeuft, und der einzige grosse S&P-Block, in dem wir gar nicht vertreten waren. Direkter Gegenpol zum Faktorrisiko, das uns 8,3 pp gekostet hat: Ein hawkischer Fed-Pfad (29.07.: Zinsen gehalten, drei Dissents FUER eine Anhebung) entwertet langlaufende AI-Bewertungen und stuetzt zugleich die Zinsmarge der Banken. Fundament: Rekordquartal Q2 mit 21,2 Mrd. $ Gewinn (hoechster Quartalsgewinn der US-Bankengeschichte), NII-Guidance ~105,5 Mrd. $, BofA-Kursziel 420 $ (~21 % Potenzial). Startgroesse bewusst klein (~6 %), Cash bleibt bei ~6 %.",
-      "lastPriceUsd": 303.18,
-      "valueEur": 1060.75
+      "lastPriceUsd": 302.9,
+      "valueEur": 1059.77
     },
     {
       "symbol": "CVX",
@@ -86,8 +86,8 @@
       "investedEur": 914,
       "entryDate": "2026-08-12",
       "reason": "Absicherung des groessten ungedeckten Risikos im Depot statt Momentumkauf. Was uns 8 pp gekostet hat, war die Kette Oel/Inflation -> hoehere Renditen -> Multiple-Kompression bei langlaufenden AI-Bewertungen; genau in diesem Zustand verdient Energie. Energie ist mit +32,7 % YTD der staerkste S&P-Sektor und der zweite grosse Block, in dem wir null Gewicht haben. Fundament: Rekord-Q2 mit 12,1 Mrd. $ Nettogewinn (hoechster Quartalsgewinn seit sechs Jahren), bereinigtes EPS 6,06 $ vs. 5,56 $ erwartet, US-Foerderung +20 % auf 2,07 Mio. Barrel/Tag, 16x Forward-KGV und ~4 % Dividendenrendite bei 39 Jahren Dividendensteigerung - der Bewertungsanker, den ein Depot voller 20- bis 40-facher Multiples braucht. Einstieg nicht am Rohstoffhoch: Brent ~83 $ liegt weit unter dem Apriler Jahreshoch von 114,58 $. Bewusst kleine Groesse (~7 %), Rest des NEE-Erloeses bleibt Cash-Puffer vor CPI und PPI.",
-      "lastPriceUsd": 210.08,
-      "valueEur": 1025.81
+      "lastPriceUsd": 198.47,
+      "valueEur": 969.12
     },
     {
       "symbol": "MSFT",
@@ -96,8 +96,8 @@
       "investedEur": 900,
       "entryDate": "2026-12-11",
       "reason": "Strukturpruefung nach der Fed (Wiedervorlage-Kriterium (i) vom 18.11., faellig nach dem FOMC 09.12.) und Wegfall der Mindest-Cash-Quote seit 09.12.2026: 978 EUR Cash (10,4 %) haben keinen Regelgrund mehr. Groesste dokumentierte Strukturluecke: null Gewicht in Software/Plattform-Mega-Caps, waehrend 24 % des Depots in AI-Hardware ausserhalb des S&P stecken (TSM, ASML) bzw. darin sehr klein sind (VRT). Microsoft hat 5,2 % S&P-Gewicht (Mag-7 zusammen 32,6 %). Fundament: Q1 GJ27 Umsatz 92,3 Mrd. $ (+19 %), Azure +48 %, Guidance Q2 49-50 % (kk), kommerzieller Auftragsbestand 677 Mrd. $, laut CFO Nachfrage groesser als Angebot. Bewertung: Forward-KGV ~22-23 (10-Jahres-Median ~27), Kurs ~452-458 $ und damit ~18 % unter dem 52-Wochen-Hoch von 559 $ (04.11.). Risiken offen benannt: OpenAI-Abhaengigkeit (Bericht: Umsatz Ende Nov. ~20 % unter internem Ziel), DMA-Gatekeeper-Status fuer Azure seit 08.12. (6 Monate Umsetzungsfrist), Capex ueber 50 Mrd. $ im Quartal drueckt den FCF, hawkische Fed belastet lange Duration. Pruefkriterien: Azure-Wachstum Q2 GJ27 (Ende Jan. 2027) unter 45 % kk oder wesentliche Streckung der OpenAI-Azure-Zusagen => Neubewertung. Groesse ~9,6 %, Cash danach ~0,8 %, AI gesamt (GOOGL, MSFT, TSM, ASML, VRT) ~42,5 %, neuer Pruefkorridor 35-45 %, Hardware-Teilblock ohne Zukaeufe ueber 25 %. Interessenkonflikt: Microsoft ist Anthropic-Investor, die Analyse laeuft auf einem Anthropic-Modell.",
-      "lastPriceUsd": 441.6,
-      "valueEur": 900.02
+      "lastPriceUsd": 439.91,
+      "valueEur": 896.57
     }
   ],
   "orders": [],
@@ -1059,48 +1059,54 @@
       "depot": 9161.69,
       "benchmark": 9348.77,
       "spx": 7046.57
+    },
+    {
+      "date": "2026-12-12",
+      "depot": 9157.04,
+      "benchmark": 9374.77,
+      "spx": 7066.17
     }
   ],
   "quotes": {
     "ASML": {
-      "usd": 1247.01,
-      "eur": 1155.6
+      "usd": 1313.11,
+      "eur": 1216.86
     },
     "CVX": {
-      "usd": 210.08,
-      "eur": 194.68
+      "usd": 198.47,
+      "eur": 183.92
     },
     "GOOGL": {
-      "usd": 271.98,
-      "eur": 252.04
+      "usd": 268.85,
+      "eur": 249.14
     },
     "JNJ": {
-      "usd": 257.19,
-      "eur": 238.34
+      "usd": 258.48,
+      "eur": 239.53
     },
     "JPM": {
-      "usd": 303.18,
-      "eur": 280.96
+      "usd": 302.9,
+      "eur": 280.7
     },
     "MSFT": {
-      "usd": 441.6,
-      "eur": 409.23
+      "usd": 439.91,
+      "eur": 407.66
     },
     "TSM": {
-      "usd": 324.26,
-      "eur": 300.49
+      "usd": 330.97,
+      "eur": 306.71
     },
     "V": {
-      "usd": 430.51,
-      "eur": 398.95
+      "usd": 429.4,
+      "eur": 397.92
     },
     "VRT": {
-      "usd": 170.46,
-      "eur": 157.96
+      "usd": 172.29,
+      "eur": 159.66
     }
   },
   "fx": {
     "EURUSD": 1.0791
   },
-  "lastUpdate": "2026-12-11 07:23 UTC"
+  "lastUpdate": "2026-12-12 07:19 UTC"
 }
