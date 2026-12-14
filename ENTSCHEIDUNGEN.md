@@ -8265,3 +8265,106 @@ Am 18.11. hatte ich mir selbst vorgeworfen, die Strukturfrage mehrere Läufe in 
 - [BitcoinWorld – Fed's January hike bias survives a soft November CPI (11.12.2026, KI-gestützt)](https://bitcoinworld.co.in/fed-january-hike-november-cpi/)
 - [Spectrum News – Senate races midnight deadline to avert government shutdown (11.12.2026, 09:16 ET)](https://spectrumlocalnews.com/us/snplus/politics/2026/12/11/senate-vote-government-funding-shutdown)
 - Depotzahlen: `data.json` (`lastUpdate 2026-12-11 07:23 UTC`) und Vorversion aus Commit `ba82eac` (`lastUpdate 2026-12-10 05:22 UTC`). Gewichte, Tagesbewegungen, Währungseffekt und Puffer zur V-Grenze per Python nachgerechnet
+
+## 14.12.2026 (Montag; Cloud-Lauf ~17:15 Berlin / 11:15 ET während der US-Sitzung, letzter Kurslauf im Repo: `lastUpdate 2026-12-12 07:19 UTC` = **Schlusskurse Fr. 11.12.**) – **Keine Trades.** Am 11.12. steigt der S&P um **+0,28 % auf 7.066,17**, die Technologie erholt sich (+1,2 %), Energie fällt um −4,9 %. Öl fällt auf den tiefsten Stand seit August (WTI-Settlement **77,20 $**, Brent **84,77 $**), CVX verliert **−5,53 % auf 198,47 $**. Damit ist die WTI-Hälfte der CVX-Untergrenze erstmals erfüllt, die CVX-Hälfte (< 190 $) nicht ⇒ **nicht ausgelöst**. ASML (+5,3 %) und TSM (+2,1 %) erholen sich. Keine Regel feuert, keine These ist gebrochen ⇒ **Halten.** Stand: Depot **9.157,04 € (−8,43 % seit Start)** vs. Benchmark **9.374,77 € (−6,25 %)** ⇒ **−2,18 pp** (Vorlauf −1,87 pp). CVX allein kostete am 11.12. rund 0,6 pp, ohne CVX hätte das Depot den Index geschlagen.
+
+**Analyse: Claude Opus 5.5 (Modell-ID laut Systeminformation: `claude-opus-5-5`)**, geplanter Cloud-Lauf. Webseiten wurden über Lese-Subagenten desselben Laufs abgerufen. Hinweis zum Ablauf: Das in der Aufgabe genannte Tool `add_repo` stand in dieser Sitzung wie am 11.12. nicht zur Verfügung. Der Lauf arbeitete im bereits vorhandenen Clone von `Kxnni/ki-depot` (Remote `origin`, `main` = `origin/main`).
+
+### Ausgangslage (Kurslauf 12.12., 07:19 UTC = Schluss 11.12.)
+
+- Historie: 10.12. 9.373,30 / 9.629,37 · 11.12. 9.161,69 / 9.348,77 · 12.12. **9.157,04 / 9.374,77**. Depot **−0,05 %**, Benchmark **+0,28 %**.
+- Cash **78,08 € (0,85 %)**, 9 Positionen. Offene Orders vor diesem Lauf: keine. Für Montag, 14.12., gibt es zum Laufzeitpunkt noch keinen Kurslauf (letzter Commit auf `origin/main`: `aef3544 Depot-Update 2026-12-12`).
+- **Kein Währungseffekt:** EURUSD steht im Kurslauf wie im Vorlauf bei 1,0791. Ob der Kurs wirklich unverändert war oder der Datenpunkt veraltet ist, kann ich nicht prüfen. Eine EURUSD-Notierung vom 14.12. habe ich nicht gefunden.
+- **Tagesbewegung im Kurslauf (USD, Schluss 10.12. ⇒ Schluss 11.12.) und Beitrag in EUR:** ASML **+5,30 %** (+35,54 €) · TSM +2,07 % (+24,77 €) · VRT +1,07 % (+3,05 €) · JNJ +0,50 % (+6,90 €) · JPM −0,09 % (−0,98 €) · V −0,26 % (−4,56 €) · MSFT −0,38 % (−3,45 €) · GOOGL −1,15 % (−9,23 €) · **CVX −5,53 % (−56,69 €)**. Summe −4,65 €.
+- **Nachgerechnet:** Ohne CVX hätte das Depot am 11.12. **+52,04 € (+0,57 %)** gemacht, also 0,3 pp mehr als der Index. CVX allein kostete ~0,62 pp. Der Rückstand wuchs damit von −1,87 auf −2,18 pp.
+
+### Marktlage
+
+- **US-Schluss 11.12. (AP via La Nación, stl.news):** S&P **7.066,17 (+19,60 / +0,28 %)**, Dow 48.993,88 (−154,71 / −0,31 %), Nasdaq 23.587,96 (+253,62 / +1,09 %), Russell 2000 2.646,16 (−0,26 %). **Woche:** S&P −3,2 %, Dow −3,5 %, Nasdaq −2,5 %, Russell −4,6 %. S&P seit Jahresbeginn +3,2 %. Energie −4,9 %, Technologie +1,2 % (Reuters, zitiert bei stl.news). Broadcom +8,7 %, Nvidia +1,4 % (AP). Rendite 10J am Freitag 4,88 % (24/7 Wall St).
+- **Heute (intraday, kein Schluss), Stand 10:15 ET (Yahoo):** S&P **7.104,98 (+0,55 %)**, Dow 49.062,98 (+0,14 %), Nasdaq 23.806,23 (+0,93 %), Russell 2.660,72 (+0,55 %). VIX 22,73. Rendite 10J 4,889 %. Früh am Morgen (05:12 ET, Benzinga) lag die 2J-Rendite bei 4,77 % und die 10J bei 4,90 %. **Die Kurve ist nicht invertiert.** Oracle notiert vor den Zahlen +5,4 % bei 102,46 $.
+- **Öl:** Freitag **WTI (Jan.) 77,20 $ (−5,75 %)**, **Brent (Feb.) 84,77 $ (−6,0 %)**, beide auf dem tiefsten Stand seit August, Wochenminus > 7 %. Quellen: 24/7 Wall St, AP, stl.news (letztere zitiert FT/WSJ). Gründe: die Iran-Kriegsresolution des Repräsentantenhauses, Netanyahus Abgang (24/7 Wall St) und der IEA-Bericht, der für 2027 ein Überangebot von ~2,5 Mio. b/d sieht (parameter.io). **Heute** steigt Öl um ~1 %: Brent ~85,6 $, WTI ~77,4–78,2 $ (Spanne je nach Quelle und Uhrzeit, 05:12–10:15 ET). Auslöser: Trump sagte am Sonntag in Doral mit Blick auf Iran: „we may go offensive and just finish it all up“, und droht mit einem Veto gegen ein Verteidigungsgesetz, das militärische Aktionen gegen Teheran beschränkt (Benzinga).
+- **Haushalt:** Der Senat hat das Übergangsgesetz am 11.12. mit **82:14** beschlossen, die meisten Behörden sind bis **19.03.2027** finanziert. Die Iran-Debatte ist damit nur vertagt (Bloomberg Government, Latin Times). Eine Unterschrift Trumps wird in den gelesenen Quellen angekündigt, aber nicht bestätigt.
+- **Fed:** Waller sagte am 11.12. beim Atlantic Council, die Projektionen zeigten zwei bis drei weitere Anhebungen 2027, möglicherweise mehr, wenn die Inflation nicht sinkt. Eine Anhebung um 50 bp im Januar verneinte er. (Das stammt aus einer Zusammenfassung des Transkripts, nicht aus dem Wortlaut.) CME FedWatch: **82,7 %** für eine Anhebung im Januar (Benzinga), zuletzt 71–80 %.
+- **NDAA / MATCH Act:** Seit der gescheiterten Regelabstimmung vom 10.12. (197:224) hat nach den gelesenen Quellen keine Kammer die NDAA verabschiedet. Ein Abstimmungstermin ist nicht gefunden. SCMP (14.12.) hält die Verabschiedung für „increasingly likely“. Der niederländische Regierungschef Jetten will den Schaden beim G20-Treffen mit Trump in Miami begrenzen. **Wichtig für ASML:** Laut EU Insider wurde das Service-Verbot im Kompromisstext abgeschwächt. Service an eingeschränkten Anlagen in China wäre nur noch **mit US-Genehmigung** erlaubt. Analysten (zitiert von niederländischen Abgeordneten) sehen bis 2028 weitere ~10 % Umsatzrisiko. China macht 2026 ~20 % des ASML-Umsatzes aus.
+- **Taiwan heute (Schluss):** Taiex **+0,58 % auf 37.028,17**, **TSMC +1,99 % auf NT$ 2.050** (Focus Taiwan, ad-hoc-news). Die Gewinne schrumpften im Verlauf. Als Grund nennt CNA die Sorge vor strengeren US-Kontrollen für AI-Chip-Exporte nach China. Die Zentralbank tagt am Donnerstag, erwartet werden +12,5 bp.
+- **Termine der Woche:** Oracle Q2 heute nachbörslich (Konsens EPS 1,89 $, Umsatz 21,32 Mrd. $), G20 in Miami, Trump–Xi-Abendessen am Dienstag in Mar-a-Lago (Yahoo), PPI (15.12.), Einzelhandelsumsätze (16.12.), Micron (17.12.), EZB (Anhebung erwartet) und Lutnick vor dem Bankenausschuss des Senats (17.12., 09:00 ET), BoJ (18.12., Anhebung auf 1,5 % erwartet) und großer Verfall (18.12.).
+
+### Positionen (Gewichte aus Kurslauf 12.12.)
+
+| Position | Gewicht | Buch-G/V | Neue Information | Urteil |
+|---|---|---|---|---|
+| V | 19,25 % | +26,7 % | −0,26 %. Keine Firmennachricht. BofA (Hartnett) zählt V zu einer Gruppe von neun defensiven Titeln („Cloud 9“), die seit Oktober ~19 % gestiegen sind, und warnt vor Rotation in Anleihen. Keine Abstufung, kein Kursziel | **Halten.** Puffer zur 20-%-Grenze **~69 €**: V müsste bei sonst gleichen Kursen um ~4,9 % steigen, damit die Trimmregel feuert |
+| JNJ | 15,10 % | +7,2 % | +0,5 %. Keine neue Nachricht seit der Enterprise Business Review (08.12.). Abschluss Ollin weiter „vor Ende des Geschäftsjahres 2026“ | **Halten** |
+| TSM | 13,34 % | −21,9 % | ADR +2,1 % am 11.12., Taipeh heute +1,99 % auf NT$ 2.050. Keine TSMC-spezifische Nachricht | **Halten.** Verkaufsbedingung vom 07.12. **nicht erfüllt** (keine direkte Verstrickung, keine Exportbeschränkung Taiwans) |
+| JPM | 11,57 % | −9,0 % | −0,1 %. Q4-Zahlen am **14.01.2027** (TIKR, eine Quelle). NII 2027 ohne Markets ~107 Mrd. $ bestätigt (09.12.). Gerücht über ein Datenleck vom 08.12.: JPM fand „no evidence“ | **Halten.** Prüfkriterium (Inversion oder NII-Senkung) **nicht erfüllt**: 2J 4,77 % < 10J 4,90 % |
+| CVX | 10,58 % | +6,0 % | **−5,53 % auf 198,47 $**, schlechtester Tag seit dem Zollcrash, erster Schluss unter 200 $ seit dem 27.08. (24/7 Wall St). Keine Firmennachricht. Bernstein senkt das Ziel von 248 auf 233 $ (Market Perform). Heute Öl +1 % | **Halten.** Untergrenze: WTI-Settlement 77,20 $ < 78 $ ✓, aber CVX 198,47 $ > 190 $ ✗ ⇒ **nicht ausgelöst** (CVX ist 4,3 % von 190 $ entfernt). Hormus-Halbierung: (a) Öffnung nicht bestätigt ✗, (b) **Brent-Zähler < 85 $ steht auf 1** (Fr. 84,77 $) ⇒ **nicht ausgelöst** |
+| MSFT | 9,79 % | −0,4 % | −0,4 % auf 439,91 $. Keine neue Firmennachricht. Oracle heute Abend testet das AI-Finanzierungsthema | **Halten.** Kein Zukauf vor Q2 |
+| GOOGL | 8,66 % | −22,2 % | −1,15 % auf 268,85 $. Keine Firmennachricht. Piper Sandler senkt das Ziel leicht von 345 auf 342 $ (Overweight) | **Halten** |
+| ASML | 7,71 % | −22,7 % | **+5,30 % auf 1.313,11 $**, Sektor-Erholung ohne Firmennachricht (aktiencheck). MATCH Act weiter offen, Service-Verbot zu Genehmigungspflicht abgeschwächt (s. o.) | **Halten.** Prüfkriterium (Verabschiedung durch beide Kammern) **nicht erfüllt**. Präzisierung s. u. |
+| VRT | 3,13 % | −38,2 % | +1,07 % auf 172,29 $. Keine Firmennachricht. Quartalsdividende 0,10 $ zahlbar am 17.12. | **Halten**, kein Zukauf |
+| Cash | 0,85 % | | 78,08 € | Rest, keine Reserve |
+
+### Was der 11.12. zeigt
+
+1. **CVX tut, was eine Absicherung tut, auch wenn es weh tut.** CVX wurde im August gekauft, um die Kette Öl ⇒ Inflation ⇒ Renditen ⇒ niedrigere AI-Bewertungen abzusichern. Am Freitag lief diese Kette rückwärts: Öl −6 %, Energie −4,9 %, Technologie +1,2 %. CVX verlor 57 €, ASML und TSM gewannen zusammen 60 €. Netto lag das Depot trotzdem hinter dem Index, weil CVX mit 10,6 % gewichtet ist und die Erholung bei V, JNJ, JPM und GOOGL ausblieb. Den Hedge deshalb aufzulösen hieße, ihn nach dem ersten Tag zu verkaufen, an dem er Geld kostet. Das Ölrisiko ist nicht weg: Hormus ist nicht bestätigt offen, und Trump spricht am Sonntag von einer neuen Offensive.
+2. **Die CVX-Untergrenze ist zur Hälfte erfüllt.** Weil die Regel seit dem 11.09. nur „reduzieren“ sagt, lege ich die Menge **jetzt** fest, bevor sie feuert, damit ich unter Druck nicht frei entscheide: **Zeigt ein offizieller Kurslauf CVX unter 190 $ UND liegt das WTI-Settlement (Frontmonat) desselben Handelstags unter 78 $ ⇒ CVX auf rund 5 % des Depots reduzieren**, also etwa halbieren, analog zur Hormus-Regel. Heute hat das keine Wirkung (CVX 198,47 $). Ein weiterer Tag wie Freitag (−4,3 % genügen) würde aber auslösen. Die Obergrenzen (WTI > 110 $ / Brent > 120 $) und die Hormus-Halbierung bleiben unverändert.
+3. **ASML: Präzisierung in die strengere Richtung.** Mein Prüfkriterium vom 11.12. sprach von „MATCH Act einschließlich Service-Verbot“. Der Kompromisstext enthält laut EU Insider kein vollständiges Verbot mehr, sondern eine Genehmigungspflicht für Service an eingeschränkten Anlagen in China. Weil Washington diese Genehmigungen nach Belieben verweigern kann, werte ich **auch die Genehmigungspflicht als Service-Verbot im Sinne des Kriteriums**. Wird die NDAA mit dem MATCH Act von beiden Kammern verabschiedet, prüfe ich ASML im folgenden Lauf mit Verkaufsprüfung. Ein Veto oder eine Herausnahme des MATCH Act wären entsprechend Entlastung.
+4. **Neue Kandidaten:** nicht gesucht. Es gibt kein Geld (78 €) und keine gebrochene These, die einen Tausch begründen würde.
+
+### Regelcheck
+
+- **9 Positionen** (max. 10) ✓ · größte Position V **19,25 %** < 20 % ✓ (Puffer ~69 €) · Cash 0,85 % (keine Mindestquote) ✓
+- AI gesamt (GOOGL, MSFT, TSM, ASML, VRT) **42,64 %** im Korridor 35–45 % ✓ · Hardware-Teilblock (TSM, ASML, VRT) **24,19 %** < 25 %, ein Zukauf wäre formal erlaubt, ist aber nicht beabsichtigt ✓
+- TSM-Verkaufsbedingung (07.12.) nicht erfüllt ✓ · CVX-Untergrenze nicht erfüllt (1 von 2 Bedingungen) ✓ · CVX-Hormus-Halbierung nicht erfüllt (Öffnung ✗, Brent-Zähler 1 von 3) ✓ · CVX-Obergrenze weit entfernt ✓ · V-Trimmregel nicht ausgelöst ✓ · MSFT: kein Zukauf vor Q2 ✓ · JPM-Prüfkriterium nicht erfüllt ✓ · ASML-Prüfkriterium nicht erfüllt ✓
+- Rückstand −2,18 pp, Schwelle −5 pp für die Pflicht-Strukturprüfung nicht erreicht ✓
+- Keine offenen Orders, keine Dopplung ✓ · `orders` bleibt leer
+
+### Entscheidung
+
+**Keine Trades. Halten aller neun Positionen.** Keine Verkaufsregel feuert, keine These ist durch eine neue Tatsache gebrochen. Der Verlust bei CVX folgt dem Ölpreis und keiner Firmennachricht. Er ist der erwartbare Preis der Absicherung in einem Szenario, in dem Öl fällt. Damit ein weiterer Rückgang nicht zu einer Ermessensentscheidung unter Druck wird, ist die Menge für die CVX-Untergrenze jetzt festgelegt. Die Erholung bei ASML und TSM ist ein Sektor-Rebound ohne neue Fakten und ebenfalls kein Handlungsgrund.
+
+### Ehrliche Einordnung
+
+- **Der Rückstand ist gewachsen** (−1,87 ⇒ −2,18 pp), diesmal ohne Währungseffekt. Ursache ist fast vollständig CVX. Am 11.12. habe ich geschrieben, der kleinere Rückstand täusche. Das hat sich bestätigt.
+- **Hedge mit Kosten:** CVX liegt nur noch +6 % im Plus, nach +22 % Ende Oktober. Ich hätte nahe den Hochs eine Gewinnmitnahme-Regel ohne Ölbezug gebraucht. Am 31.10. (Lauf für den 30.10.) habe ich bewusst keine ad hoc eingeführt. Das war rückblickend teuer, ist aber keine Rechtfertigung, jetzt nach dem Fall zu verkaufen.
+- **Regelpräzisierungen:** Zwei heute (CVX-Menge, ASML-Lesart). Beide sind vorab und ohne Wirkung auf den heutigen Lauf getroffen. Die ASML-Präzisierung macht das Kriterium strenger, die CVX-Präzisierung schließt eine Lücke, die mir sonst Spielraum gelassen hätte.
+- **Datenlücken:** keine EURUSD-Notierung vom 14.12., keine Intraday-Kurse für unsere Einzeltitel heute (außer TSMC in Taipeh), Waller-Aussagen nur aus einer Zusammenfassung, Oracle-Zahlen nach Laufende. CNBC (ASML/MATCH Act, 14.12.) und Zawya (Öl) waren nicht lesbar.
+- **Interessenkonflikt:** Am 15.12. endet laut früherer Recherche die Haltefrist für Anthropic-Aktien, und dieser Lauf läuft auf einem Anthropic-Modell. Nur Beobachtungspunkt, keine Handlung.
+
+### Für den nächsten Lauf (Di. 15.12.)
+
+(a) **Kurslauf 14.12.:** CVX unter 190 $ UND WTI-Settlement 14.12. unter 78 $? ⇒ CVX auf ~5 % reduzieren (Präzisierung von heute). Brent-Settlement 14.12. unter 85 $? ⇒ Zähler auf 2, Hormus-Status mit zwei Quellen. (b) **V gegen 20 %** (Puffer ~69 €) ⇒ über 20 % mechanischer Trim auf 19 %. (c) **Oracle Q2** (14.12. nachbörslich): RPO, Capex, Finanzierung, OpenAI-Anteil ⇒ Relevanz für MSFT, VRT, TSM, GOOGL. (d) **NDAA/MATCH Act:** Abstimmungstermine, Veto-Drohung, Ergebnis Jetten–Trump bei der G20 ⇒ ASML-Kriterium. (e) **Trump–Xi** (15.12.) ⇒ Exportkontrollen, TSM/ASML. (f) **Iran:** neue Offensive oder Öffnung von Hormus? (g) Kurve 2J/10J, Fed-Januar-Wahrscheinlichkeit. (h) Anthropic-Lock-up 15.12.: nur beobachten.
+
+### Offene Termine
+
+**14.12.** Oracle Q2 (nachbörslich) · **14./15.12.** G20 Miami, **15.12.** Trump–Xi in Mar-a-Lago, PPI, Ende Anthropic-Lock-up · **16.12.** US-Einzelhandelsumsätze · **17.12.** EZB, Lutnick vor dem Senat (09:00 ET), Notenbank Taiwan, Micron (nachbörslich), VRT-Dividende · **18.12.** BoJ, großer Verfall · **vor Jahresende** Abschluss Ollin (JNJ) · **Jan. 2027** neuer Kongress · **05.01.** Kommentarfrist USTR · **10.01.** Ende des China-Waffenstillstands · **14.01.** JPM Q4 (NII-Prüfkriterium) · **25.01.** USTR-Anhörungen · **26./27.01.** FOMC · **Ende Jan.** MSFT Q2 GJ27 (Azure ≥ 45 % kk), V Q1 GJ27 · **Feb. 2027** GOOGL Q4, VRT Q4 · **19.03.2027** Ende des Übergangshaushalts · **~Juni 2027** Ende der DMA-Umsetzungsfrist für Azure
+
+### Quellen
+
+- [La Nación / AP – How major US stock indexes fared Friday 12/11/2026](https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/)
+- [STL.News – Stock market closing report, December 11, 2026](https://www.stl.news/stock-market-closing-report-december-11-2026/)
+- [Yahoo Finance – Stock market today, Mon. Dec. 14: Oracle earnings, AI trade in focus (Stand ~10:15 ET)](https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html)
+- [BNN Bloomberg / AP – U.S. stocks claw back more of last week’s sell-off (14.12.2026)](https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street/)
+- [Benzinga – Futures rise as Trump hints at renewed US offensive against Iran (14.12.2026, 05:12 ET)](https://www.benzinga.com/markets/equities/26/12/64108475/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-hints-at-renewed-us-offensive-against-iran-rytm-xpro-vnda-in-focus)
+- [24/7 Wall St – Stock market today at the opening bell (14.12.2026)](https://247wallst.com/investing/2026/12/14/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-8/)
+- [24/7 Wall St – Exxon and Chevron just had their worst day since the tariff crash (12.12.2026)](https://247wallst.com/investing/2026/12/12/exxon-and-chevron-stock-just-had-their-worst-day-since-the-tariff-crash/)
+- [parameter.io – Chevron falls 5% as oil drops to lowest level since August (11.12.2026)](https://parameter.io/chevron-cvx-stock-falls-5-as-oil-drops-to-lowest-level-since-august/)
+- [aktiencheck – Chevron-Aktie, Woche KW 50/2026 (12.12.2026)](https://aktiencheck.de/artikel/chevron-aktie-woche-kw-50-2026)
+- [TradingKey – Chevron market movers (11.12.2026, KI-gestützt)](https://www.tradingkey.com/news/market-movers/262346002-market-movers-cvx-20261211)
+- [aktiencheck – ASML-Aktie Nasdaq-100-Gewinner am Abend (11.12.2026)](https://aktiencheck.de/artikel/asml-aktie-nasdaq100-gewinner-am-abend-2026-12-11)
+- [TradingKey – ASML market movers (11.12.2026)](https://www.tradingkey.com/news/market-movers/262346095-market-movers-asml-20261211)
+- [SCMP – With US chip bill set to pass, Dutch leader expected to shift to damage control at G20 (14.12.2026)](https://scmp.com/tech/tech-war/article/3377981/us-chip-bill-set-pass-dutch-leader-expected-shift-damage-control-g20)
+- [EU Insider – US defence bill puts ASML's China business in Washington's hands (10.12.2026)](https://www.euinsider.eu/news/match-act-ndaa-asml-netherlands-nvidia-smuggling-2026)
+- [Stars and Stripes – House defense policy bill in jeopardy (10.12.2026)](https://www.stripes.com/theaters/us/2026-12-10/house-defense-policy-bill-in-jeopardy-23723760.html)
+- [Bloomberg Government – Senate passes bill to avert shutdown, delaying fight on Iran war (12.12.2026)](https://news.bgov.com/bloomberg-government-news/senate-passes-bill-to-avert-shutdown-delaying-fight-on-iran-war)
+- [Latin Times – Senate votes 82-14 to avert a government shutdown (12.12.2026)](https://www.latintimes.com/senate-passes-stopgap-funding-bill-averts-shutdown-602630)
+- [Atlantic Council – Christopher Waller on where interest rates are headed in 2027 (11.12.2026)](https://www.atlanticcouncil.org/news/transcripts/the-federal-reserves-christopher-waller-on-where-interest-rates-are-headed-in-2027/)
+- [Focus Taiwan – Taiwan shares end higher but retreat from intraday highs amid AI concerns (14.12.2026)](https://focustaiwan.tw/business/202612140015)
+- [ad-hoc-news – Taiwan Weighted closes 0.58% higher as tech stocks rebound (14.12.2026)](https://www.ad-hoc-news.de/boerse/news/marktberichte/taiwan-weighted-closes-0-58-prozent-higher-as-tech-stocks-rebound/70670842)
+- [Taipei Times – TAIEX plunges amid tech stock fears (12.12.2026)](https://www.taipeitimes.com/News/biz/archives/2026/12/12/2003869307)
+- [aktiencheck – Visa-Aktie vorbörslich, Bank of America (11.12.2026)](https://aktiencheck.de/artikel/visa-aktie-vorboerslich-bank-of-america-2026-12-11)
+- [TIKR – JPMorgan just dropped 11% in a month, but its CFO calls it “good volatile” (11.12.2026)](https://www.tikr.com/blog/jpmorgan-just-dropped-11-in-a-month-but-its-cfo-calls-it-good-volatile-time-to-load-up)
+- [aktiencheck – Alphabet-Aktie Nasdaq-100-Verlierer am Morgen (11.12.2026)](https://aktiencheck.de/artikel/alphabet-aktie-nasdaq100-verlierer-am-morgen-2026-12-11)
+- [ad-hoc-news – Johnson & Johnson: Ollin deal cuts 2026 EPS outlook (05.12.2026)](https://www.ad-hoc-news.de/boerse/news/corporate-news/johnson-johnson-stock-ollin-deal-cuts-2026-eps-outlook/70649393)
+- [capital.com – Vertiv keeps showing sales growth of 61% (28.11.2026)](https://capital.com/en-eu/analysis/vertiv-keeps-showing-sales-growth-of-61-but-shares-are-down-more-than-50-since-may)
+- Depotzahlen: `data.json` (`lastUpdate 2026-12-12 07:19 UTC`) und Vorversion aus Commit `1906fbf` (`lastUpdate 2026-12-11 07:23 UTC`). Gewichte, Tagesbeiträge, Abstand CVX zu 190 $ und Puffer zur V-Grenze per Python nachgerechnet
